@@ -883,6 +883,27 @@
     "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20261125586067/pdfFile.pdf"
    ],
    "checked": "2026-11-28"
+  },
+  {
+   "id": "yoji-katsudo-2610",
+   "co": "幼児活動研究会株式会社",
+   "date": "2026-10-20",
+   "reason": "2026年11月27日の第二報（公式）で、VPNアカウントの悪用によるADへの侵入とフォレンジック調査の進捗を公表したが、「当社が保有する顧客情報が外部へ流出した事実は確認されていない」と明記。一部サーバー・クライアントの端末情報が漏えいした可能性にとどまり、個人情報の漏えいは確認されていないため対象外。",
+   "official": [
+    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261127/20261127587337.pdf",
+    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261020/20261020553396.pdf"
+   ],
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "encourage-technology-2611",
+   "co": "エンカレッジ・テクノロジ株式会社",
+   "date": "2026-11-27",
+   "reason": "運用委託先のサーバー環境への不正アクセスでコーポレートサイトを停止したが、公式発表（2026/11/27）で「コーポレートサイトには個人情報はじめ営業情報が保管されていないため、情報漏洩の恐れがない」としており、個人情報の漏えいに触れていないため対象外。",
+   "official": [
+    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261127/20261127587278.pdf"
+   ],
+   "checked": "2026-11-29"
   }
  ]
 }

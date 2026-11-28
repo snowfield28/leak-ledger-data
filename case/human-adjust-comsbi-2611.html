@@ -159,20 +159,20 @@ document.addEventListener("DOMContentLoaded",function(){
 <body><main>
 <nav class="crumb" aria-label="パンくず"><a href="../">台帳</a><span>›</span><a href="./">全事案一覧</a><span>›</span><span>株式会社ヒューマンアジャスト（委託先 ソニックムーブ「COMSBI」）</span></nav>
 <h1>株式会社ヒューマンアジャスト（委託先 ソニックムーブ「COMSBI」）の個人情報漏えい</h1>
-<div class="pills"><span class="pill p">漏えいの可能性</span><span class="pill ongoing">調査中</span></div>
-<section><h2>事案の概要</h2><dl><dt>件数</dt><dd>ご利用者最大58,510人・LINE友だち最大116,518人</dd><dt>第一報の発表日</dt><dd>2026年11月13日</dd><dt>発生・検知日</dt><dd>2026年11月9日</dd><dt>業種</dt><dd>人材・教育・業務支援</dd><dt>原因</dt><dd>サイバー攻撃（不正アクセス・委託先経由）</dd><dt>誰の情報</dt><dd>顧客・利用者</dd><dt>最終確認日</dt><dd>2026年11月15日（公式発表と照合）</dd></dl></section>
-<section><h2>流出した情報</h2><div class="items"><span>氏名</span><span>電話番号</span><span>メールアドレス</span><span>住所</span><span>生年月日</span><span>ID・パスワード</span></div><p>ご利用者の氏名・電話番号・メールアドレス・住所・生年月日・性別（いずれかを含む情報、最大58,510人）。LINE公式アカウントの友だち情報（LINE表示名、プロフィール画像URL、LINEユーザーID、最大116,518人）</p><p class="note">含まれない情報：件数は確認中の最大値で、調査により減少する可能性がある</p></section>
-<section><h2>何が起きたか</h2><p>同社が利用するソニックムーブの外部クラウドサービス「COMSBI（SaaS版）」で、同社の社内用アカウントの認証情報が第三者に不正取得され、同社保有のお客様情報が漏えいした可能性がある。不正アクセスの期間は2026年11月9日23時4分〜10日9時17分。</p></section>
+<div class="pills"><span class="pill c">漏えい確認</span><span class="pill ongoing">調査中</span></div>
+<section><h2>事案の概要</h2><dl><dt>件数</dt><dd>ご利用者最大58,510人・LINE友だち最大116,518人</dd><dt>第一報の発表日</dt><dd>2026年11月13日</dd><dt>発生・検知日</dt><dd>2026年11月9日</dd><dt>最新の続報</dt><dd>2026年11月25日</dd><dt>業種</dt><dd>人材・教育・業務支援</dd><dt>原因</dt><dd>サイバー攻撃（不正アクセス・委託先経由）</dd><dt>誰の情報</dt><dd>顧客・利用者</dd><dt>最終確認日</dt><dd>2026年11月29日（公式発表と照合）</dd></dl></section>
+<section><h2>流出した情報</h2><div class="items"><span>氏名</span><span>電話番号</span><span>メールアドレス</span><span>住所</span><span>生年月日</span><span>ID・パスワード</span></div><p>ご利用者の氏名・電話番号・メールアドレス・住所・生年月日・性別（いずれかを含む情報、最大58,510人）。LINE公式アカウントの友だち情報（LINE表示名、プロフィール画像URL、LINEユーザーID、最大116,518人）</p><p class="note">含まれない情報：クレジットカード情報（COMSBIでは保持せず）</p></section>
+<section><h2>何が起きたか</h2><p>同社が利用するソニックムーブの外部クラウドサービス「COMSBI（SaaS版）」で、同社の社内用アカウントの認証情報が第三者に不正取得され、管理画面から検索用APIを経由して同社保有のお客様情報が取得された。不正アクセスは2026年11月9日23時4分〜10日9時17分。11月17日に委託先から確定版の報告書を受領し、被害の全容を確認した。</p></section>
 <div class="two">
-<section><h2>調査の状況</h2><p>2026年11月13日公表。詳細な調査結果・影響範囲は判明次第公表。</p></section>
-<section><h2>組織の対応</h2><ul><li>委託先が11月10日に攻撃元のアクセス遮断、不正使用アカウントのパスワード変更・強制ログアウトを完了。</li><li>対象者を特定でき次第、個別に案内。</li><li>個人情報保護委員会へ報告手続き中。</li><li>不審なメール・通知への注意喚起。</li></ul></section>
+<section><h2>調査の状況</h2><p>2026年11月13日公表、11月25日の第二報で漏えいを確定。人数は第一報の最大人数と同数。</p></section>
+<section><h2>組織の対応</h2><ul><li>委託先が11月10日に攻撃元のアクセス遮断、不正使用アカウントのパスワード変更・強制ログアウトを完了。</li><li>再発防止として管理画面の2段階認証必須化・接続元IP制限・認証情報管理の見直し、外部専門機関による脆弱性診断。</li><li>対象者へLINE公式アカウントで個別案内。</li><li>11月20日に個人情報保護委員会へ報告済み。</li></ul></section>
 </div>
 <section><h2>お問い合わせ先</h2><a class="lk" href="mailto:official@human-adjust.co.jp">official@human-adjust.co.jp<small>メール</small></a><p class="note">株式会社ヒューマンアジャスト お問合せ窓口</p><p class="note">出典：<a href="https://www.release.tdnet.info/inbs/140120261113579962.pdf" rel="noopener">公式発表</a>に記載の窓口。受付期間が終わっていることがあるため、連絡の前に公式発表を確認してください。</p></section>
-<section><h2>一次情報（公式発表）</h2><a class="lk off" href="https://www.release.tdnet.info/inbs/140120261113579962.pdf" rel="noopener">当社委託先のクラウドサービスへの不正アクセスによる個人情報漏えいの可能性に関するお知らせ（お詫び）（2026/11/13）<small>https://www.release.tdnet.info/inbs/140120261113579962.pdf</small></a></section>
+<section><h2>一次情報（公式発表）</h2><a class="lk off" href="https://www.release.tdnet.info/inbs/140120261113579962.pdf" rel="noopener">当社委託先のクラウドサービスへの不正アクセスによる個人情報漏えいの可能性に関するお知らせ（お詫び）（2026/11/13）<small>https://www.release.tdnet.info/inbs/140120261113579962.pdf</small></a><a class="lk off" href="https://www.fse.or.jp/files/lis_tkj/261125249A0.pdf" rel="noopener">同（第二報）（2026/11/25）<small>https://www.fse.or.jp/files/lis_tkj/261125249A0.pdf</small></a></section>
 <section><h2>報道</h2><a class="lk" href="https://rocket-boys.co.jp/security-measures-lab/human-adjust-comsbi-saas-line-data-leak-risk-2026/" rel="noopener">セキュリティ対策Lab</a></section>
 <p><a class="btn" href="../#human-adjust-comsbi-2611">台帳でほかの事案と比べる</a></p>
 <p class="note">この台帳は、報道や一覧で見つけた事案のうち、組織自身の公式発表を開いて内容が一致したものだけを載せています。概要は公式発表と報道から事実を取り出して書いたもので、正確な内容は公式発表で確認してください。誤りは<a href="../contact.html">お問い合わせ・訂正依頼</a>からお知らせください。</p>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "株式会社ヒューマンアジャスト（委託先 ソニックムーブ「COMSBI」）の個人情報漏えい（2026年11月）", "datePublished": "2026-11-13", "dateModified": "2026-11-15", "inLanguage": "ja", "url": "https://snowfield28.github.io/leak-ledger-data/case/human-adjust-comsbi-2611.html", "publisher": {"@type": "Organization", "name": "国内情報漏えい台帳"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "株式会社ヒューマンアジャスト（委託先 ソニックムーブ「COMSBI」）の個人情報漏えい（2026年11月）", "datePublished": "2026-11-13", "dateModified": "2026-11-25", "inLanguage": "ja", "url": "https://snowfield28.github.io/leak-ledger-data/case/human-adjust-comsbi-2611.html", "publisher": {"@type": "Organization", "name": "国内情報漏えい台帳"}}</script>
 <nav class="foot" aria-label="サイト情報"><a href="../">台帳</a><a href="../case/">全事案一覧</a><a href="../about.html">このサイトについて</a><a href="../privacy.html">プライバシーポリシー</a><a href="../contact.html">お問い合わせ・訂正依頼</a><a href="../en/" hreflang="en" lang="en">English</a></nav>
 </main></body>
 </html>
