@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -8864,6 +8864,46 @@
    ],
    "ind": "小売・EC",
    "pendingReason": "公式発表（https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf）は error:ReadTimeout で本文を読めず、件数・項目を公式本文で照合できていない。自動取得不可。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "eneos-official-app-2611",
+   "co": "ENEOS株式会社（ENEOS公式アプリ）",
+   "date": "2026-11-25",
+   "announced": "2026-11-25",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "unk"
+   ],
+   "sum": "ENEOS公式アプリのシステムで第三者による不正アクセスを検知し、11月25日16時頃からサービスを停止。お客さま情報の漏洩の有無と影響範囲を調査中。",
+   "status": "ongoing",
+   "statusText": "2026年11月25日公表。漏洩の有無は調査中。アプリ公式サイトの掲示では11月26日にサービス再開（本文は未読）。",
+   "resp": "サービス停止、事実関係と漏洩の有無の調査。不審メール・SMS・電話への注意を呼びかけ。",
+   "contact": {
+    "note": "ENEOS公式アプリヘルプデスクのお問い合わせフォーム（URLの記載なし）",
+    "src": "https://www.eneos.co.jp/announcement/20261125.html"
+   },
+   "official": [
+    [
+     "ENEOS公式アプリへの不正アクセス検知による利用停止について（お詫び）（2026/11/25）",
+     "https://www.eneos.co.jp/announcement/20261125.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/eneos-official-app-unauthorized-access-20261125/"
+    ]
+   ],
+   "ind": "エネルギー",
+   "pendingReason": "公式発表（11/25）は不正アクセスの検知とサービス停止のみで、情報漏えいの確認・可能性は未記載（有無を調査中）。漏えい確認または可能性の公表を待つ。"
   }
  ]
 }

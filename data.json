@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "itemLabels": {
   "name": "氏名",
   "addr": "住所",
@@ -64935,6 +64935,277 @@
    ],
    "ind": "通信・IT",
    "verified": "2026-11-29"
+  },
+  {
+   "id": "descente-jade-clubdescente-2611",
+   "co": "株式会社デサント（DESCENTE STORE オンライン・CLUB DESCENTE／委託先 ジェイドグループ）",
+   "date": "2026-11-24",
+   "announced": "2026-11-24",
+   "occurred": "2026-11-23",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "name",
+    "mail",
+    "tel",
+    "addr",
+    "birth"
+   ],
+   "itemsText": "氏名、メールアドレス、電話番号、住所、生年月日、性別、顧客コード（デサントとジェイド社の間で管理する番号）",
+   "notIncl": "クレジットカード情報などの決済情報、ログインパスワード",
+   "who": [
+    "cust"
+   ],
+   "sum": "DESCENTE STORE オンラインの運営を委託するジェイドグループのシステムが外部から不正アクセスを受け、11月23日時点のCLUB DESCENTE会員の個人情報が外部に漏えいした可能性があることが判明した。対象件数は公式発表に記載がない。",
+   "status": "ongoing",
+   "statusText": "2026年11月24日公表。事実確認・原因究明・影響範囲の特定を調査中。二次被害の記載なし。",
+   "resp": "ジェイド社と連携して原因・影響範囲を調査し再発防止に努める。フィッシングメール・SMS・不審な電話への注意を呼びかけ。",
+   "contact": {
+    "note": "マイページにログインし、問い合わせカテゴリで「その他のお問い合わせ」を選んで送信する方式",
+    "src": "https://www.descente.co.jp/jp/important/261124imp/"
+   },
+   "official": [
+    [
+     "不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（2026/11/24）",
+     "https://www.descente.co.jp/jp/important/261124imp/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/descente-field-data-breach-20261127/"
+    ]
+   ],
+   "ind": "製造",
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "descente-field-2611",
+   "co": "株式会社デサント（スポーツ参加支援サイト「DESCENTE Field」）",
+   "date": "2026-11-27",
+   "announced": "2026-11-27",
+   "occurred": "2026-11-22",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "name",
+    "birth"
+   ],
+   "itemsText": "氏名、読み仮名、ニックネーム、性別、生年月日、プロフィール文、プロフィール画像等のDESCENTE Field登録情報",
+   "notIncl": "メールアドレス、ログインパスワード",
+   "who": [
+    "cust"
+   ],
+   "sum": "DESCENTE Fieldのシステムに対し11月22日〜24日にかけて外部からの不正アクセスの痕跡を確認。11月22日時点のユーザーのプロフィール情報の一部が不正取得された可能性がある。対象件数は公式発表に記載がない。",
+   "status": "ongoing",
+   "statusText": "2026年11月27日公表。システム停止・メンテナンス中で、不正取得の事実確認と原因・影響範囲を調査中。二次被害は確認されていない。",
+   "resp": "安全確保のためシステムを停止しメンテナンスを実施。事実確認・原因究明・影響範囲の特定を進め、再発防止に努める。新たな事実は公式サイトで案内。",
+   "contact": {
+    "forms": [
+     [
+      "お問い合わせフォーム（Googleフォーム）",
+      "https://docs.google.com/forms/d/e/1FAIpQLSciGq9pkVQzKCDO-l8V7Q4tLbUDV94eIDjQBvWi8Qow3lUGxQ/viewform"
+     ]
+    ],
+    "src": "https://www.descente.co.jp/jp/important/261127imp/"
+   },
+   "official": [
+    [
+     "不正アクセスによる情報取得の可能性およびシステムメンテナンスに関するお詫びとお知らせ（2026/11/27）",
+     "https://www.descente.co.jp/jp/important/261127imp/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/descente-field-data-breach-20261127/"
+    ]
+   ],
+   "ind": "製造",
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "fancl-skincheck-scope-2611",
+   "co": "株式会社ファンケル（直営店「スキンチェックスコープ」／委託先データベース）",
+   "date": "2026-11-27",
+   "announced": "2026-11-27",
+   "occurred": "2026-11-23",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 88477,
+   "label": "会員88,477名（測定データ148,393件）",
+   "st": "c",
+   "items": [],
+   "itemsText": "シーケンスID、店舗番号、測定日時、性別・年代・問診データ・肌の測定値（いずれも数字の区分値）、肌拡大画像のURL（現在は無効）",
+   "notIncl": "氏名、住所、電話番号、メールアドレス、パスワード、クレジットカード情報",
+   "who": [
+    "cust"
+   ],
+   "sum": "全国の直営店舗で提供する肌測定サービス「スキンチェックスコープ」のカウンセリングデータを格納する委託先データベースに、11月23日未明に第三者が不正アクセスし、データが漏えいした。11月24日の内部調査で判明した。",
+   "status": "ongoing",
+   "statusText": "2026年11月27日公表。原因究明とセキュリティ強化を進行中。二次被害は確認されていない。",
+   "resp": "個人情報保護委員会と警察へ報告・相談。対象のお客様へ順次個別連絡。当面は外部DBと連携せず測定結果を保存しない方法で運用し、安全確認後に連携を再開予定。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-35-2222",
+      "hours": "ファンケル美容相談室・お客様・9〜17時（土日祝含む）"
+     }
+    ],
+    "mails": [
+     "beauty@fancl.co.jp"
+    ],
+    "src": "https://www.fancl.jp/news/pdf/20261127_1.pdf"
+   },
+   "official": [
+    [
+     "「スキンチェックスコープ」データベースへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（2026/11/27）",
+     "https://www.fancl.jp/news/pdf/20261127_1.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/fancl-skin-check-scope-data-breach-202611/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kazuma-atcontact-karte-2611",
+   "co": "株式会社カズマ（コンタクトレンズ通販「アットコンタクト」／委託先 プレイド「KARTE」）",
+   "date": "2026-11-17",
+   "announced": "2026-11-17",
+   "occurred": "2026-11-13",
+   "last": "2026-11-26",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 26547,
+   "label": "26,547件",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "birth",
+    "mail",
+    "tel"
+   ],
+   "itemsText": "会員管理番号、氏名、住所、性別、生年月日、メールアドレス、電話番号（項目は対象者ごとに異なる）",
+   "notIncl": "クレジットカード情報、会員のログインパスワード",
+   "who": [
+    "cust"
+   ],
+   "sum": "アットコンタクトが利用していた接客ツール「KARTE」への不正アクセスにより、会員の個人情報が漏えいした。11月13日にプレイドから第一報を受け、16日に漏えいを確認。第二報（11月26日）でプレイドの調査完了を受けた件数・項目に変更がないと報告した。",
+   "status": "ongoing",
+   "statusText": "2026年11月26日に第二報。プレイドの影響範囲調査は完了、経路は遮断済みで新たな漏えいは未確認。「KARTE Talk」の影響は確認継続中。",
+   "resp": "対象者へ11月19日からメールで個別連絡。個人情報保護委員会へプレイドと連名で報告手続きを進める。専用窓口を設置し、フィッシング等への注意を呼びかけ。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0800-777-7777",
+      "hours": "アットコンタクト お客様専用窓口・11〜18時（土日祝除く）"
+     }
+    ],
+    "mails": [
+     "e-atcontact@atcl-haiso.jp"
+    ],
+    "src": "https://www.at-contact.jp/ext/info_261126.html"
+   },
+   "official": [
+    [
+     "外部サービス（株式会社プレイド）への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第一報）（2026/11/17）",
+     "https://www.at-contact.jp/ext/info_261117.html"
+    ],
+    [
+     "同（第二報）（2026/11/26）",
+     "https://www.at-contact.jp/ext/info_261126.html"
+    ],
+    [
+     "プレイド：「KARTE」への不正アクセスに関する当社調査結果と、サービス再開の見通し等のお知らせ（2026/11/20）",
+     "https://plaid.co.jp/news/20261120/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/kazuma_at_contact_karte_data_breach_26547_20261126/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "group": "karte",
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hitou-arara-2611",
+   "co": "一般社団法人日本秘湯を守る会（キャンペーンメール配信／委託先 アララ）",
+   "date": "2026-11-27",
+   "announced": "2026-11-27",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 182361,
+   "label": "182,361件（メールアドレス数）",
+   "st": "c",
+   "items": [
+    "mail"
+   ],
+   "itemsText": "メールアドレスのみ",
+   "notIncl": "氏名、住所、パスワード、クレジットカード情報、メール本文、予約サービス登録情報",
+   "who": [
+    "cust"
+   ],
+   "sum": "アララのメール配信サービス「アララメッセージ」への不正アクセスにより、2026年7月24日または8月28日に配信したキャンペーンメールの配信先メールアドレスが外部に漏えいした。11月6日のアララの続報で対象と判明し、11月27日に対象者へ通知した。",
+   "status": "ongoing",
+   "statusText": "2026年11月27日に対象者へ通知。被害の報告は寄せられていない。新事実があれば報告するとしている。",
+   "resp": "個人情報保護委員会へ11月12日に速報、19日に確報。外部配信サービスの利用を停止し自社予約システムの配信機能へ切替、アララ預託のアドレスは削除済み。補償は予定していない。パスワード変更・二段階認証を案内。",
+   "contact": {
+    "forms": [
+     [
+      "お問い合わせフォーム（Googleフォーム）",
+      "https://forms.gle/vFEesth89xn2zCgc8"
+     ]
+    ],
+    "src": "https://www.hitou.or.jp/static/security_incident_20261127"
+   },
+   "official": [
+    [
+     "アララ株式会社への不正アクセスに伴うメールアドレス漏洩に関するお詫びとお知らせ（2026/11/27）",
+     "https://www.hitou.or.jp/static/security_incident_20261127"
+    ],
+    [
+     "アララ：「アララメッセージ」への不正アクセスに関するお詫びと今後の対応について（2026/11/6）",
+     "https://www.arara.com/news/info/20261106_arara"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nihon-hitou-arara-email-leak-182361-202611/"
+    ]
+   ],
+   "ind": "団体",
+   "group": "arara",
+   "verified": "2026-11-30"
   }
  ],
  "statusLabels": {
@@ -64967,7 +65238,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 346,
+ "pendingCount": 347,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",
