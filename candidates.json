@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -8904,6 +8904,107 @@
    ],
    "ind": "エネルギー",
    "pendingReason": "公式発表（11/25）は不正アクセスの検知とサービス停止のみで、情報漏えいの確認・可能性は未記載（有無を調査中）。漏えい確認または可能性の公表を待つ。"
+  },
+  {
+   "id": "nhk-culture-center-2611",
+   "co": "株式会社NHK文化センター",
+   "date": "2026-11-29",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 1210000,
+   "label": "約121万人分",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "tel"
+   ],
+   "itemsText": "講座受講者の氏名、住所、電話番号など",
+   "notIncl": "口座番号、クレジットカード情報",
+   "who": [
+    "cust"
+   ],
+   "sum": "同社サイトが不正アクセスを受け、ホームページで過去に利用登録した人と過去5年間に各地のセンターで受講を申し込んだ人の個人情報が漏えいした。システム保守業者からの連絡を受け11月28日夜にサイトを公開停止。",
+   "status": "ongoing",
+   "statusText": "共同通信の報道（11月29日）による。",
+   "resp": "センターのホームページの公開を停止し再発防止に取り組むとしている。",
+   "src": [
+    [
+     "共同通信（OANDA配信）",
+     "https://www.oanda.jp/lab-education/market_news/kn_2026112901000881/"
+    ],
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nhk_culture_center_data_breach_1210000/"
+    ]
+   ],
+   "ind": "人材・教育・業務支援",
+   "pendingReason": "公式発表を開けない（nhk-cul.co.jpは504エラー、検索でも公式ページ未発見）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "lifenet-karte-2611",
+   "co": "ライフネット生命保険株式会社（委託先 プレイド「KARTE」）",
+   "date": "2026-11-27",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 1110000,
+   "label": "最大約111万件",
+   "st": "c",
+   "items": [
+    "birth"
+   ],
+   "itemsText": "生年月日、架電可否など（報道ベース、公式で要確認）",
+   "who": [
+    "cust"
+   ],
+   "sum": "プレイドの「KARTE」への不正アクセスにより、ライフネット生命の顧客関連情報が最大約111万件漏えいしたと報じられている。",
+   "status": "ongoing",
+   "statusText": "報道ベース。",
+   "resp": "公式発表で要確認。",
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/lifenet_seimei_karte_data_breach_1110000_202611/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "group": "karte",
+   "pendingReason": "自動取得不可（公式PDF https://www.lifenet-seimei.co.jp/shared/pdf/202611-27-news.pdf が403）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "nec-notionai-fireworks-2611",
+   "co": "日本電気株式会社（Notion AI／Notion委託先 Fireworks AI）",
+   "date": "2026-11-27",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "unk"
+   ],
+   "sum": "Notion AIの委託先Fireworks AIへの不正アクセスにより、NECの従業員がNotion AIに入力した内容の一部が漏えいした可能性があると報じられている。",
+   "status": "ongoing",
+   "statusText": "報道ベース。",
+   "resp": "公式発表で要確認。",
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nec-notion-ai-fireworks-data-breach-311-20261127/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可（公式 https://jpn.nec.com/news/info/20261127.html が403）。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }
