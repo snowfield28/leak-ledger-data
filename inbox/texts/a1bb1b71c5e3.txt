@@ -1,0 +1,80 @@
+URL: https://www.breachtally.com/notice/tx-ag/BR-0005538
+
+Boston Scientific Corporation data breach notification (TX, November 2026): 12,269 residents affected
+Latest
+ / 
+Texas
+ / 
+November 2026
+Boston Scientific Corporation
+Boston Scientific Corporation notified Texas AG on Nov 19, 2026 of a data breach affecting 12,269 Texas residents and 177,789 people in total, which occurred between May 7, 2026 and May 12, 2026. Data exposed: Social Security number, Driver's license / state ID, Passport number, Medical / health information, Health insurance, Date of birth, Postal address, Name.
+All 4 filings by Boston Scientific Corporation, state by state
+ · 
+Case file
+(dates, days to notice against the statute, what the letter offers, prior incidents)
+Organization
+Boston Scientific Corporation
+Source
+Texas AG · 
+source record
+Date reported
+Nov 19, 2026
+Date(s) of breach
+2026-05-07 to 2026-05-12
+Residents affected
+12,269 (Texas residents)
+Affected in total
+177,789 individuals, as reported in this filing
+Data exposed
+Social Security number
+Driver's license / state ID
+Passport number
+Medical / health information
+Health insurance
+Date of birth
+Postal address
+Name
+Notice letter
+Not available
+Days to notice
+191 days from the end of the breach window (May 12, 2026, no discovery date in the letter) to the Texas record (Nov 19, 2026). Statute: 60 days from determination that the breach occurred (Tex. Bus. & Com. Code § 521.053).
+First seen by BreachTally
+2026-11-19 21:00 UTC
+Dates and counts as filed by the organization with the agency. The breach window and the report date often differ by months.
+First seen by BreachTally at 21:00 UTC on Nov 19, 2026.
+ New filings reach paid subscribers within 30 minutes of the agency posting, with the count, the data exposed and the letter. 
+Start a 14-day free trial
+. We email you two days before the first charge and you cancel in one click.
+Information compromised, as listed
+Entity type as filed with the AG: Healthcare – Medical Provider. Information involved: Name of individual, Address, Social Security Number Information, Government-issued ID number (e.g. passport, state ID card), Medical Information, Health Insurance Information, Other, Date of Birth. Discovered 2026-05-12. 177,789 individuals affected in total. Notice method: Posted at company website or special website.
+Other filings by Boston Scientific Corporation
+Organization
+Source
+State
+Reported
+Residents affected
+Data exposed
+Boston Scientific Corporation
+California AG
+CA
+Nov 25, 2026
+Not published
+Medical / health information
+Usernames / passwords
+BOSTON SCIENTIFIC CORP
+Item 1.05 Material Cybersecurity Incidents. As previously disclosed in a Current Report on Form 8-K filed on August 26, 2026 with the Securi...
+SEC Form 8-K
+US
+Sep 8, 2026
+Not published
+In the letter (PDF)
+BOSTON SCIENTIFIC CORP
+Item 8.01 Other Events. On August 25, 2026, Boston Scientific Corporation (the “ Company ”) identified a cybersecurity incident affecting ce...
+SEC Form 8-K
+US
+Aug 26, 2026
+Not published
+Financial / bank account
+Data reproduced from a public government filing. Spot an error? Email 
+support@breachtally.com
+ with the record link. Corrections are applied and noted.

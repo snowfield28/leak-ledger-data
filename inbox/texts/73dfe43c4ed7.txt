@@ -1,0 +1,34 @@
+URL: https://www.pcisecuritystandards.org/faqs/1318/
+
+PCI Security Standards Council – Protect Payment Data with Industry-driven Security Standards, Training, and Programs
+Frequently Asked Question
+What is the maximum period of time that cardholder data can be stored?
+PCI DSS does not define minimum or maximum times for how long cardholder data may be stored. PCI DSS Requirement 3.2.1 specifies that a data retention and disposal policy must be implemented to limit data storage to that which is necessary for legal, regulatory, and/or business purposes. It should be noted that any storage of sensitive authentication data (including full track data, card verification codes/values, and PIN block data) is prohibited after authorization per PCI DSS Requirement 3.3.1.
+Wherever cardholder data is stored, it must be protected in accordance with applicable PCI DSS Requirements, including Requirements 3.5 — 3.7 (electronic storage) and 9.4 (storage on physical media). Once cardholder data is no longer required, it must be securely deleted or rendered unrecoverable.
+July 2025
+Article Number: 1318
+Related
+Which date format should be used when completing PCI SSC documents that request dates?
+Do ASV scans in SAQ A apply to merchants with webpages that redirect to TPSPs or include TPSPs’ embedded iframes?
+Are authentication values from a 3DS transaction considered sensitive authentication data for PCI DSS purposes?
+Back to FAQs
+Featured FAQ Articles
+ Featured 
+ Do PCI DSS requirements for keyed cryptographic hashing apply to previously hashed PANs? 
+ Is the PCI DSS Attestation of Compliance intended to be shared? 
+ How does an entity report the results of a PCI DSS assessment for new requirements that are noted in PCI DSS as best practices until a future date? 
+ Where do I direct questions about complying with PCI standards? 
+ Can SAQ eligibility criteria be used as a guide for determining applicability of PCI DSS requirements for merchant assessments documented in a Report on Compliance? 
+ Most Popular 
+ What are acceptable formats for truncation of primary account numbers? 
+ How does an e-commerce merchant meet the SAQ A eligibility criteria for scripts? 
+ For PCI DSS, why is storage of sensitive authentication data (SAD) after authorization not permitted even when there are no primary account numbers (PANs) in an environment? 
+ If an organization provides software or functionality that runs on a consumer's device (for example, smartphones, tablets, or laptops) and is used to accept payment account data, can the organization store card verification codes for those consumers? 
+ Are truncated Primary Account Numbers (PAN) required to be protected in accordance with PCI DSS? 
+ Most Recently Updated 
+ Does PCI SSC provide mappings between PCI standards and other industry frameworks, regulations, or standards? 
+ Which date format should be used when completing PCI SSC documents that request dates? 
+ Are authentication values from a 3DS transaction considered sensitive authentication data for PCI DSS purposes? 
+ Can SAQ eligibility criteria be used as a guide for determining applicability of PCI DSS requirements for merchant assessments documented in a Report on Compliance? 
+ Does PCI DSS define which versions of TLS must be used? 
+Back to FAQs

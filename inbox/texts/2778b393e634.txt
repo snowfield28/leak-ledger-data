@@ -1,0 +1,129 @@
+URL: https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/
+
+US Air Force cloud platform reportedly hacked in latest federal breach
+Home
+News
+Security
+US Air Force cloud platform reportedly hacked in latest federal breach
+US Air Force cloud platform reportedly hacked in latest federal breach
+ By 
+Lawrence Abrams
+November 27, 2026
+10:09 AM
+4
+Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department.
+According to 
+Reuters
+, the intrusion was discovered within the past month during an upgrade of the cloud platform, disrupting application migrations and software updates.
+Launched in 2017, Cloud One is an enterprise cloud computing platform managed by the US Air Force that allows Department of Defense agencies to host and manage applications supporting military operations, personnel management, logistics, and maintenance.
+According to one source who spoke to Reuters, the hackers exploited an unidentified software vulnerability to gain access to the platform, potentially exposing sensitive military operational and logistics information.
+US Cyber Command has reportedly been called in to assess the impact, with the attackers, scope of the attack, and whether any data was stolen currently unknown.
+The Air Force declined to comment on the security or operational status of the affected systems, telling Reuters that it continuously takes measures to protect its information, systems, and mission capabilities.
+The reported Air Force breach follows other cybersecurity incidents disclosed over the past week targeting US federal agencies.
+On November 21, it was revealed that hackers reportedly 
+breached the FBI's National Crime Information Center (NCIC)
+, a nationwide database used by local, state, and federal law enforcement agencies.
+The database contains information on wanted and missing persons, outstanding arrest warrants, stolen vehicles and firearms, and other criminal justice records.
+The intrusion came two months after the 
+ShinyHunters extortion group breached FBI systems
+ by exploiting an unpatched Oracle PeopleSoft vulnerability in the agency's recruitment website, FBIJobs.gov.
+Earlier this week, hackers also reportedly 
+breached an open-source intelligence (OSINT) analysis system
+ at the Central Intelligence Agency (CIA). The incident also affected the Office of the Director of National Intelligence (ODNI) and the National Geospatial-Intelligence Agency (NGA).
+Hours after the CIA breach was reported, the US Treasury Department's Financial Crimes Enforcement Network (FinCEN) disclosed that it was investigating unauthorized access to its systems.
+It is unclear whether any of the recently disclosed federal government breaches are connected.
+AI-powered hacking tools fuel cyberattacks
+The CIA breach was reportedly conducted using the ARTEX AI-powered penetration testing platform, which the 
+FBI recently warned
+ was being used to automate cyberattacks worldwide.
+In an advisory, the FBI said multiple threat actors had used ARTEX since at least August 2026 in attacks targeting government, defense, healthcare, financial, and technology organizations.
+ARTEX is an open-source penetration testing framework that uses AI agents to automate various stages of a cyberattack, including discovering and exploiting vulnerabilities, escalating privileges, and stealing data.
+The framework integrates with external AI models from Anthropic Claude, OpenAI GPT, DeepSeek, Grok, and others, allowing attackers to conduct autonomous attacks against organizations with minimal human intervention.
+According to the FBI, some ARTEX-powered intrusions have progressed from initial targeting to privileged access in less than three hours.
+The platform was used by a Chinese state-aligned threat actor tracked by Microsoft as Storm-0940 in an October 
+attack targeting ConnectWise's Cloud Backup service
+. Cybersecurity firm Huntress identified at least 162 compromised Microsoft 365 customer tenants during the campaign.
+Other attacks linked to ARTEX include:
+Attacks against 
+South Korean financial institutions
+ that exposed personal information of approximately 67,000 people.
+A South Korean hacking campaign 
+targeting more than 90 organizations
+, resulting in the theft of approximately 8.2 million data records and the arrest of seven suspects.
+A cyberespionage campaign attributed by CrowdStrike to a Chinese hacking group tracked as Vapor Panda, which 
+targeted more than 200 organizations
+ across 14 countries and compromised at least nine.
+As of early November, researchers had identified more than 1,600 publicly exposed ARTEX management consoles, with the number believed to be much higher.
+It remains unknown whether ARTEX or other AI-powered hacking tools were used in the attacks against the Air Force, FBI, or FinCEN.
+Uncover email threats your existing defenses may miss.
+Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
+See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
+Start your free email security scan.
+Related Articles:
+SAP confirms security incident after suspicious GitHub activity
+Radware discloses breach exposing customer cloud access keys
+Five warning signs of ransomware breach before encryption or data theft
+Former US Air Force members sent to prison over BEC attacks
+New Boston Scientific data breach exposes personal, medical info
+Cybersecurity
+Department of Defense
+Security Breach
+United States Air Force
+USA
+Lawrence Abrams
+ Lawrence Abrams is the owner and Editor in Chief of BleepingComputer.com. Lawrence's area of expertise includes Windows, malware removal, and computer forensics. Lawrence Abrams is a co-author of the Winternals Defragmentation, Recovery, and Administration Field Guide and the technical editor for Rootkits for Dummies.
+ Previous Article 
+Next Article 
+Comments
+DQ52
+ - 2 days ago
+"US Air Force cloud platform reportedly hacked", "cloud platform", I think I found the problem.
+I have been saying this and I will continue to. Large companies (which the US Gov is) have insane tech sprawl going out to multiple public clouds with many different access points. Every access point and every cloud service uses credentials. Add to that the unification of services where almost everyone is using the same opensource building blocks for all their software. I assert it is almost impossible to keep things properly secured in this type of environment. ARTEX does nothing a competent person cannot do, but it allows any person to do some of what that competent person can do.
+Security policies are not the problem, how infrastructure is built and used is. Tech sprawl makes things easy to build and use but almost impossible to secure. Adding layers and layers of regulation and expensive security software only makes it worse. Complexity is the enemy of security. 
+JohnC_21
+ - 2 days ago
+The government should worry less about TP-Link routers and more about it's own security.
+DQ52
+ - 2 days ago
+"The government should worry less about TP-Link routers and more about it's own security."
+It should be able to do both in a general sense. But my post above I think is still the case.
+JonJones
+ - 10 hours ago
+Incompetent government, not enough resources, of course we are going to see this more frequently. 
+Post a Comment 
+Community Rules
+You need to login in order to post a comment
+Not a member yet? 
+Register Now
+You may also like:
+Popular Stories
+SAP confirms security incident after suspicious GitHub activity
+OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug
+New NFS2ROOT Linux flaw can let attackers gain root privileges
+S
+ponsor Posts
+Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo.
+Stop chasing container CVEs. See how to eliminate up to 99.9% without changing your code
+Pentest overhead eating your margin? See how PentestPad’s self-hosted AI speeds up the engagement.
+Check your company's dark web exposure with five Webz.io APIs and $5 in free credits every month.
+Is your infrastructure under control? Discover unified management for virtual machines and physical infrastructure.
+Login
+Username
+Password
+Remember Me
+Sign in anonymously
+ Sign in with Twitter
+Not a member yet? 
+Register Now
+Reporter
+Help us understand the problem. What is going on with this comment?
+Spam
+Abusive or Harmful
+Inappropriate content
+Strong language
+Other
+Read our 
+posting guidelinese
+ to learn what content is prohibited.
+Submitting...
+SUBMIT
