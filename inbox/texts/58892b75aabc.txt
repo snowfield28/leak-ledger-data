@@ -1,0 +1,93 @@
+URL: https://support.msecure.com/en/support/discussions/topics/36000038999/page/last
+
+Important Security Notice Nov 3, 2026 : mSecure Support 
+Chat support available. Click the chat icon on the bottom right corner to start chatting with us right away!
+Discussions
+ >
+Have a question?
+ >
+General Question
+Start a new topic
+ Important Security Notice Nov 3, 2026
+Stuart 
+ started a topic 
+ 28 days ago
+Please provide more context to your email below advising there has been a security breach.
+It is not acceptable to offer the vague advice "take steps".
+Please state what remedial action is required, and what data was compromised. 
+mSeven Software (“mSeven”) recently learned of suspicious activity associated with the mSecure password management application. In response, mSeven quickly launched an investigation, took steps to mitigate the issue, and engaged external cybersecurity experts to assist. You are receiving this email because you are a current or former mSecure customer.
+Given the potential security implications, mSeven recommends that you immediately take steps to protect all confidential information stored within the mSecure password management application. This may include changing passwords, re
+setting or re-enrolling two-factor authentication methods, or removing existing passkeys.
+ 26 people have this question
+ C 
+Charlie 
+ said 
+ 27 days ago
+I assume that any data sent and stored on the mSecure Cloud is vulnerable and in the hands of a third party. There is no de facto public statement from mSecure to state just how vulnerable that data is. 
+- Are our private keys compromised via the app or database?
+ B 
+Bgeerdes 
+ said 
+ 27 days ago
+I was also using msecure's cloud and have turned that off and canceled my sub.  I worked to get everything moved over to icloud keychain since I still need some way to sync across multiple platforms.
+I've also started to change some passwords but that's a big job that may take some time.  Thankfully I've realized that a lot of the important accounts already send an email or text for OTP when logging in even if they don't yet have 2FA enabled.  So, I won't fret too much about making sure they're all changed so long as my email accounts are secure.
+ M 
+Mark - mSecure
+ said 
+ 24 days ago
+Hi Everyone,
+Due to the mSecure Cloud breach email that was previously sent out this week, we are dealing with a high volume of tickets which makes it difficult for our team to answer all of the questions that have come in our forum. I want to acknowledge that we are seeing all of these responses, but our first priority is to answer all of the emails that have been flooding into our ticket system. Since we are focusing our manpower on our ticket system to answer questions about this breach, If you have any questions about this issue, please send all of your questions to "support@msevensoftware.com". I will tell you right now that the response to your email will be delayed due to the high volume, but at least this way we will eventually get to your ticket and will try our best to answer your questions rather than sitting in our forum.
+Thank you everyone for your patience and please know we are trying our absolute best to answer your questions as fast as we can.
+ D 
+Dwkushner 
+ said 
+ 23 days ago
+ Email I received.
+Yesterday, mSeven Software (“mSeven”) learned that an unauthorized actor acquired an encrypted copy of a database containing information belonging to current and former users of the mSecure password management application. Importantly, mSeven has no evidence that the unauthorized actor has accessed the confidential information stored within the database in the mSecure Cloud.
+In immediate response to learning this information, out of an abundance of caution and in the interest of candor, mSeven notified current and former mSecure customers and provided as much information as was reasonably available at that time.
+As a standard best practice, mSeven continues to recommend that mSecure customers change their master password, change vital stored passwords, reset two-factor authentication methods, replace passkeys and any other sensitive information. This should be a part of all routine security practices. However, as stated, the database involved was encrypted and mSeven has no evidence that the unauthorized actor has accessed the confidential information stored therein.
+We have taken steps to bolster security to help prevent future unauthorized activity. Unfortunately, deleting mSecure will have no impact on this situation. However, as stated, the database that is involved is encrypted and mSeven has no evidence that the unauthorized actor has accessed the confidential information stored therein.
+Please note, this issue only pertains to users that were synching with the mSecure Cloud.
+mSeven takes the security and privacy of all information stored on the mSecure platform very seriously and has no evidence that mSecure is not currently safe for use. Our support team is working as fast as possible to respond to customer questions. We take your trust in us seriously, and appreciate your patience and continued support.
+Sincerely, 
+The mSecure Support Team
+ M 
+Matt 
+ said 
+ 22 days ago
+mSeven, this is absolutely crazy. You must be bleeding customers with this lack of information. If you know stuff, post it! Have a channel we can check! As it is there's one tiny post on your FB, one little post Mark made here, and NOTHING on your twitter or blog. Where do I check? Why am I scavenging the internet for scraps? Why am I relying on random people like Dwkushner (thanks for posting) and Reddit sharing their private emails for my news on this? Why didn't you email us all with this extra information about this actor?
+"...an encrypted copy of a database containing information belonging to current and former users..."
+Why are you being so cagey, how many were in the database? Surely you know that by now. Was everyone in the database? Are they able to brute force attack individual vaults?
+I'm not going to send you another support email - if you know things post it somewhere obvious! I'm begging you to be professional about this!
+ D 
+Don 
+ said 
+ 22 days ago
+ @ Matt Boutros
+I agree with you Matt. This entire incident is hurting the company so much that they will never be able to overcome it. Good communication is so vital, especially with a company entrusted with personal and private data. I have over 500 passwords and have about 200 left to change, as I’m moving them out of MSecure. Even if my data was not compromised, I’m leaving. I have no trust in MSeven.
+ R 
+Ronen 
+ said 
+ 22 days ago
+I am also moving, not because their were hacked, because of the lack of communication
+ P 
+Patrick 
+ said 
+ 21 days ago
+@Ronen ,I'm in the same situation as you. If they wanted to sink mSecure, they couldn't have done it any better. 
+Their lack of communication is almost a form of corporate suicide.
+ L 
+Leonardo 
+ said 
+ 21 days ago
+ msecure obviously ignores all your whining here. However, maybe msecure cares about your rating in the App Store. ;-)
+« Previous
+1
+2
+3
+4
+Next »
+Login
+ or 
+Signup
+ to post a comment

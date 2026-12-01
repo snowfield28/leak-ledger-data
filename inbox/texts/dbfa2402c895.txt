@@ -1,0 +1,59 @@
+URL: https://therecord.media/fifa-data-breach-limited
+
+FIFA says hackers accessed ‘limited set of personal and business information’ | The Record from Recorded Future News
+FIFA sign on the field for the 2026 World Cup final in New Jersey. Image: The White House via Flickr / Andrea Hanks
+Jonathan Greig
+November 25th, 2026
+FIFA says hackers accessed ‘limited set of personal and business information’
+ The Fédération Internationale de Football Association (FIFA) confirmed that internal data was stolen during a recent cyberattack. 
+ The Switzerland-based soccer organization said hackers breached its systems and gained “unauthorised access to a limited set of personal and business information.” 
+ "FIFA is working closely with the relevant authorities, including law enforcement,” a spokesperson said. 
+ "FIFA condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data. Such actions constitute a serious and unacceptable violation of privacy and can have significant consequences for the individuals concerned." 
+ The organization did not respond to follow up questions about the nature of the incident. FIFA is the governing body of international soccer and organizes the World Cup, which was held this summer. It has about 700 employees and is headquartered in Zurich. 
+ The Handsome Boy Hacking Club (HBHC) cybercriminal group 
+claimed
+ last week that it stole more than 12 GB of data from the organization and attempted to extort FIFA but failed.  
+ The group eventually 
+published
+ the stolen data on a cybercriminal forum, claiming to have accessed FIFA’s Microsoft environment. The stolen data allegedly includes identity and immigration documents, financial records, legal documents, governance information and more.  
+ The hacking group emerged last week and little is known about its members or associations.  
+ The FIFA incident follows other recent attacks on European soccer leagues. Spain’s top soccer league LaLiga 
+said
+ on Monday that hackers stole personal information belonging to fans in a cyberattack affecting its digital services and those of several Spanish clubs. 
+ In May, Dutch police 
+arrested
+ a 35-year-old man suspected of hacking into the computer systems of Ajax, one of the Netherlands’ most prominent soccer clubs. The French Football Federation also 
+disclosed
+ a cyberattack in 2025. 
+Industry
+Cybercrime
+News Briefs
+News
+No previous article
+No new articles
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.
+Briefs
+Google to stop blocking search history for users who opt not to share it for AI training
+November 30th, 2026
+Japan’s JERA power company says it was hacked
+November 30th, 2026
+British government takes services offline following ‘cyber incident’
+November 27th, 2026
+FIFA says hackers accessed ‘limited set of personal and business information’
+November 25th, 2026
+California privacy agency director Kemp to leave after two-year tenure
+November 24th, 2026
+CISA warns of exploited N-able bug as company restores email platform
+November 24th, 2026
+McDonald’s Japan discloses breach exposing customer purchase and location data
+November 24th, 2026
+FBI reportedly facing second data breach involving National Crime Information Center
+November 23rd, 2026
+West Virginia Legislature hit with cyber incident affecting IT systems
+November 20th, 2026
+AI Is Both Target and Tool for Threat Actors
+Prediction Markets Emerge as a New Vertical for Traffer Teams
+Russia Is Tightening Internet Controls, Leading to Operational Risks
+Japan Adopts Proactive Cyber Defense Strategy
+Tajin Group: Guarantee Marketplace Vendor Involved in Phishing and Chinese Money Laundering Group

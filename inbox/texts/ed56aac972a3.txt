@@ -1,0 +1,185 @@
+URL: https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
+
+pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts
+-->
+
+Contact/Tip Us
+
+Reach out to get featured—contact us to send your exclusive story idea, research, hacks, or ask us a question or leave a comment/feedback!
+Follow Us On Social Media
+
+
+
+
+
+
+ RSS Feeds
+
+ Email Alerts
+pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts
+
+Ravie Lakshmanan
+
+Nov 28, 2026
+Password Management / Cyber Attack
+Cross-platform password manager 
+pCloud Pass
+ has confirmed it was targeted by a cyber attack after 
+users
+reported
+seeing
+unknown devices
+ being connected to their accounts.
+"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team," the Swiss company said in response to a number of posts on Reddit. "Unfortunately, a small number of pCloud Pass user email addresses were exposed and login attempts were made. Our system sends a notification automatically to each of these addresses."
+pCloud emphasized that user data was not compromised in the attack, adding passwords, notes, and other information stored in pCloud Pass are encrypted and can only be accessed after providing a Master Password.
+It also said the incident was limited to pCloud Pass, and that pCloud Cloud Storage services are not affected.
+"With the advancement of AI, vulnerabilities in the software that every online service relies upon (such as operating systems, programming languages, and libraries) are being discovered faster than ever - sometimes even before the developers themselves identify them and release a fix," the pCloud Team said.
+pCloud has also urged users to stay alert for phishing attacks that may trick recipients into entering their Master Password or recovery words by email, phone, or chat.
+The development comes after numerous Reddit users reported receiving email alerts about a new device signing in to their pCloud Pass, despite having two-factor authentication (2FA) enabled, along with an option to "Open Settings" and change their Master Password if the action was not from them.
+In all observed cases, a device named "pd" has been found to connect from the following two IP addresses belonging to pCloud's own infrastructure in Luxembourg -
+45.131.244[.]7
+ ("eapi1.pcloud.com")
+45.131.247[.]10
+ ("onlyoffice.pcloud.com")
+However, it's unclear if the sign-in "attempts" were successful and if the attackers managed to access or download the encrypted vaults. pCloud also has not disclosed how the attackers got in, when the intrusion occurred, and for how long they had access before it was detected. 
+One Reddit user by the name "antenore" has also reported that the "Open settings" button in the email message "goes through pass.pcloud.com/track, but the base64 redirect inside it decodes to https://passqa1.pcloud.com/?#/preferences. That looks like an internal QA environment, and it does not load (ERR_CONNECTION_ABORTED)."
+The Hacker News has contacted pCloud for comment, and we will update the story if we hear back.
+This is the third security incident targeting password management software this month alone. At the start of November 2026, mSeven Software 
+urged
+ customers to change their passwords, reset 2FA, and remove their passkeys after detecting suspicious activity associated with its mSecure password management application.
+Although the company 
+did not provide any details
+ as to what systems were compromised, whether customer data was accessed, and how many users were impacted, customers have 
+since
+shared
+responses
+ reportedly sent by mSeven that indicate an unknown threat actor "acquired an encrypted copy of a database containing information belonging to current and former users of the mSecure password management application."
+The email, however, stated that there is "no evidence that the unauthorized actor has accessed the confidential information stored within the database in the mSecure Cloud. Please note, this issue only pertains to users that were synching with the mSecure Cloud."
+Customers have also expressed dissatisfaction over the company's lack of transparency and explanations about how the breach took place. "Well it stinks that mSecure is completely silent here! Super unhelpful. I'm going on every website that has app reviews and giving mSecure the lowest rating. They're awful at handling this breach!," one user said.
+"I feel like even if our data is still secure, I still do not like that [sic] lack of transparency and communication the company has provided," another user said. "Not a good way to run any business, especially one where trust is involved with passwords and documents."
+On Wednesday, 1Password 
+disclosed
+ a security incident involving its backend systems after a threat actor compromised an employee's GitHub account and deployed malicious code to the company's backend services to steal some customer information.
+Although the access did not extend to customer password vaults or other secrets, 1Password has not revealed how the employee's account was compromised. It also provided no details on when the intruder gained access, was detected, and was subsequently locked out.
+Found this article interesting? Follow us on 
+Google News
+, 
+Twitter
+ and 
+LinkedIn
+ to read more exclusive content we post.
+SHARE
+
+
+
+
+
+Tweet
+
+Share
+
+Share
+
+Share
+
+
+Share on Facebook
+
+Share on Twitter
+
+Share on Linkedin
+
+Share on Reddit
+
+Share on Hacker News
+
+Share on Email
+
+Share on WhatsApp
+Share on Facebook Messenger
+
+Share on Telegram
+SHARE 
+
+Cyber Attack
+, 
+Data Exposure
+, 
+data security
+, 
+Password Management
+, 
+Two-Factor Authentication
+, 
+Unauthorized Access
+⚡ Top Stories This Week
+WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams
+Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts
+Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network
+New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It
+ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories
+phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution
+Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication
+Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites
+Ruby Ships Fixes for 7 Flaws, Including Critical Ruby2Shell, Said to Hit Default Rails Apps Pre-Auth
+Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle
+10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers
+F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE
+Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required
+New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years
+Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More
+Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials
+Researchers Claim Two RCE Exploits That Bypass Telegram’s New Android Defenses
+Researchers Detail iPhone Flaw That Let Apps Record Audio Despite Denied Microphone Permission
+Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors
+N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners
+⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days
+Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident
+The Path to AI Autonomy in the SOC
+When an AI Agent Goes Wrong, Can You Stop It?
+AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor
+⭐ Featured Resources
+Download the 2026 AI Security Operations Report: Where AI Delivers Real SOC Value
+Which Vulnerabilities Should You Fix First? Get Gartner’s 4-Factor Prioritization Research
+Build Practical Skills in Threat Hunting, Incident Response, and Malware Analysis at SANS CDI 2026
+See How Token Security Identifies AI Agents and Prioritizes Identity Risks—Book a Demo
+Cybersecurity Webinars
+GitHub Actions Security
+Your GitHub Actions May Still Be Vulnerable, Even With SHA Pinning
+Discover why SHA pinning alone isn't enough and learn how to close hidden security gaps in your GitHub Actions pipelines.
+Register
+AI-Driven Social Engineering
+6,000 Social Engineering Attacks Reveal How Hackers Exploit MFA Gaps
+Learn what 6,000 real-world attacks reveal about MFA weaknesses and how to stop AI-driven phishing and account takeovers.
+Register
+⚡ Latest News
+Cybersecurity Resources
+11 Real Stories: How Identity Exposure Unlocks Active Attack Paths
+Map cross-domain privilege escalation to sever breach routes at key choke points.
+Governance Sets the Ceiling on Your AI Security Program
+See the five moves that raise a Stage 2 Govern score to a defensible Stage 3.
+The Proactive Security Summit: Proving Security in the Era of AI
+Learn how to move from exposure to evidence and show whether remediation made a difference.
+​
+Expert Insights 
+Articles
+Videos
+Half of Enterprises Say New Dependencies Can Reach Production Unreviewed. Run This Three-Question Test.
+
+December 1, 2026
+Read ➝
+Why Credential Incidents Rarely Look Like "Security Emergencies"
+
+November 30, 2026
+Read ➝
+Web 4.0: The Next Browser will Be a Messenger
+
+November 30, 2026
+Read ➝
+AI Coding Agents Are Getting Malicious Results From Web Search Indexes, WebSec Benchmark Finds
+
+November 23, 2026
+Read ➝
+Get the Latest News in Your Inbox
+Get the latest news, expert insights, exclusive resources, and strategies from industry leaders, all for free.
+Email
