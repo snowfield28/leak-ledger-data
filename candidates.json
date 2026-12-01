@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -8577,67 +8577,6 @@
    "pendingReason": "FFG・福岡銀行・熊本銀行・十八親和銀行の公式ページがいずれもHTTP 403で自動取得できず、公式本文で照合できていない。manual/ に公式文面を貼れば反映できる。"
   },
   {
-   "id": "sbc-medical-db-2611",
-   "co": "SBCメディカルグループ株式会社（湘南美容クリニック等から受託管理するデータベース）",
-   "date": "2026-11-19",
-   "announced": "2026-11-19",
-   "occurred": "2026-11-16",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 1624000,
-   "label": "約162.4万名（基本情報区分。ほか複数区分あり、重複の可能性）",
-   "st": "c",
-   "items": [
-    "name",
-    "tel",
-    "mail",
-    "birth",
-    "addr",
-    "id"
-   ],
-   "itemsText": "氏名、性別、電話番号、メールアドレス、パスワード（過去に暗号化せず保存）、住所、生年月日、診察券番号、会員ID、アンケート回答。ほかにウェブ予約申込み内容、問い合わせ内容（一部カード情報14名分、期限切れ）、職員アカウント情報",
-   "notIncl": "電子カルテ等の診療記録、予約サイトmySBCの情報",
-   "who": [
-    "cust",
-    "staff"
-   ],
-   "sum": "委託を受けて管理するデータベースが海外から約77万回の攻撃を受け、顧客情報が不正取得された。11月16日に検知しサーバーを隔離、同日個人情報保護委員会へ報告。別事案としてトリビュー経由の予約者情報流出もある。",
-   "status": "ongoing",
-   "statusText": "2026年11月19日の第1報。原因・影響範囲は調査中。",
-   "resp": "サーバー隔離とアクセス遮断、アクセス制限・監視強化、外部専門機関による調査、警察へ相談、個別連絡、専用窓口設置。",
-   "contact": {
-    "tels": [
-     {
-      "tel": "0120-955-755",
-      "hours": "不正アクセス対策本部 お客さま専用窓口 10:00～19:00（1月1日を除く）"
-     }
-    ],
-    "forms": [
-     [
-      "お問い合わせフォーム",
-      "https://sbc-holdings.com/ja/contact"
-     ]
-    ],
-    "src": "https://prtimes.jp/main/html/rd/p/000000416.000097803.html"
-   },
-   "official": [
-    [
-     "SBCメディカルグループへの不正アクセス被害による個人情報流出に関するお詫びとお知らせ（第1報）（2026/11/19）",
-     "https://prtimes.jp/main/html/rd/p/000000416.000097803.html"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/sbc-medical-shonan-beauty-data-breach-1624000-tribeau/"
-    ]
-   ],
-   "ind": "病院・医療",
-   "pendingReason": "公式第1報の本文を確認したが、取得テキストでは区分別の人数表が欠落しており、約162.4万名・各区分の人数は報道でのみ確認できた（公式の個人特定困難区分103万349名等の数字は報道と一致）。公式の表で件数を照合できれば追加可能。"
-  },
-  {
    "id": "yokohama-bank-karte-2611",
    "co": "株式会社横浜銀行（はまぎん365／委託先 プレイド「KARTE」）",
    "date": "2026-11-19",
@@ -9005,6 +8944,209 @@
    ],
    "ind": "通信・IT",
    "pendingReason": "自動取得不可（公式 https://jpn.nec.com/news/info/20261127.html が403）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "studypocket-2611",
+   "co": "スタディポケット株式会社（学校向け生成AIサービス）",
+   "date": "2026-11-30",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "延べ655名（報道・重複あり）",
+   "st": "c",
+   "items": [
+    "name",
+    "mail"
+   ],
+   "itemsText": "氏名、メールアドレス、学校名、学年、クラス名など（報道による）",
+   "who": [
+    "cust"
+   ],
+   "sum": "学校・教育機関向け生成AIサービスの一部に第三者が不正アクセスし、教員・生徒の登録情報が閲覧されたと、11月30日に公表したと報じられている。報道では、4校の利用者344名、教員向けアプリ作成機能の106校の教員291名、タイピング機能の1校の生徒20名で延べ655名（重複あり）。チャット入力履歴とパスワードの外部流出は否定とされる。",
+   "status": "ongoing",
+   "statusText": "報道ベース。11月26日に不正アクセスを確認し、攻撃元を遮断、原因の不備を修正済みと報じられている。",
+   "resp": "公式発表で要確認。",
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/studypocket-education-ai-unauthorized-access-2026/"
+    ]
+   ],
+   "ind": "人材・教育・業務支援",
+   "pendingReason": "自動取得不可。公式サイト studypocket.ai のトップに「不正アクセスの発生に関するお詫びとお知らせ（2026年11月30日）」の見出しはあるが、本文を取得できていない。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "tottori-police-insider-2611",
+   "co": "鳥取県警察（警察官による情報漏えい）",
+   "date": "2026-11-20",
+   "cause": "insider",
+   "types": [
+    "内部不正"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "c",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "unk"
+   ],
+   "sum": "男性警部補が、警察が保有する個人情報を女性に送信し、警察への相談情報を不正に閲覧したとして、11月20日に減給10分の1（1カ月）の懲戒処分を受け、地方公務員法違反の疑いで書類送検されたと報じられている。",
+   "status": "closed",
+   "statusText": "報道ベース（懲戒処分済み）。",
+   "resp": "公式発表で要確認。",
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/hiroshima-police-insider-leak-smartphone-investigation-update-2026/"
+    ]
+   ],
+   "ind": "公共機関",
+   "pendingReason": "県警の公式発表を確認できていない（報道の処分日を date に仮置き）。公式URLが分かれば manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "saga-police-insider-2611",
+   "co": "佐賀県警察（警察官による情報漏えい）",
+   "date": "2026-11-16",
+   "cause": "insider",
+   "types": [
+    "内部不正"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "c",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "unk"
+   ],
+   "sum": "女性巡査が当時の交際相手に事件の容疑者に関する情報を伝え捜査資料を見せたとして、11月16日に停職3カ月の懲戒処分を受け、地方公務員法違反の疑いで書類送検されたと報じられている。",
+   "status": "closed",
+   "statusText": "報道ベース（懲戒処分済み）。",
+   "resp": "公式発表で要確認。",
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/hiroshima-police-insider-leak-smartphone-investigation-update-2026/"
+    ]
+   ],
+   "ind": "公共機関",
+   "pendingReason": "県警の公式発表を確認できていない（報道の処分日を date に仮置き）。公式URLが分かれば manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "loft-2611",
+   "co": "株式会社ロフト（ロフトネットストア・MoMA Design Store オンラインストア・ロフトアプリ）",
+   "date": "2026-11-27",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "11月24日にセキュリティ監視で自社ネットワークへの不正アクセスの痕跡を発見し、ネットストア等を停止。報道によると、11月27日17時時点で顧客情報の閲覧・外部持ち出しは確認されていないが、個人情報保護法に基づく監督官庁への報告は済み。",
+   "status": "ongoing",
+   "statusText": "報道ベース。公式発表の本文は未確認。",
+   "resp": "",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/loft-cyberattack-online-store-app-suspension-202611/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "公式発表（loft.co.jp）の本文を自動取得できず未照合（問い合わせフォームはrobots拒否）。報道では11/27時点で顧客情報の閲覧・持ち出しは未確認。公式本文で漏えいの記載がなければ対象外。manual/に公式文面を貼れば反映できる"
+  },
+  {
+   "id": "amway-amwaylive-2611",
+   "co": "日本アムウェイ合同会社（会員向けサイト「amwaylive」）",
+   "date": "2026-11-27",
+   "announced": "2026-11-27",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中（ごく一部の会員アカウント）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "cust"
+   ],
+   "sum": "会員向けサイトamwayliveで、ごく一部の会員アカウントへの不正アクセスを確認し、サービスを停止。アカウント情報の変更や本人の承認によらない注文への対応を進めている（2026年11月27日公表）。",
+   "status": "ongoing",
+   "statusText": "2026年11月27日時点で原因・影響範囲を調査中。",
+   "resp": "amwayliveを停止、追加のセキュリティ対策を実施。影響を受けた可能性のあるアカウントの確認、アカウント情報の変更や不正注文への対応。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-950-750",
+      "hours": "月〜土9〜17時（日曜・祝日は休止）"
+     }
+    ],
+    "note": "日本アムウェイ Webホットライン（ナビダイヤル 0570-064-612）",
+    "src": "https://www.amway.co.jp/news/detail/news20261127_1.html"
+   },
+   "official": [
+    [
+     "amwayliveにおける一部会員アカウントへの不正アクセスについて（2026/11/27）",
+     "https://www.amway.co.jp/news/detail/news20261127_1.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/amwaylive-unauthorized-access-account-2026/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "公式発表は不正アクセスと不正注文への対応のみで、個人情報の漏えいの有無・件数・項目に触れていない。個人情報への影響を説明する公式のFAQ（amway-jpn.zendesk.com）は403で自動取得不可。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "mizuho-bank-karte-2611",
+   "co": "株式会社みずほ銀行（委託先 プレイド「KARTE」）",
+   "date": "2026-11-26",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 33224,
+   "label": "最大33,224件",
+   "st": "c",
+   "items": [
+    "id"
+   ],
+   "itemsText": "同行内システム用の顧客管理番号（ScanNetSecurityの報道。公式本文は未確認）",
+   "who": [
+    "cust"
+   ],
+   "sum": "Webサイト・アプリでの案内やメール配信に使うプレイドの「KARTE」が不正アクセスを受け、同行の一部顧客の顧客管理番号が漏えい。11月25日提供の情報で確認したとされる（報道ベース）。該当番号は無効化済み。",
+   "status": "ongoing",
+   "statusText": "2026年11月26日発表（報道）。顧客へ順次個別連絡の予定。",
+   "resp": "対象番号の無効化、顧客へ順次個別連絡の予定、プレイドと連携して調査、関係当局へ報告予定（報道ベース）。",
+   "official": [
+    [
+     "業務委託先への不正アクセスによる情報漏えいについて（2026/11/26）",
+     "https://www.mizuhobank.co.jp/release/pdf/20261126release_jp.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "ScanNetSecurity",
+     "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html"
+    ]
+   ],
+   "ind": "金融・保険",
+   "group": "karte",
+   "pendingReason": "公式発表PDF（mizuhobank.co.jp）はstatus error:http403で本文を取得できず、再取得（WebFetch/curl）もプロキシで拒否。自動取得不可。manual/ に公式文面を貼れば反映できる。件数・項目は報道のみ。"
   }
  ]
 }

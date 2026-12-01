@@ -904,6 +904,16 @@
     "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261127/20261127587278.pdf"
    ],
    "checked": "2026-11-29"
+  },
+  {
+   "id": "kyoiku-software-2611",
+   "co": "株式会社教育ソフトウェア（11月のサーバー不正アクセス）",
+   "date": "2026-11-25",
+   "reason": "公式発表（2026/11/25）は、11月22日に一部サーバーへの不正アクセスの痕跡を確認して一部サービスを停止したことと調査中であることのみで、個人情報の漏えいに触れていないため対象外。8月公表のランサムウェア事案（kyoiku-software-2608）とは別の事案。漏えいの公表があれば対象に戻す。",
+   "official": [
+    "https://www.kyoikusw.co.jp/news/20261125/"
+   ],
+   "checked": "2026-12-02"
   }
  ]
 }
