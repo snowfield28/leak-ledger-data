@@ -9004,34 +9004,6 @@
    "pendingReason": "県警の公式発表を確認できていない（報道の処分日を date に仮置き）。公式URLが分かれば manual/ に貼れば反映できる。"
   },
   {
-   "id": "loft-2611",
-   "co": "株式会社ロフト（ロフトネットストア・MoMA Design Store オンラインストア・ロフトアプリ）",
-   "date": "2026-11-27",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "11月24日にセキュリティ監視で自社ネットワークへの不正アクセスの痕跡を発見し、ネットストア等を停止。報道によると、11月27日17時時点で顧客情報の閲覧・外部持ち出しは確認されていないが、個人情報保護法に基づく監督官庁への報告は済み。",
-   "status": "ongoing",
-   "statusText": "報道ベース。公式発表の本文は未確認。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/loft-cyberattack-online-store-app-suspension-202611/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "公式発表（loft.co.jp）の本文を自動取得できず未照合（問い合わせフォームはrobots拒否）。報道では11/27時点で顧客情報の閲覧・持ち出しは未確認。公式本文で漏えいの記載がなければ対象外。manual/に公式文面を貼れば反映できる"
-  },
-  {
    "id": "amway-amwaylive-2611",
    "co": "日本アムウェイ合同会社（会員向けサイト「amwaylive」）",
    "date": "2026-11-27",
