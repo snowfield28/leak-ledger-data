@@ -1,0 +1,14 @@
+URL: https://surutto-qrtto.com/news/news-content.html?id=98a46a24-668d-4c87-8a37-100374d984a3
+
+スルッとQRtto | NEWS
+NEWS
+年度
+{{ newsYearMap[year] }}
+カテゴリー
+{{ newsCategoryMap[category] }}
+該当する記事を読み込めませんでした。
+しばらくしてからもう一度ご確認ください。
+該当する記事は見つかりませんでした。
+{{ news.publicationDate_year }}/{{ news.publicationDate_month }}/{{ news.publicationDate_day }}
+{{ news.title }}
+一覧に戻る
