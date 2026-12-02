@@ -9108,45 +9108,6 @@
    ],
    "ind": "小売・EC",
    "pendingReason": "公式発表は不正アクセスと不正注文への対応のみで、個人情報の漏えいの有無・件数・項目に触れていない。個人情報への影響を説明する公式のFAQ（amway-jpn.zendesk.com）は403で自動取得不可。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
-   "id": "mizuho-bank-karte-2611",
-   "co": "株式会社みずほ銀行（委託先 プレイド「KARTE」）",
-   "date": "2026-11-26",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": 33224,
-   "label": "最大33,224件",
-   "st": "c",
-   "items": [
-    "id"
-   ],
-   "itemsText": "同行内システム用の顧客管理番号（ScanNetSecurityの報道。公式本文は未確認）",
-   "who": [
-    "cust"
-   ],
-   "sum": "Webサイト・アプリでの案内やメール配信に使うプレイドの「KARTE」が不正アクセスを受け、同行の一部顧客の顧客管理番号が漏えい。11月25日提供の情報で確認したとされる（報道ベース）。該当番号は無効化済み。",
-   "status": "ongoing",
-   "statusText": "2026年11月26日発表（報道）。顧客へ順次個別連絡の予定。",
-   "resp": "対象番号の無効化、顧客へ順次個別連絡の予定、プレイドと連携して調査、関係当局へ報告予定（報道ベース）。",
-   "official": [
-    [
-     "業務委託先への不正アクセスによる情報漏えいについて（2026/11/26）",
-     "https://www.mizuhobank.co.jp/release/pdf/20261126release_jp.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "ScanNetSecurity",
-     "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html"
-    ]
-   ],
-   "ind": "金融・保険",
-   "group": "karte",
-   "pendingReason": "公式発表PDF（mizuhobank.co.jp）はstatus error:http403で本文を取得できず、再取得（WebFetch/curl）もプロキシで拒否。自動取得不可。manual/ に公式文面を貼れば反映できる。件数・項目は報道のみ。"
   }
  ]
 }
