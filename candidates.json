@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9012,6 +9012,306 @@
    "ind": "小売・EC",
    "pendingReason": "公式のお知らせ本文と事象概要FAQ（11/26〜11/27午前10時頃に一部会員アカウントへ不正アクセス。貼り付け済み）は、一部会員アカウントへの不正アクセス・amwayliveの停止・アカウント情報の変更や不正注文への対応を述べるのみで、個人情報の漏えいには触れていない。個人情報への影響を説明するFAQ（zendesk）2ページが未取得。そこで漏えいが確認されれば台帳へ、漏えいなしと明記されていれば対象外にする。manual/ にFAQ文面を貼れば反映できる。",
    "occurred": "2026-11-26"
+  },
+  {
+   "id": "xmile-crosswork-2612",
+   "co": "X Mile株式会社（求人サービス「クロスワーク」）",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（報道：氏名・住所・電話番号・LINE ID・職歴・資格・希望条件・応募先とのやり取り・推薦文・応募書類）",
+   "who": [
+    "cust"
+   ],
+   "sum": "求人サービス「クロスワーク」の管理システムへの不正アクセスで、登録者・応募者の個人情報が漏えいした可能性があると報じられた。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/xmile_crosswork_unauthorized_access_20261202/"
+    ]
+   ],
+   "ind": "人材・教育・業務支援",
+   "pendingReason": "自動取得不可（公式 https://www.xmile.co.jp/news/release328 は本文が取得できず thin、JS描画の可能性）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "royalcanin-comsbi-2611",
+   "co": "ロイヤルカナン ジャポン合同会社（LINE公式アカウント／委託先 ソニックムーブ「COMSBI（SaaS版）」）",
+   "date": "2026-11-16",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 189517,
+   "label": "最大189,517名（LINE情報）・メールアドレス最大15,574名",
+   "st": "c",
+   "items": [],
+   "itemsText": "LINE表示名・プロフィール画像URL・LINEユーザーID、メールアドレス（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "ソニックムーブのCOMSBI（SaaS版）への不正アクセスで、食事療法食LINE公式アカウントの利用者情報が漏えいしたと報じられた。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/royalcanin-comsbi-line-data-breach-2026/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（公式PDF royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf・Notice_and_Apology_20261118.pdf が http403）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "viewcard-vwsnet-2612",
+   "co": "株式会社ビューカード（VIEW's NET／ビューカードアプリ）",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 4838,
+   "label": "4,838件",
+   "st": "c",
+   "items": [],
+   "itemsText": "氏名、性別、生年月日、電話番号、住所（報道ベース）。クレジットカード番号は未確認",
+   "who": [
+    "cust"
+   ],
+   "sum": "VIEW's NETへの不正アクセスで会員情報4,838件が漏えいしたと報じられた。2026年10月の別事案（viewcard-2610）とは別の報道。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/viewcard_views_net_data_breach_4838_20261202/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "自動取得不可（inboxの公式欄はFAQページのみで、12月2日付の公式発表本文を取得できていない）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "cyber-records-kumamoto-2612",
+   "co": "株式会社サイバーレコード（熊本県ふるさと納税業務の委託先）",
+   "date": "2026-12-01",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 38319,
+   "label": "3万8,319人（熊本県の発表）",
+   "st": "p",
+   "items": [],
+   "itemsText": "氏名、住所、電話番号等（報道ベース。熊本地震の被災地支援の寄附者を含む）",
+   "who": [
+    "cust",
+    "biz"
+   ],
+   "sum": "従業員が取引先を装ったフィッシングに遭い、業務用チャットに不正ログインされ、ふるさと納税の寄附者・返礼品事業者の情報が漏えいした可能性があると報じられた。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/cyber_records_kumamoto_furusato_phishing_38319_20261201/"
+    ]
+   ],
+   "ind": "公共機関",
+   "pendingReason": "自動取得不可（公式発表（熊本県・サイバーレコード）の本文がinboxになく、報道（熊日・FNN）のみ）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "aoki-orihica-akuru-2612",
+   "co": "株式会社AOKI（AOKI・ORIHICA公式オンラインショップ／再委託先 アクル）",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "再委託先アクルへの不正アクセスにより、公式オンラインショップの個人情報が漏えいした恐れがあると報じられた。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/aoki_orihica_akuru_data_breach_20261202/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（TDnet（nikkei.com/nkd/disclosure/tdnr/20261202590494/）は本文が取得できず thin）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "anrakutei-2612",
+   "co": "株式会社安楽亭",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 560000,
+   "label": "約56万件（報道）",
+   "st": "c",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（報道：店舗予約者・アプリ会員・グループ従業員）",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "サイバー攻撃で約56万件の個人情報漏えいを確認したと報じられた。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/anrakutei-cyberattack-personal-data-breach-560000/"
+    ]
+   ],
+   "ind": "飲食",
+   "pendingReason": "自動取得不可（TDnet（nikkei.com/nkd/disclosure/tdnr/20261202590749/）は有料会員限定で本文が取得できず、公式サイトの問い合わせページは http403）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "houyhnhnm-2612",
+   "co": "フイナム（HOUYHNHNM）運営会社",
+   "date": "2026-12-01",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "unk"
+   ],
+   "sum": "サイトへの不正アクセスで一時停止し、バックアップから復旧したが、一部で個人情報への影響が調査されていると報じられた。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/houyhnhnm_unauthorized_access_backup_restore_20261201/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "自動取得不可（運営会社の公式発表本文を取得できず（トップページと報道のみ））。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "medicalnote-2612",
+   "co": "株式会社メディカルノート",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 577000,
+   "label": "約57.7万件（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "会員情報、医療相談内容（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "サイバー攻撃で会員情報や医療相談内容が漏えい・漏えいの恐れがあり、パスワードの不正変更も確認されたと報じられた。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/medicalnote-data-breach/"
+    ]
+   ],
+   "ind": "医療・製薬",
+   "pendingReason": "自動取得不可（公式 medicalnote.co.jp の2ページが thin（JS描画の可能性））。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "surutto-qrtto-wellnet-2612",
+   "co": "スルッとQRtto（デジタル乗車券／提供基盤 ウェルネット）",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "提供基盤の設定の問題による不正アクセスで、個人情報が漏えいした恐れがあると報じられた。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/surutto-qrtto-wellnet-data-breach-202612/"
+    ]
+   ],
+   "ind": "運輸・交通",
+   "pendingReason": "自動取得不可（公式お知らせ surutto-qrtto.com/news は JavaScript 描画で本文が取得できない）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "keio-sfc-chatplus-2612",
+   "co": "慶應義塾大学 湘南藤沢メディアセンター（チャットプラス「ChatPlus」）",
+   "date": "2026-12-01",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "過去のお問い合わせ履歴等が対象に含まれるか調査中",
+   "who": [
+    "cust"
+   ],
+   "sum": "チャットプラスへの不正アクセスを受けチャットサービスの受付を終了。同館データが漏えい対象に含まれるかをチャットプラスに調査依頼中。",
+   "status": "ongoing",
+   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
+   "official": [
+    [
+     "チャットサービスへの不正アクセスに伴う個人情報漏洩の可能性について（2026/12/1）",
+     "https://www.lib.keio.ac.jp/news/012397_Jp.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/keio-sfc-chatplus-information-leak-20261201/"
+    ]
+   ],
+   "ind": "大学・学校",
+   "pendingReason": "自動取得不可（公式発表は「対象に含まれるか調査中」で、漏えいの可能性の確認には至っていない）。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }
