@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -5379,6 +5379,10 @@
     [
      "当社社員のメールアカウントへの不正アクセスによるなりすましメール送信に関するお知らせとお詫び（2026/10/13）",
      "https://www.east-mitsubishi-motor-sales.com/custom/%E5%BD%93%E7%A4%BE%E7%A4%BE%E5%93%A1%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/"
+    ],
+    [
+     "三菱自動車：当社販売会社における個人情報漏えいの可能性について（2026/12/2）",
+     "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261202/index.html"
     ]
    ],
    "src": [
@@ -5388,7 +5392,7 @@
     ]
    ],
    "ind": "小売・EC",
-   "pendingReason": "公式発表URLは検索で特定できたが、WebFetchが robots.txt により拒否（ROBOTS_DISALLOWED）され本文を照合できなかった。内容は報道（セキュリティ対策Lab）のみに基づく。"
+   "pendingReason": "三菱自動車の12/2付お知らせによると、第2報（10/30）は24,480件の漏えいの可能性、第3報・最終報（11/20）は「個人情報が外部に持ち出されたことを示す記録は確認されなかった」。最終報の本文を読めておらず（robots拒否）、可能性が残るか判断できない。manual/ に第3報の公式文面を貼れば反映できる。"
   },
   {
    "id": "hitmart-azuma-2610",
@@ -7539,105 +7543,6 @@
    "pendingReason": "公式発表本文は読めたが、公表日が本文から確認できず（発表日の特定後に台帳へ移す）。"
   },
   {
-   "id": "tpec-plusbaton-arara-2611",
-   "co": "ティーペック株式会社（健康相談サービス「plus Baton」／配信基盤 アララ）",
-   "date": "2026-11-09",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス",
-    "委託先経由"
-   ],
-   "n": null,
-   "label": "未公表",
-   "st": "p",
-   "items": [
-    "mail"
-   ],
-   "itemsText": "メールアドレス（plus Baton のメール配信に使われたもの）",
-   "who": [
-    "cust"
-   ],
-   "sum": "健康相談サービス「plus Baton」のメール配信に使われた外部基盤（アララ）への不正アクセスで、メールアドレスが流出したと報じられた。報道ベースで、公式発表の本文は未確認。",
-   "status": "ongoing",
-   "statusText": "公式発表未確認",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/plus-baton-234753-email-leak-kenpo-kyosai-organizations-2026/"
-    ]
-   ],
-   "ind": "団体",
-   "pendingReason": "自社の事故発表（件数234,753件とされる）の本文が inbox になく、取得したのは4月のプレスリリースのみ。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
-   "id": "nishinihon-packaging-kenpo-plusbaton-arara-2611",
-   "co": "西日本パッケージング健康保険組合（「plus Baton」／委託先 ティーペック・配信基盤 アララ）",
-   "date": "2026-11-09",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス",
-    "委託先経由"
-   ],
-   "n": null,
-   "label": "未公表",
-   "st": "p",
-   "items": [
-    "mail"
-   ],
-   "itemsText": "メールアドレス（plus Baton のメール配信に使われたもの）",
-   "who": [
-    "cust"
-   ],
-   "sum": "健康相談サービス「plus Baton」のメール配信に使われた外部基盤（アララ）への不正アクセスで、メールアドレスが流出したと報じられた。報道ベースで、公式発表の本文は未確認。",
-   "status": "ongoing",
-   "statusText": "公式発表未確認",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/plus-baton-234753-email-leak-kenpo-kyosai-organizations-2026/"
-    ]
-   ],
-   "ind": "団体",
-   "pendingReason": "報道で2026/11/9公表とされるが、公式発表のURL・本文が inbox に含まれず未確認。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
-   "id": "kanagawa-shichoson-kyosai-plusbaton-arara-2611",
-   "co": "神奈川県市町村職員共済組合（「plus Baton」／委託先 ティーペック・配信基盤 アララ）",
-   "date": "2026-11-09",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス",
-    "委託先経由"
-   ],
-   "n": null,
-   "label": "未公表",
-   "st": "p",
-   "items": [
-    "mail"
-   ],
-   "itemsText": "メールアドレス（plus Baton のメール配信に使われたもの）",
-   "who": [
-    "cust"
-   ],
-   "sum": "健康相談サービス「plus Baton」のメール配信に使われた外部基盤（アララ）への不正アクセスで、メールアドレスが流出したと報じられた。報道ベースで、公式発表の本文は未確認。",
-   "status": "ongoing",
-   "statusText": "公式発表未確認",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/plus-baton-234753-email-leak-kenpo-kyosai-organizations-2026/"
-    ]
-   ],
-   "ind": "団体",
-   "pendingReason": "報道で2026/11/9公表とされるが、公式発表のURL・本文が inbox に含まれず未確認。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "teket-vendor-2611",
    "co": "株式会社teket（電子チケット販売・管理サービス「teket」）",
    "date": "2026-11-08",
@@ -7933,34 +7838,6 @@
    "pendingReason": "公式発表（渋谷区 2026/11/13）は「区の教育ICT基盤・民生ICT基盤に関する情報の一部が第三者に閲覧された可能性」「外部に持ち出された事実は確認されていない」とあり、個人情報の漏えいかが明記されていない。続報待ち。"
   },
   {
-   "id": "axa-myaxa-2611",
-   "co": "アクサ損害保険株式会社（契約者向けマイページ「MyAXA」）",
-   "date": "2026-11-13",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 597000,
-   "label": "約59万7,000件（報道）",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道によると、11月9日にMyAXAへの不審なアクセスを検知し遮断。第2報（11月13日）で約59万7,000件に影響の可能性。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/axa-myaxa-597000-data-exposure-second-report-20261113/"
-    ]
-   ],
-   "ind": "金融・保険",
-   "pendingReason": "報道（セキュリティ対策Lab）では約59万7,000件・氏名・住所・生年月日・メール・電話の漏えいの可能性。公式発表の本文が inbox になく（取得できたのは別事案のプレステージ・インターナショナル第2報のみ）、開けなかったため未照合。自動取得不可。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "yamada-denki-reform-2611",
    "co": "株式会社ヤマダデンキ（リフォーム管理システム）",
    "date": "2026-11-13",
@@ -8179,43 +8056,6 @@
    "date": "2026-11-17",
    "announced": "2026-11-17",
    "occurred": "2026-11-13",
-   "id": "club-tourism-karte-2611",
-   "co": "クラブツーリズム株式会社（インターネット会員／委託先 プレイド「KARTE」）",
-   "n": 4060000,
-   "label": "約406万件",
-   "items": [
-    "birth",
-    "id"
-   ],
-   "itemsText": "会員番号（変換後）、顧客番号、性別、年齢、生年月日（報道による。氏名・住所・メール・電話等は対象外とされる）",
-   "sum": "報道によると、プレイド「KARTE」への不正アクセスで、2026年11月12日時点のインターネット会員約406万件の情報が漏えいした可能性があると11月17日に公表。10月31日公表の自社サーバー不正アクセス（club-tourism-2610）とは別件と同社が説明しているとのこと。",
-   "statusText": "2026年11月17日公表（報道による）。",
-   "resp": "KARTEの利用停止、対象の可能性がある顧客へ順次連絡、個人情報保護委員会等への報告を予定（報道による）。",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/club-tourism-karte-406m-member-data-possible-leak/"
-    ]
-   ],
-   "ind": "生活サービス・レジャー",
-   "pendingReason": "クラブツーリズム自身の11月17日付公式発表のURL・本文が inbox になく未確認（公式URLは推測しない）。公式文面を manual/ に貼れば反映できる。既存 club-tourism-2610（10/31の別件）の続報ではなく別事案として扱った。"
-  },
-  {
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "st": "c",
-   "status": "ongoing",
-   "group": "karte",
-   "who": [
-    "cust"
-   ],
-   "date": "2026-11-17",
-   "announced": "2026-11-17",
-   "occurred": "2026-11-13",
    "id": "francfranc-karte-2611",
    "co": "Francfranc（委託先 プレイド「KARTE」）",
    "n": 5980000,
@@ -8323,48 +8163,6 @@
    "ind": "製造",
    "pendingReason": "公式第三報（2026/11/25、日経会社情報DIGITAL掲載の適時開示）は有料会員限定で本文を読めず、第二報までの本文では個人情報の漏えいは確認できない。報道では外部ストレージへのデータ送信を確認、個人情報の含有は調査中。自動取得不可（有料会員限定）。manual/ に第三報の公式文面を貼れば反映できる。",
    "last": "2026-11-25"
-  },
-  {
-   "id": "uniform-next-karte-2611",
-   "co": "ユニフォームネクスト株式会社（通販サイト／委託先 プレイド「KARTE」）",
-   "date": "2026-11-18",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": 1701006,
-   "label": "最大1,701,006件",
-   "st": "p",
-   "items": [
-    "name",
-    "mail",
-    "tel",
-    "work"
-   ],
-   "itemsText": "会社名、氏名、メールアドレス、電話番号、郵便番号、職種、業種（報道による）",
-   "sum": "利用するKARTEへの不正アクセスで顧客登録情報の一部が漏えいしたと報道。11月13日の不正アクセス、15日に漏えい報告を受けたとされる。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "resp": "",
-   "official": [
-    [
-     "プレイド：不正アクセスによる個人情報を含む可能性のある情報等の漏えいに関するお詫びとお知らせ（2026/11/16）",
-     "https://plaid.co.jp/news/20261116/"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/uniform_next_karte_1701006_corporate_abuse_countermeasures_2026/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "収集時に同社の公式発表が見つからず（inboxにはプレイドの発表のみ）、件数・項目を公式本文で照合できていない。公式URLが分かれば manual/ に貼ればよい。自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。",
-   "who": [
-    "cust",
-    "biz"
-   ]
   },
   {
    "id": "okamura-foods-port-arara-2611",
@@ -8604,39 +8402,6 @@
    "pendingReason": "第一報は個人情報の流出の有無を調査中とするのみで、漏えい・漏えいの可能性は公表されていない。続報待ち。適時開示PDFはrobotsで未取得。"
   },
   {
-   "id": "usen-trust-2611",
-   "co": "株式会社USEN TRUST（U-NEXT HOLDINGSグループ）",
-   "date": "2026-11-18",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 32075,
-   "label": "3万2,075件",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認（報道では申込者名、申込番号、建物名、部屋番号・区画番号等）",
-   "who": [
-    "biz"
-   ],
-   "sum": "報道によれば、事業用物件の家賃保証サービスの申込情報3万2,075件に漏えいのおそれ（10月27日に不正アクセスの痕跡を確認、11月18日公表）。",
-   "status": "ongoing",
-   "statusText": "公式本文未確認",
-   "contact": {
-    "note": "公式発表に窓口の記載なし",
-    "src": ""
-   },
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/u-next-holdings%e3%82%b0%e3%83%ab%e3%83%bc%e3%83%97%e3%81%aeusen-trust%e3%81%ab%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%80%81%e5%ae%b6%e8%b3%83%e4%bf%9d%e8%a8%bc%e7%94%b3%e8%be%bc/"
-    ]
-   ],
-   "ind": "建設・不動産",
-   "pendingReason": "公式発表（USEN TRUST 2026/11/18「不正アクセスによるお客様情報流出の可能性に関するお詫びとお知らせ」）のURLが取得資料になく、本文を読めていない。公式文面を manual/ に貼れば反映できる。"
-  },
-  {
    "id": "jins-karte-2611",
    "co": "株式会社ジンズホールディングス（JINSオンラインショップ・JINSアプリ・LINE公式アカウント／委託先 プレイド「KARTE」）",
    "date": "2026-11-17",
@@ -8728,81 +8493,6 @@
    ],
    "ind": "生活サービス・レジャー",
    "pendingReason": "貼り付けの11月25日付お知らせ（パスワード変更推奨）は、件数がなく、漏えいの事実は確認されていないとしている。一方、同文面が参照する「不正ログインによるお客様情報の流出に関するお詫びとお知らせ」（コーポレートサイト）は表題が流出を示すが本文を未確認で、1,001件や項目と一致するか照合できていない。このコーポレートサイトのお知らせ本文（URL付き）を manual/ に貼れば反映できる。漏えいなしと明記されていれば対象外にする。"
-  },
-  {
-   "id": "biccamera-jisha-2611",
-   "co": "株式会社ビックカメラ・株式会社コジマ・株式会社ソフマップ（ビックカメラの一部システム）",
-   "date": "2026-11-27",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 154034,
-   "label": "配信情報等 合計154,034件（報道）",
-   "st": "p",
-   "items": [
-    "name",
-    "addr",
-    "tel",
-    "mail"
-   ],
-   "itemsText": "報道：配送情報（氏名・住所・電話番号・配送商品・配送日）1,160件、法人顧客情報（メールアドレス・担当者氏名）152,874件",
-   "notIncl": "",
-   "who": [
-    "cust",
-    "biz"
-   ],
-   "sum": "報道によれば、ビックカメラの一部システムで侵入の痕跡が見つかり、3社の配送情報と法人顧客情報に漏洩のおそれがあると11月27日に共同発表された。アララ関連・法人向け問い合わせフォームの事案とは別。",
-   "status": "ongoing",
-   "statusText": "報道ベース。公式発表本文は未確認。",
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/biccamera-kojima-sofmap-154034-data-breach-202611/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "公式発表（https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf）は error:ReadTimeout で本文を読めず、件数・項目を公式本文で照合できていない。自動取得不可。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
-   "id": "eneos-official-app-2611",
-   "co": "ENEOS株式会社（ENEOS公式アプリ）",
-   "date": "2026-11-25",
-   "announced": "2026-11-25",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "who": [
-    "unk"
-   ],
-   "sum": "ENEOS公式アプリのシステムで第三者による不正アクセスを検知し、11月25日16時頃からサービスを停止。お客さま情報の漏洩の有無と影響範囲を調査中。",
-   "status": "ongoing",
-   "statusText": "2026年11月25日公表。漏洩の有無は調査中。アプリ公式サイトの掲示では11月26日にサービス再開（本文は未読）。",
-   "resp": "サービス停止、事実関係と漏洩の有無の調査。不審メール・SMS・電話への注意を呼びかけ。",
-   "contact": {
-    "note": "ENEOS公式アプリヘルプデスクのお問い合わせフォーム（URLの記載なし）",
-    "src": "https://www.eneos.co.jp/announcement/20261125.html"
-   },
-   "official": [
-    [
-     "ENEOS公式アプリへの不正アクセス検知による利用停止について（お詫び）（2026/11/25）",
-     "https://www.eneos.co.jp/announcement/20261125.html"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/eneos-official-app-unauthorized-access-20261125/"
-    ]
-   ],
-   "ind": "エネルギー",
-   "pendingReason": "公式発表（11/25）は不正アクセスの検知とサービス停止のみで、情報漏えいの確認・可能性は未記載（有無を調査中）。漏えい確認または可能性の公表を待つ。"
   },
   {
    "id": "nhk-culture-center-2611",
@@ -9073,35 +8763,6 @@
    "pendingReason": "自動取得不可（公式PDF royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf・Notice_and_Apology_20261118.pdf が http403）。manual/ に公式文面を貼れば反映できる。"
   },
   {
-   "id": "viewcard-vwsnet-2612",
-   "co": "株式会社ビューカード（VIEW's NET／ビューカードアプリ）",
-   "date": "2026-12-02",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 4838,
-   "label": "4,838件",
-   "st": "c",
-   "items": [],
-   "itemsText": "氏名、性別、生年月日、電話番号、住所（報道ベース）。クレジットカード番号は未確認",
-   "who": [
-    "cust"
-   ],
-   "sum": "VIEW's NETへの不正アクセスで会員情報4,838件が漏えいしたと報じられた。2026年10月の別事案（viewcard-2610）とは別の報道。",
-   "status": "ongoing",
-   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/viewcard_views_net_data_breach_4838_20261202/"
-    ]
-   ],
-   "ind": "金融・保険",
-   "pendingReason": "自動取得不可（inboxの公式欄はFAQページのみで、12月2日付の公式発表本文を取得できていない）。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "cyber-records-kumamoto-2612",
    "co": "株式会社サイバーレコード（熊本県ふるさと納税業務の委託先）",
    "date": "2026-12-01",
@@ -9130,36 +8791,6 @@
    ],
    "ind": "公共機関",
    "pendingReason": "自動取得不可（公式発表（熊本県・サイバーレコード）の本文がinboxになく、報道（熊日・FNN）のみ）。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
-   "id": "aoki-orihica-akuru-2612",
-   "co": "株式会社AOKI（AOKI・ORIHICA公式オンラインショップ／再委託先 アクル）",
-   "date": "2026-12-02",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認（報道ベース）",
-   "who": [
-    "cust"
-   ],
-   "sum": "再委託先アクルへの不正アクセスにより、公式オンラインショップの個人情報が漏えいした恐れがあると報じられた。",
-   "status": "ongoing",
-   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/aoki_orihica_akuru_data_breach_20261202/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "自動取得不可（TDnet（nikkei.com/nkd/disclosure/tdnr/20261202590494/）は本文が取得できず thin）。manual/ に公式文面を貼れば反映できる。"
   },
   {
    "id": "anrakutei-2612",
@@ -9312,6 +8943,162 @@
    ],
    "ind": "大学・学校",
    "pendingReason": "自動取得不可（公式発表は「対象に含まれるか調査中」で、漏えいの可能性の確認には至っていない）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "recruit-zexy-zebra-2612",
+   "co": "株式会社リクルート（ブライダル事業者向けシステム「zebra」・リクルートID）",
+   "date": "2026-12-04",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 16420,
+   "label": "最大16,420件（関連のリクルートIDは最大238件）",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "work",
+    "id"
+   ],
+   "itemsText": "報道ベース：氏名、所属会社・部署、住所、メールアドレス、電話番号、zebra IDなど",
+   "sum": "zebraへの不正アクセスで利用者情報が漏えいしたおそれがあると報じられた。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "official": [
+    [
+     "『zebra』への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ（zebraログインページ掲載・2026/12）",
+     "https://cszebra.zexy.net/id/login/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/recruit-zexy-zebra-data-breach-16420-recruit-id-238-2026/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可（公式 https://cszebra.zexy.net/id/login/ が403）。date は報道の収集日（公式発表日は未確認）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "ks-holdings-cache-2612",
+   "co": "株式会社ケーズホールディングス（ケーズデンキのアプリ・通販サイト・出張修理Web受付）",
+   "date": "2026-12-02",
+   "cause": "config",
+   "types": [
+    "設定ミス・不具合"
+   ],
+   "n": 317,
+   "label": "最大317件",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "birth",
+    "mail"
+   ],
+   "itemsText": "報道ベース：氏名のみ155件、氏名・住所・電話・生年月日・性別・メール・会員番号162件",
+   "sum": "キャッシュ設定の誤りで、他の会員の個人情報が表示された可能性があると報じられた。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "official": [
+    [
+     "当社アプリ・通販サイトにおける表示不具合に関するお詫びと報告（2026/12/2）",
+     "https://www.ksdenki.co.jp/news/cms-assets/2026/12/02/newsrelease_20261202_01.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/ksdenki-cache-misconfiguration-personal-data-exposure-317/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（公式PDF https://www.ksdenki.co.jp/news/cms-assets/2026/12/02/newsrelease_20261202_01.pdf が ReadTimeout、WebFetchでも取得できず）。manual/ に公式文面を貼れば反映できる。",
+   "who": [
+    "cust"
+   ]
+  },
+  {
+   "id": "toysrus-app-2612",
+   "co": "トイザらス・ベビーザらス（公式アプリの顧客情報管理システム／オペレーションシェアードサービス）",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "addr",
+    "tel",
+    "name",
+    "birth"
+   ],
+   "itemsText": "報道ベース：会員の住所・携帯電話番号、子どもの名前・生年月日・性別、ポイント情報など",
+   "sum": "公式アプリが接続する顧客管理システムに不正アクセスがあり、漏えいのおそれがあると報じられた。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "official": [
+    [
+     "公式発表PDF（2026/12/2、本文未読）",
+     "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/toysrus-babiesrus-app-unauthorized-access-20261202/"
+    ],
+    [
+     "ITmedia NEWS",
+     "https://www.itmedia.co.jp/news/article/2612/03/2000003672/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（公式PDF https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf が403）。manual/ に公式文面を貼れば反映できる。",
+   "who": [
+    "cust"
+   ]
+  },
+  {
+   "id": "koryu-2612",
+   "co": "公益財団法人日本台湾交流協会",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "約5万件（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（報道ではパスポート番号、研究テーマなど）",
+   "sum": "不正アクセスで約5万件の個人情報が漏えいしたと報じられた。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "official": [
+    [
+     "日本台湾交流協会の公式お知らせ（2026/12、本文未読）",
+     "https://www.koryu.or.jp/news/kojinjyoho-202612.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/japan-taiwan-exchange-association-data-breach-50000/"
+    ],
+    [
+     "フォーカス台湾",
+     "https://japan.focustaiwan.tw/society/202612020002"
+    ]
+   ],
+   "ind": "団体",
+   "pendingReason": "自動取得不可（公式 https://www.koryu.or.jp/news/kojinjyoho-202612.html が503）。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }

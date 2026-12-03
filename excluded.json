@@ -944,6 +944,17 @@
     "https://kabu.com/company/pressrelease/20261124_1.html"
    ],
    "checked": "2026-12-03"
+  },
+  {
+   "id": "eneos-official-app-2611",
+   "co": "ENEOS株式会社（ENEOS公式アプリ）",
+   "date": "2026-11-25",
+   "reason": "11月26日の公式発表（サービス再開のお知らせ）で、調査の結果、顧客の個人情報の漏えいがなかったことを確認したと明記。",
+   "official": [
+    "https://www.eneos.co.jp/announcement/20261125.html",
+    "https://www.eneos.co.jp/announcement/20261126.html"
+   ],
+   "checked": "2026-12-04"
   }
  ]
 }
