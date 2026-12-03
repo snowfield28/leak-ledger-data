@@ -1,0 +1,118 @@
+URL: https://breachnews.com/ransomware/foxconn-hon-hai-cyberattack-whitearmor/
+
+Foxconn Confirms Cyberattack as WhiteArmor Claims 55GB
+Skip to content
+Home
+ > 
+Ransomware
+ > 
+Foxconn Confirms Cyberattack as WhiteArmor Raises Its Data Theft Claim to 55GB
+Foxconn Confirms Cyberattack as WhiteArmor Raises Its Data Theft Claim to 55GB
+ Hon Hai says some Foxconn group systems were hit by a cyberattack and servers are secured, as WhiteArmor now claims 55GB of stolen data. 
+ m00s3c 
+December 2, 2026
+ Manufacturing 
+ High Severity 
+ December 3, 2026 
+Photo: Chali Pittman / WORT News, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons. Cropped, color graded and text added.
+Foxconn parent Hon Hai Precision Industry has confirmed that some of its group information systems were hit by a cyberattack, days after the WhiteArmor ransomware gang listed the company on its leak site and demanded $15 million in Bitcoin.
+In a 
+statement filed with the Taiwan Stock Exchange and the London Stock Exchange
+ on December 2, 2026, Hon Hai said “certain information systems of the Group were subjected to a cyberattack” and noted that WhiteArmor “claimed on the dark web to have obtained 55 GB of sensitive data.” The company did not confirm that any data was stolen.
+What Hon Hai said in its filing
+The disclosure was posted to Taiwan’s market information system at 6:13 PM Taiwan time on December 2 (5:13 AM ET) and released through the London Stock Exchange’s RNS service about two and a half hours later. According to the filing:
+The group’s cybersecurity team followed its standard incident response procedures.
+The team has 
+secured the compromised servers
+ and 
+patched the relevant security vulnerabilities
+.
+Hon Hai will keep running thorough inspections and strengthen its security measures.
+The company’s operations “remain normal, with no material impact on its finances or business.”
+It does not expect any insurance payout tied to the incident.
+The statement did not say which Foxconn sites or business units were affected, which systems were breached, when the intrusion began, or whether employee, job applicant or supplier data was taken. Taiwan’s Liberty Times, citing BreachNews’ earlier report on the listing, noted that Hon Hai did not disclose the location of the attack, the systems involved or the actual extent of any data leak.
+The company’s wording also leaves open the question of how the attackers got in. Saying it patched “relevant security vulnerabilities” suggests at least one flaw was used in the intrusion, but Hon Hai did not name a product or vulnerability.
+WhiteArmor’s claim has grown from 12GB to 55GB
+When 
+BreachNews first reported the listing on November 29
+, WhiteArmor claimed to hold 30,120 files totaling 12 GB, including 205,512 job candidate records with Chinese national ID numbers, 1,546 full employee identities, 19,734 supplier records, 236,580 factory station-pass records, 751 bidding sessions and employee vehicle records with home addresses.
+BreachNews checked the WhiteArmor leak site again on December 2. The post, which originally misspelled the company as “Foxxcon,” now reads “Foxconn,” and the total size has been changed to 55 GB. The record counts and the file count of 30,120 are the same as before. The group did not explain the jump in size, and BreachNews has not seen any of the data. The listing still demands $15 million in Bitcoin and still counts down to a files release on December 19, 2026. It had been viewed more than 790 times.
+Source: WhiteArmor leak site, December 2, 2026, redacted by BreachNews
+Taiwanese broadcaster TVBS, citing the Central News Agency, reported that WhiteArmor had made part of the data available as samples. The listing shows a samples file marked “public during timer.” BreachNews did not open or download it.
+What remains unconfirmed
+Hon Hai’s filing is the first time the company has publicly acknowledged an attack since the listing appeared. It confirms an intrusion into group systems and repeats WhiteArmor’s 55 GB figure as a claim, but it does not confirm that the data WhiteArmor describes came from Foxconn systems.
+If the stolen records match the listing, job applicants and factory staff in China would face the most risk. National ID numbers cannot easily be changed and are useful for identity fraud, while home addresses, phone numbers and factory access records can support targeted scams and social engineering. Supplier and bidding data could also help criminals impersonate Foxconn vendors in invoice fraud.
+Current and former Foxconn employees, job applicants and suppliers should be wary of unexpected calls, texts or emails that mention a job application, employee number, factory pass or payment change.
+Second confirmed Foxconn attack this year
+This is the second cyberattack Foxconn has confirmed in 2026. In May, the company said that “some of Foxconn’s factories in North America suffered a cyberattack” after the Nitrogen ransomware gang claimed to have stolen 8 TB of data, 
+the Taipei Times reported
+. There is no public evidence linking that incident to WhiteArmor.
+WhiteArmor began posting victims in October 2026 and has targeted large companies with detailed record lists, multimillion-dollar Bitcoin demands and countdown timers. BreachNews has covered its claims against 
+Eversource Energy
+ and 
+J.B. Hunt, Ryder and Echo Global Logistics
+, and 
+Maersk confirmed data theft from a legacy system
+ while WhiteArmor demanded $5 million. In a recent post on its leak site, the group described itself as focused on data extortion rather than encrypting systems.
+BreachNews will update this story if Hon Hai shares more about the scope of the attack or if WhiteArmor publishes data.
+WhiteArmor has since also 
+listed McLane
+, giving the distributor 48 hours to resume talks.
+Tags:
+data-exfiltration
+double-extortion
+manufacturing
+ m00s3c 
+ Moose (@m00s3c) is the author of BreachNews, focusing on data breach intelligence, dark web monitoring, and threat analysis. His work involves analyzing breach claims, reviewing leaked datasets, and tracking threat actor activity to provide clear, factual reporting. 
+Latest News
+Data Breaches
+Redwire Extortion Group Claims Data Theft from URMC, UChicago Medicine and Liberty Mutual
+ December 3, 2026
+Data Breaches
+ScarlettGroup Allegedly Leaks University of Liverpool Database for Free
+ December 3, 2026
+Cyber Attacks
+Intersolve Takes Dutch Gift Card Platform Offline After Cybersecurity Incident
+ December 3, 2026
+Newsletter signup
+Data breaches, ransomware claims, and cyberattacks as they happen. No fluff.
+Email
+Please wait...
+ Subscribe 
+Thank you for signing up!
+Security tools
+Free trackers and utilities from the BreachNews team.
+01
+Ransomwatch
+Track ransomware groups and victim claims.
+02
+HIPAA Breach Tracker
+Explore healthcare breaches reported to HHS.
+03
+Password Generator
+Generate strong, random passwords.
+Support independent news.
+Every donation goes straight toward keeping this site fast, ad-free, and on top of the breaches that matter.
+Thanks for reading.
+Support the site
+Trending News
+ScarlettGroup Allegedly Leaks University of Liverpool Database for Free
+ December 3, 2026
+INC Ransom Claims 35GB Accenture Data Theft, Including Client Company Files
+ December 1, 2026
+WhiteArmor Ransomware Gang Claims Foxconn HR and Recruitment Data, Demands $15 Million
+ November 29, 2026
+The Gentlemen Ransomware Gang Claims 250GB Data Theft at Ottawa’s Queensway Carleton Hospital
+ December 1, 2026
+INC Ransom Lists Lloyd’s Insurer Brit on Leak Site, Sets 33-Day Countdown
+ November 27, 2026
+Qilin Ransomware Group Lists Aimbridge Hospitality Days After Falcon Claimed 6.2 Million Guest Records
+ December 1, 2026
+Wolters Kluwer Investigates Cyber Incident After Dire Wolf Claims 18TB Data Theft
+ November 30, 2026
+The Gentlemen Claims NVIDIA Chip Designs, Auctions Alleged Rubin and Vera Documents
+ November 29, 2026
+Fittleworth Medical Allegedly Breached as ScarlettGroup Claims NHS Patient and Payroll Data
+ November 29, 2026
+AFP Confirms Cyberattack on News Platform Used by Media Clients Worldwide
+ November 27, 2026
