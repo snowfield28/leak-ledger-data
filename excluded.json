@@ -955,6 +955,27 @@
     "https://www.eneos.co.jp/announcement/20261126.html"
    ],
    "checked": "2026-12-04"
+  },
+  {
+   "id": "palma-web-2611",
+   "co": "株式会社パルマ（Webサービス）",
+   "date": "2026-11-10",
+   "reason": "11月19日の続報で、これまでの調査において顧客・取引先の個人情報や非公開の契約・取引情報の流出を示す事実は確認されていないと公表（取得されたのはシステム設定情報の一部と、公開されている物件・見積情報）。",
+   "official": [
+    "https://www.palma.jp/news/2833/",
+    "https://www.palma.jp/news/2794/"
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "minato-city-bears-karte-2611",
+   "co": "港区（産前産後家事・育児支援サービス等／委託先 ベアーズ・プレイド「KARTE」）",
+   "date": "2026-11-19",
+   "reason": "委託先ベアーズが使うKARTEで一部の顧客情報の流出があったが、港区の事業で登録された利用者情報の漏えいはなかったことを確認したと区が発表している。",
+   "official": [
+    "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261119_3.html"
+   ],
+   "checked": "2026-12-05"
   }
  ]
 }
