@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -325,35 +325,6 @@
    "auto": true,
    "ind": "病院・医療",
    "pendingReason": "10/14再確認：報道（セキュリティ対策Lab p=42860）で、10月6日の病院発表の内容（患者IDの写った手術野・標本の画像約200枚を保存した電子記録媒体を紛失、パスワード保護なし、流出は未確認だが否定できない、対象患者へ個別連絡）を把握。ただし公式PDFは検索結果に出せずWebFetchも拒否（PROVENANCE_REQUIRED）、病院トップにも告知が見当たらず照合できない"
-  },
-  {
-   "id": "obihiro-post",
-   "co": "日本郵便（帯広郵便局）",
-   "date": "2026-09-30",
-   "types": [
-    "内部不正"
-   ],
-   "cause": "insider",
-   "n": null,
-   "label": "未公表",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "社員が業務で知った個人情報を不正に利用した。集計サイトや記事の見出しに基づく情報で、詳細は公式発表で確認が必要。",
-   "status": "ongoing",
-   "statusText": "この台帳では初報の内容のみ把握。続報は未確認。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "SmartScope（国内漏えい事案の集計一覧）",
-     "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/"
-    ]
-   ],
-   "auto": true,
-   "ind": "運輸・交通",
-   "pendingReason": "10/14再確認：日本郵便＋帯広郵便局で検索したが、本件の公式発表も報道も見つからなかった（出てきたのは郵便局アプリの不正アクセス等の別件）。情報源は集計サイトのみのまま"
   },
   {
    "id": "saitama-city-medical-staff",
@@ -7395,41 +7366,6 @@
    "pendingReason": "公式発表（2026/11/5）を読んだが「漏えい」の記載がなく、影響範囲調査中。漏えいの有無が公表されれば再確認する。"
   },
   {
-   "id": "yamaguchi-buchieco-arara-2611",
-   "co": "山口県（ぶちエコやまぐち省エネ家電等購入支援キャンペーン／委託事業者のメール配信 アララ）",
-   "date": "2026-11-06",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": 25911,
-   "label": "最大25,911件（申請者24,787件・店舗1,124件）",
-   "st": "p",
-   "items": [
-    "mail"
-   ],
-   "itemsText": "メールアドレス（氏名等は含まれない、と報道）",
-   "notIncl": "",
-   "who": [
-    "cust",
-    "biz"
-   ],
-   "sum": "委託事業者（JTB・ギフトパッド共同企業体）が利用するアララメッセージへの不正アクセスで、申請者と参加店舗のメールアドレスが漏えいした恐れがあると県が発表した（報道ベース）。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文で未照合（報道ベース）。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/yamaguchi_buchieco_arara_email_leak_risk_25911_20261106/"
-    ]
-   ],
-   "ind": "公共機関",
-   "pendingReason": "県の公式発表本文が取得できず（取得できたのは県の事業概要ページと報道転載のみ）。件数は報道による。公式URLの確認後に反映。"
-  },
-  {
    "id": "miyazaki-city-smart-shinsei-arara-2611",
    "co": "宮崎市（スマート申請システム／委託先 TKC・メール送信 アララ）",
    "date": "2026-11-05",
@@ -7509,7 +7445,7 @@
     ]
    ],
    "ind": "通信・IT",
-   "pendingReason": "自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。teket公式ページ（corporate.teket.jp）は本文がJS描画で取得できず、主催者の転記と報道で補った。"
+   "pendingReason": "12/6再確認：公式ページ（https://corporate.teket.jp/news/privacy_261108、https://corporate.teket.jp/news/2026-11-incident）はいずれも本文を自動取得できない（JS描画）。manual/ に公式文面を貼れば反映できる。"
   },
   {
    "id": "fwd-life-navi-2611",
@@ -7856,7 +7792,7 @@
     ]
    ],
    "ind": "製造",
-   "pendingReason": "2026/11/13付の公式発表の再確認でも、情報の外部流出の有無・範囲は調査中とするのみで個人情報への言及がない。犯行声明側の主張は公式の裏付けがないため採用しない。続報待ち。",
+   "pendingReason": "12/6再確認：公式第2報（https://www.eicoh.com/news/detail/129、2026/11/24）は保有情報の一部の開示を確認したとするが、個人情報には触れていない。続報待ち。",
    "last": "2026-11-24"
   },
   {
@@ -8055,7 +7991,7 @@
     ]
    ],
    "ind": "製造",
-   "pendingReason": "公式第三報（2026/11/25、日経会社情報DIGITAL掲載の適時開示）は有料会員限定で本文を読めず、第二報までの本文では個人情報の漏えいは確認できない。報道では外部ストレージへのデータ送信を確認、個人情報の含有は調査中。自動取得不可（有料会員限定）。manual/ に第三報の公式文面を貼れば反映できる。",
+   "pendingReason": "12/6再確認：公式第三報（https://www.osaki.co.jp/ja/notice/20261125.html）を確認。社内システムから外部へのデータ送信は確認されたが、個人情報が含まれるかは調査中。個人情報の漏えいの可能性が明記されるまで保留。",
    "last": "2026-11-25"
   },
   {
@@ -8363,44 +8299,6 @@
    "pendingReason": "記事（inbox）に組織自身の公式発表URLがなく、検索でも該当の公式ページを特定できなかった（運営企業の正式名も未確認）。manual/ に公式文面（URL付き）を貼れば反映できる。"
   },
   {
-   "id": "nhk-culture-center-2611",
-   "co": "株式会社NHK文化センター",
-   "date": "2026-11-29",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 1210000,
-   "label": "約121万人分",
-   "st": "c",
-   "items": [
-    "name",
-    "addr",
-    "tel"
-   ],
-   "itemsText": "講座受講者の氏名、住所、電話番号など",
-   "notIncl": "口座番号、クレジットカード情報",
-   "who": [
-    "cust"
-   ],
-   "sum": "同社サイトが不正アクセスを受け、ホームページで過去に利用登録した人と過去5年間に各地のセンターで受講を申し込んだ人の個人情報が漏えいした。システム保守業者からの連絡を受け11月28日夜にサイトを公開停止。",
-   "status": "ongoing",
-   "statusText": "共同通信の報道（11月29日）による。",
-   "resp": "センターのホームページの公開を停止し再発防止に取り組むとしている。",
-   "src": [
-    [
-     "共同通信（OANDA配信）",
-     "https://www.oanda.jp/lab-education/market_news/kn_2026112901000881/"
-    ],
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/nhk_culture_center_data_breach_1210000/"
-    ]
-   ],
-   "ind": "人材・教育・業務支援",
-   "pendingReason": "公式発表を開けない（nhk-cul.co.jpは504エラー、検索でも公式ページ未発見）。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "tottori-police-insider-2611",
    "co": "鳥取県警察（警察官による情報漏えい）",
    "date": "2026-11-20",
@@ -8509,7 +8407,7 @@
     ]
    ],
    "ind": "小売・EC",
-   "pendingReason": "2026/12/5再確認。公式のお知らせは一部会員アカウントへの不正アクセス・サービス停止・アカウント情報の変更や不正注文への対応を述べるのみで、個人情報の漏えいに触れていない。ScanNetSecurityの記事にも漏えいの記載はない。個人情報への影響を説明するFAQ（zendesk）は検索で特定できず未取得。manual/ にFAQ文面を貼れば反映できる（漏えいの可能性があれば台帳へ、なしと明記なら対象外）。",
+   "pendingReason": "12/6再確認：公式お知らせ（news20261127_1）は一部会員アカウントへの不正アクセスを述べるのみで個人情報の漏えいに触れていない。個人情報への影響のFAQは自動取得できず、manual/ に貼れば反映できる。公式: https://amway-jpn.zendesk.com/hc/ja/articles/56075687649812",
    "occurred": "2026-11-26"
   },
   {
@@ -8607,35 +8505,6 @@
    "pendingReason": "自動取得不可（公式サイトのPDF https://www.anrakutei.co.jp/ir/2026/20261202_01.pdf が取得エラー）。manual/ に公式文面を貼れば反映できる。"
   },
   {
-   "id": "houyhnhnm-2612",
-   "co": "フイナム（HOUYHNHNM）運営会社",
-   "date": "2026-12-01",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "who": [
-    "unk"
-   ],
-   "sum": "サイトへの不正アクセスで一時停止し、バックアップから復旧したが、一部で個人情報への影響が調査されていると報じられた。",
-   "status": "ongoing",
-   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/houyhnhnm_unauthorized_access_backup_restore_20261201/"
-    ]
-   ],
-   "ind": "メディア・出版",
-   "pendingReason": "自動取得不可（運営会社の公式発表本文を取得できず（トップページと報道のみ））。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "medicalnote-2612",
    "co": "株式会社メディカルノート",
    "date": "2026-12-01",
@@ -8667,7 +8536,7 @@
     ]
    ],
    "ind": "医療・製薬",
-   "pendingReason": "公式ページは見つかったが、自動では冒頭の説明文（利用者の個人情報の一部が漏洩した旨、途中で切れる）しか取得できず、本文（件数・項目・窓口）を読めない（JS描画の可能性）。manual/ に公式文面を貼れば反映できる。"
+   "pendingReason": "12/6再確認：公式ページ（https://medicalnote.co.jp/posts/klyniEA8、12/2追記あり）は冒頭の説明文しか自動取得できない。manual/ に公式文面を貼れば反映できる。"
   },
   {
    "id": "keio-sfc-chatplus-2612",
@@ -8741,46 +8610,6 @@
    ],
    "ind": "通信・IT",
    "pendingReason": "自動取得不可（公式 https://cszebra.zexy.net/id/login/ が403）。date は報道の収集日（公式発表日は未確認）。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
-   "id": "ks-holdings-cache-2612",
-   "co": "株式会社ケーズホールディングス（ケーズデンキのアプリ・通販サイト・出張修理Web受付）",
-   "date": "2026-12-02",
-   "cause": "config",
-   "types": [
-    "設定ミス・不具合"
-   ],
-   "n": 317,
-   "label": "最大317件",
-   "st": "p",
-   "items": [
-    "name",
-    "addr",
-    "tel",
-    "birth",
-    "mail"
-   ],
-   "itemsText": "報道ベース：氏名のみ155件、氏名・住所・電話・生年月日・性別・メール・会員番号162件",
-   "sum": "キャッシュ設定の誤りで、他の会員の個人情報が表示された可能性があると報じられた。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "official": [
-    [
-     "当社アプリ・通販サイトにおける表示不具合に関するお詫びと報告（2026/12/2）",
-     "https://www.ksdenki.co.jp/news/cms-assets/2026/12/02/newsrelease_20261202_01.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/ksdenki-cache-misconfiguration-personal-data-exposure-317/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "自動取得不可（公式PDF https://www.ksdenki.co.jp/news/cms-assets/2026/12/02/newsrelease_20261202_01.pdf が ReadTimeout、WebFetchでも取得できず）。manual/ に公式文面を貼れば反映できる。",
-   "who": [
-    "cust"
-   ]
   },
   {
    "id": "toysrus-app-2612",
@@ -8905,7 +8734,7 @@
     ]
    ],
    "ind": "エネルギー",
-   "pendingReason": "公式PDFはWebFetchがサイト側エラー（client_error）で取得できず。公式のプレスリリース一覧で表題と日付のみ確認。manual/ に公式文面を貼れば反映できる。",
+   "pendingReason": "12/6再確認：公式PDFとプレスリリース一覧がサイト側エラーで取得できず。manual/ に公式文面を貼れば反映できる。公式: https://www.tohogas.co.jp/corporate-n/press/__icsFiles/afieldfile/2026/12/03/press_20261203_2.pdf",
    "announced": "2026-12-03",
    "occurred": "2026-12-02",
    "notIncl": "クレジットカード情報、公的証明書（報道による）",
@@ -8918,45 +8747,6 @@
     ],
     "src": "https://selectra.jp/energy/news/tohogas-tohobiznex-unauthorized-access-2026"
    }
-  },
-  {
-   "id": "33bank-karte-2612",
-   "co": "株式会社三十三銀行（三十三銀行アプリ／プレイド「KARTE」）",
-   "date": "2026-12-03",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": 753,
-   "label": "753件（二次情報）",
-   "st": "p",
-   "items": [
-    "id"
-   ],
-   "itemsText": "検索結果の記事表題ではお客さま管理番号（公式本文で要確認）",
-   "who": [
-    "unk"
-   ],
-   "sum": "三十三銀行アプリで利用する外部サービス「KARTE」への不正アクセスによる情報漏えいの公表。件数と項目は公式本文を読めていない。フリーローン（保証会社経由）の件とは別。",
-   "status": "ongoing",
-   "statusText": "公式本文は未確認。",
-   "resp": "公式本文は未確認。",
-   "official": [
-    [
-     "当行アプリで利用する外部サービス「KARTE」における不正アクセスによる情報漏洩に関するお知らせ（2026/12/3）",
-     "https://www.33bank.co.jp/release/back-number/2026/pdf/20261203.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "atsoho",
-     "https://atsoho.com/blog/33bank-app-karte-data-breach"
-    ]
-   ],
-   "ind": "金融・保険",
-   "pendingReason": "公式PDFのURLは銀行トップページの内容で確認したが、WebFetchが取得を許可せず（PROVENANCE_REQUIRED）本文を読めなかった。件数753件は検索結果の記事表題のみが根拠。manual/ に公式文面を貼れば反映できる。",
-   "group": "karte"
   },
   {
    "id": "eed-marble-asp-2612",
@@ -8999,7 +8789,7 @@
     ]
    ],
    "ind": "通信・IT",
-   "pendingReason": "自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。公式PDF（xj-storage）は WebFetch が取得を許可せず本文未確認。公式: https://contents.xj-storage.jp/xcontents/AS80446/857917bf/ec2b/4666/9449/d2d47d080f50/140120261202590768.pdf"
+   "pendingReason": "12/6再確認：自動取得不可（公式PDFは xj-storage の robots 拒否）。manual/ に公式文面を貼れば反映できる。公式: https://contents.xj-storage.jp/xcontents/AS80446/857917bf/ec2b/4666/9449/d2d47d080f50/140120261202590768.pdf"
   },
   {
    "id": "tripla-link-2612",
@@ -9069,7 +8859,7 @@
    ],
    "src": [],
    "ind": "通信・IT",
-   "pendingReason": "自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。公式ページは WebFetch でタイトルと途中で切れた説明文しか取得できず、件数・項目・対応・窓口を確認できない。日付は公式URLの番号（261203）からの仮置きで、本文で要確認。公式: https://smartcamp.co.jp/news/information/article/261203"
+   "pendingReason": "12/6再確認：公式ページ（https://smartcamp.co.jp/news/information/article/261203）は冒頭の説明文しか自動取得できない。manual/ に公式文面を貼れば反映できる。"
   },
   {
    "id": "b-en-g-ransomware-2612",
@@ -9208,100 +8998,214 @@
    "pendingReason": "自動取得不可（町公式ページはhttpsからhttpへ転送され、取得ツールで本文を開けない）。manual/ に公式文面を貼れば反映できる。件数・日付は報道のみ。"
   },
   {
+   "id": "osakagas-unauthorized-2612",
+   "co": "大阪ガス株式会社（マイ大阪ガスなど）",
+   "date": "2026-12-04",
    "cause": "cyber",
    "types": [
-    "委託先経由",
     "不正アクセス"
    ],
    "n": null,
-   "label": "未公表",
+   "label": "調査中",
    "st": "p",
    "items": [],
    "itemsText": "項目は公表資料で要確認",
+   "sum": "12月3日の不正アクセスを受けて一部サービスを停止。",
    "status": "ongoing",
+   "statusText": "続報待ち。",
    "resp": "",
-   "src": [],
-   "group": "karte",
-   "id": "daiken-karte-2612",
-   "co": "DAIKEN株式会社（委託先 プレイド「KARTE」）",
-   "date": "2026-12-02",
-   "ind": "製造",
-   "who": [
-    "unk"
-   ],
-   "sum": "プレイドの「KARTE」への不正アクセスに関係するとみられる重要なお知らせ。公式本文は未確認。",
-   "statusText": "公式本文未確認。",
    "official": [
     [
-     "DAIKEN：重要なお知らせ（日付はURLからの推定 2026/12/2）",
-     "https://www.daiken.jp/importantnotice/detail/20261202004755.html"
+     "当社システムへの不正アクセスについて（2026/12/4）",
+     "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html"
     ]
    ],
-   "pendingReason": "自動取得不可（WebFetchが取得を許可しない）。manual/ に公式文面を貼れば反映できる。日付はURLの数字からの推定で、内容・件数も未確認。"
+   "src": [
+    [
+     "SBクリエイティブ（ビジネス+IT）",
+     "https://www.sbbit.jp/article/cont1/189041"
+    ]
+   ],
+   "ind": "エネルギー",
+   "pendingReason": "公式発表は情報漏洩の有無を含めて調査中とするのみで、個人情報の漏えい・可能性は公表されていない。続報待ち。"
   },
   {
+   "id": "hokuriku-hokulink-point-2612",
+   "co": "北陸電力株式会社（「ほくリンク」の不審なポイント交換）",
+   "date": "2026-12-04",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "sum": "一部の会員に不審なポイント交換完了通知が届き、不正アクセスの疑いでシステムを停止。",
+   "status": "ongoing",
+   "statusText": "続報待ち。",
+   "resp": "",
+   "official": [
+    [
+     "「ほくリンク」関連システムへの不正アクセス疑いに関するお詫びとお願い（2026/12/4）",
+     "https://www.rikuden.co.jp/hokulink/attach/oshirase20261203.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "福井新聞",
+     "https://www.fukuishimbun.co.jp/articles/-/2764028"
+    ]
+   ],
+   "ind": "エネルギー",
+   "pendingReason": "公式発表は個人情報漏えいの有無を調査中とするのみ。12/4のプレスリリースは本文未確認。続報待ち。"
+  },
+  {
+   "id": "kanken-unauthorized-2612",
+   "co": "公益財団法人日本漢字能力検定協会",
+   "date": "2026-12-01",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "sum": "不正アクセスを受けて一部ページを停止。",
+   "status": "ongoing",
+   "statusText": "続報待ち。",
+   "resp": "",
+   "official": [
+    [
+     "不正アクセスに伴う一部ページ停止のお知らせ（第1報）（2026/12/1）",
+     "https://www.kanken.or.jp/kanken/topics/2026/120115862.html"
+    ]
+   ],
+   "src": [],
+   "ind": "団体",
+   "pendingReason": "公式の第1報は個人情報への影響を確認中とするのみ。続報待ち。"
+  },
+  {
+   "id": "yamada-tsukumo-akuru-2612",
+   "co": "株式会社ヤマダデンキ（TSUKUMOの通販／委託先 アクル）",
+   "date": "2026-12-04",
    "cause": "cyber",
    "types": [
     "委託先経由",
     "不正アクセス"
    ],
    "n": null,
-   "label": "未公表",
+   "label": "調査中",
    "st": "p",
    "items": [],
    "itemsText": "項目は公表資料で要確認",
+   "sum": "報道によると、ID、氏名、メールアドレス、電話番号、住所などが流出した可能性があり、人数は確認中。",
    "status": "ongoing",
+   "statusText": "続報待ち。",
    "resp": "",
-   "src": [],
-   "group": "karte",
-   "id": "istyle-cosme-karte-2612",
-   "co": "株式会社アイスタイル（@cosme／委託先 プレイド「KARTE」）",
-   "date": "2026-12-02",
+   "official": [
+    [
+     "ヤマダデンキのお知らせ（本文未確認）（2026/12/4）",
+     "https://www.yamada-denki.jp/information/pdf/261204_1.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "AKIBA PC Hotline!",
+     "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162204.html"
+    ]
+   ],
    "ind": "小売・EC",
-   "who": [
-    "unk"
-   ],
-   "sum": "@cosmeでプレイドの「KARTE」経由の事案があるとの情報。公式本文は未確認。",
-   "statusText": "公式本文未確認。",
-   "official": [
-    [
-     "@cosme：お知らせ（発表日未確認、確認試行 2026/12/5）",
-     "https://www.cosme.net/help/info/id/17122"
-    ]
-   ],
-   "pendingReason": "自動取得不可（WebFetchが取得を許可しない）。manual/ に公式文面を貼れば反映できる。既存の istyle-cosme、istyle-cosme-2611、istyle-cuenote-2610 と別事案かは本文で確認が必要。date は確認を試みた日で、発表日ではない。 date は公式URLの番号と報道まとめからの仮置き。"
+   "pendingReason": "自動取得不可。manual/ に公式文面を貼れば反映できる。公式: https://www.yamada-denki.jp/information/pdf/261204_1.pdf"
   },
   {
+   "id": "noe-rikisha-easyrez-2612",
+   "co": "株式会社エヌオーイー（予約システム「Rikisha Easy REZ」）",
+   "date": "2026-12-03",
    "cause": "cyber",
    "types": [
-    "委託先経由",
     "不正アクセス"
    ],
    "n": null,
-   "label": "未公表",
+   "label": "調査中",
    "st": "p",
    "items": [],
    "itemsText": "項目は公表資料で要確認",
+   "sum": "二次情報によると、予約者の氏名、宿泊情報、メールアドレス、電話番号などが対象。",
    "status": "ongoing",
+   "statusText": "続報待ち。",
    "resp": "",
-   "src": [],
-   "group": "karte",
-   "id": "bears-karte-2611",
-   "co": "株式会社ベアーズ（家事代行／委託先 プレイド「KARTE」）",
-   "date": "2026-11-19",
-   "ind": "生活サービス・レジャー",
-   "who": [
-    "cust"
-   ],
-   "sum": "港区の発表（11月19日更新）によると、ベアーズが利用するプレイドの「KARTE」への不正アクセスで、一部の顧客情報が流出した。港区の事業で登録された利用者情報の漏えいはなかったとしている。",
-   "statusText": "ベアーズ自身の公式発表は未確認。",
-   "official": [
+   "official": [],
+   "src": [
     [
-     "港区：委託先におけるメール配信サービスへの不正アクセスについて（2026/11/19）",
-     "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261119_3.html"
+     "incident-radar",
+     "https://incident-radar.com/incident/noe-rikisha-easyrez/"
     ]
    ],
-   "pendingReason": "ベアーズ自身の公式発表を確認できていない（確認できたのは委託元の一つである港区の発表のみ。12月4日前後の報道も未確認）。ベアーズの公式発表のURLか文面を manual/ に貼れば反映できる。"
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可。manual/ に公式文面を貼れば反映できる。公式: https://www.noe-j.co.jp/news/ （当社利用システムへの不正アクセスのお知らせ）。件数は未公表と伝えられる。date は二次情報による。"
+  },
+  {
+   "id": "logic-carewing-2612",
+   "co": "ロジック（介護向け「Care-wing」）",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "sum": "二次情報によると、利用者の氏名、生年月日、住所などが漏えいし、人数は調査中。",
+   "status": "ongoing",
+   "statusText": "続報待ち。",
+   "resp": "",
+   "official": [
+    [
+     "お知らせ（本文未確認）（2026/12/2）",
+     "https://logic-is.co.jp/news/detail/441/"
+    ]
+   ],
+   "src": [
+    [
+     "incident-radar",
+     "https://incident-radar.com/incident/logic-care-wing/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可。manual/ に公式文面を貼れば反映できる。公式: https://logic-is.co.jp/news/detail/441/ 。date は二次情報による。"
+  },
+  {
+   "id": "chunichi-oshietenavi-2612",
+   "co": "中日新聞社（「中日教えてナビ」）",
+   "date": "2026-12-04",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "sum": "中日新聞の報道の存在を確認したのみで内容は未確認。",
+   "status": "ongoing",
+   "statusText": "続報待ち。",
+   "resp": "",
+   "official": [],
+   "src": [
+    [
+     "中日新聞",
+     "https://www.chunichi.co.jp/article/1348546"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "報道も公式発表も本文を取得できない。公式発表のURLか文面を manual/ に貼れば反映できる。date は仮置き。"
   }
  ]
 }
