@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "itemLabels": {
   "name": "氏名",
   "addr": "住所",
@@ -73229,7 +73229,12 @@
      "https://www.happy-bears.com/news/detail36041/"
     ]
    ],
-   "src": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/bears-data-breach-183886-key-management-information-personal-security/"
+    ]
+   ],
    "ind": "生活サービス・レジャー",
    "verified": "2026-12-06"
   },
@@ -73875,6 +73880,178 @@
    "src": [],
    "ind": "公共機関",
    "verified": "2026-12-06"
+  },
+  {
+   "id": "shobido-goqsystem-2612",
+   "co": "粧美堂株式会社（粧美堂 ONLINE STORE 公式通販・楽天市場店／委託先 GoQSystem）",
+   "date": "2026-12-03",
+   "announced": "2026-12-03",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 9774,
+   "label": "注文9,774件（公式通販3,390件・楽天市場店6,384件の合計）",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "deal"
+   ],
+   "itemsText": "ご注文者様・お届け先様の氏名、住所、電話番号、メールアドレス、ご注文内容",
+   "notIncl": "クレジットカード情報（同システムでは保有していない）",
+   "who": [
+    "cust"
+   ],
+   "sum": "受注管理を委託するGoQSystemのシステムが不正アクセスを受け、自社公式通販サイトと楽天市場店の注文データの一部が外部に漏えいした。件数は店舗別の公表値の合計。",
+   "status": "ongoing",
+   "statusText": "2026年12月3日公表。不正利用等の被害は現時点で確認されていない。",
+   "resp": "漏えいが確認された顧客へ個別に連絡。不審な電話・メール・SMSへの注意喚起。詳細はGoQSystemの公表を参照するよう案内。",
+   "contact": {
+    "mails": [
+     "cs@goqsystem.com",
+     "security-support@shobido-corp.co.jp"
+    ],
+    "note": "cs@goqsystem.comはGoQSystemのご注文者様・お届け先様専用窓口、security-support@shobido-corp.co.jpは粧美堂",
+    "src": "https://www.sho-bionlinestore.jp/contents/news/news-349/"
+   },
+   "official": [
+    [
+     "【重要】外部委託先のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（2026/12/3）",
+     "https://www.sho-bionlinestore.jp/contents/news/news-349/"
+    ],
+    [
+     "同 楽天市場店（2026/12/3）",
+     "https://www.rakuten.co.jp/cocobeaumo/contents/info_261203/"
+    ],
+    [
+     "GoQSystem 第二報（2026/11/13）",
+     "https://goq.co.jp/security-incident-2.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/shobido-goqsystem-data-breach-2026120/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "chuo-city-bears-homehelp-2612",
+   "co": "中央区（ひとり親家庭ホームヘルプサービス（家事援助）／委託先 ベアーズ）",
+   "date": "2026-12-04",
+   "announced": "2026-12-04",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 14,
+   "label": "14件",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "birth",
+    "acct"
+   ],
+   "itemsText": "氏名、住所、電話番号、メールアドレス、生年月日、口座情報、鍵管理情報（対象者により異なる）",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "家事援助を委託する株式会社ベアーズのシステムへの不正アクセスにより、同事業の利用者の個人情報が外部に流出した可能性があると区が公表した。",
+   "status": "ongoing",
+   "statusText": "2026年12月4日公表。委託事業者が原因究明・再発防止措置を進めている。",
+   "resp": "対象者へはメールで連絡済み。委託事業者が侵入経路を遮断し影響範囲を調査中。不審な電話・メール・URLへの注意喚起。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "03-3546-5444",
+      "hours": "福祉保健部子ども子育て支援課"
+     }
+    ],
+    "note": "ファクス 03-3546-2129",
+    "src": "https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/hitorioya/kashitsuke/homehelp1204.html"
+   },
+   "official": [
+    [
+     "ひとり親家庭ホームヘルプサービス（家事援助）における不正アクセスに関するお知らせ（2026/12/4）",
+     "https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/hitorioya/kashitsuke/homehelp1204.html"
+    ],
+    [
+     "ベアーズ 不正アクセスによる個人情報漏洩に関するお知らせ（2026/12/4）",
+     "https://www.happy-bears.com/news/detail36041/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/bears-data-breach-183886-key-management-information-personal-security/"
+    ]
+   ],
+   "ind": "公共機関",
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "boatrace-tamagawa-creansmaerd-2612",
+   "co": "ボートレース多摩川（是政式ポイント生活／委託先 クレアンスメアード）",
+   "date": "2026-12-02",
+   "announced": "2026-12-02",
+   "last": "2026-12-03",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 64913,
+   "label": "64,913アカウント（重複除き61,408名）",
+   "st": "c",
+   "items": [
+    "mail",
+    "id"
+   ],
+   "itemsText": "メールアドレス、ログインパスワード",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "「是政式ポイント生活」サイトを運営するクレアンスメアードのサーバーが不正アクセスを受け、会員の個人情報が外部に取得された。12月2日に一時停止を公表し、12月3日に漏えいを確認したと公表した。",
+   "status": "ongoing",
+   "statusText": "2026年12月3日時点。原因調査中でサービス復旧時期は未定。データの改ざんは確認されていない。",
+   "resp": "サービスを停止。停止中に付与・失効するポイントは復旧後に付与。不審なメール・通知への注意と、同じパスワードを使う他サービスの変更を案内。",
+   "contact": {
+    "mails": [
+     "info@koremasasiki.jp"
+    ],
+    "note": "是政式ポイント生活事務局",
+    "src": "https://www.boatrace-tamagawa.com/modules/news/?news_id=008100"
+   },
+   "official": [
+    [
+     "是政式ポイント生活サイトへの不正アクセスおよび情報漏洩に関するお詫びとお知らせ（2026/12/3）",
+     "https://www.boatrace-tamagawa.com/modules/news/?news_id=008100"
+    ],
+    [
+     "是政式ポイント生活サイトに対する不正アクセスによるサービスの一時停止のお知らせ（2026/12/2）",
+     "https://boatrace-tamagawa.com/modules/news/?news_id=008070"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/boatrace-tamagawa-koremasashiki-data-breach-64913/"
+    ]
+   ],
+   "ind": "生活サービス・レジャー",
+   "verified": "2026-12-07"
   }
  ],
  "statusLabels": {
