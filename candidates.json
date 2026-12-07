@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9116,37 +9116,14 @@
     [
      "AKIBA PC Hotline!",
      "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162204.html"
+    ],
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/yamada-denki-tsukumo-akuru-data-breach-202612/"
     ]
    ],
    "ind": "小売・EC",
-   "pendingReason": "自動取得不可。manual/ に公式文面を貼れば反映できる。公式: https://www.yamada-denki.jp/information/pdf/261204_1.pdf"
-  },
-  {
-   "id": "noe-rikisha-easyrez-2612",
-   "co": "株式会社エヌオーイー（予約システム「Rikisha Easy REZ」）",
-   "date": "2026-12-03",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "sum": "二次情報によると、予約者の氏名、宿泊情報、メールアドレス、電話番号などが対象。",
-   "status": "ongoing",
-   "statusText": "続報待ち。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "incident-radar",
-     "https://incident-radar.com/incident/noe-rikisha-easyrez/"
-    ]
-   ],
-   "ind": "通信・IT",
-   "pendingReason": "自動取得不可。manual/ に公式文面を貼れば反映できる。公式: https://www.noe-j.co.jp/news/ （当社利用システムへの不正アクセスのお知らせ）。件数は未公表と伝えられる。date は二次情報による。"
+   "pendingReason": "自動取得不可（公式PDFは error:ConnectTimeout。2026/12/8もWebFetchで開けず）。manual/ に公式文面を貼れば反映できる。公式: https://www.yamada-denki.jp/information/pdf/261204_1.pdf"
   },
   {
    "id": "logic-carewing-2612",
@@ -9206,6 +9183,75 @@
    ],
    "ind": "メディア・出版",
    "pendingReason": "報道も公式発表も本文を取得できない。公式発表のURLか文面を manual/ に貼れば反映できる。date は仮置き。"
+  },
+  {
+   "id": "matsuyaginza-travel-appleworld-2612",
+   "co": "株式会社松屋（松屋トラベルサロン／外部の旅行予約手配システム）",
+   "date": "2026-12-03",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "sum": "旅行予約手配システムへの不正アクセスで、顧客の予約情報が漏えいした可能性があると公表した（公式ページは見出しのみ取得）。",
+   "status": "ongoing",
+   "statusText": "公式本文の確認待ち。",
+   "resp": "",
+   "official": [
+    [
+     "松屋トラベルサロンが利用する外部会社の旅行予約手配システムへの不正アクセスに伴う「お客様のご予約情報」漏えいの可能性について（2026/12/3）",
+     "https://www.matsuyaginza.com/jp/ginza/notice/20261203"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/noe-appleworld-rikisha-easy-rez-reservation-data-breach-202612/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（thin＝本文がJS描画の可能性。WebFetchでも開けず）。manual/ に公式文面を貼れば反映できる。公式: https://www.matsuyaginza.com/jp/ginza/notice/20261203"
+  },
+  {
+   "id": "seibu-prince-club-2612",
+   "co": "西武ホールディングス（SEIBU PRINCE CLUB）",
+   "date": "2026-12-07",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 2860000,
+   "label": "約286万人（報道による）",
+   "st": "c",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "sum": "報道によると、会員サイトへの不正アクセスで約286万人分の会員情報が漏えいした。パスワードとクレジットカード番号は含まれないと伝えられる。",
+   "status": "ongoing",
+   "statusText": "公式本文の確認待ち。",
+   "resp": "",
+   "official": [
+    [
+     "SEIBU PRINCE CLUB 会員情報への不正アクセスに関するお詫びとお知らせ（本文未確認）（2026/12/7）",
+     "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "NHK",
+     "https://news.web.nhk/newsweb/na/nd-20261207de88006"
+    ],
+    [
+     "SmartScope",
+     "https://smartscope.blog/blog/seibu-prince-club-data-breach-about-2-86-2026"
+    ]
+   ],
+   "ind": "生活サービス・レジャー",
+   "pendingReason": "自動取得不可（公式PDFをWebFetchで開けず）。manual/ に公式文面を貼れば反映できる。公式: https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
   }
  ]
 }

@@ -1006,6 +1006,16 @@
     "https://www.josys.com/jp/news/notice-unauthorized-access-20261204"
    ],
    "checked": "2026-12-06"
+  },
+  {
+   "id": "nippon-chemiphar-2612",
+   "co": "日本ケミファ株式会社",
+   "date": "2026-12-04",
+   "reason": "公式発表（2026/12/4）は不正アクセスの確認とネットワーク遮断を述べ、情報流出の有無は調査中で、現時点で漏えいを裏付ける証跡は確認されていないとしている。漏えいの可能性があるとは書いていない。続報で公表されれば対象に戻す",
+   "official": [
+    "https://www.chemiphar.co.jp/ir/release/2026/20261204_1_nl.pdf"
+   ],
+   "checked": "2026-12-08"
   }
  ]
 }
