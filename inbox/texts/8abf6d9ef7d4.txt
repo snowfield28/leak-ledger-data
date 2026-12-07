@@ -1,0 +1,112 @@
+URL: https://csrc.nist.gov/pubs/ir/7966/final
+
+IR 7966, Security of Interactive and Automated Access Management Using Secure Shell (SSH) | CSRC
+You are viewing this page in an unauthorized frame window.
+This is a potential security issue, you are being redirected to 
+https://csrc.nist.gov
+.
+Official websites use .gov
+A
+.gov
+ website belongs to an official government
+ organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+ (
+Lock
+Locked padlock icon
+) or 
+https://
+ means you’ve safely connected to
+ the .gov website. Share sensitive information only on official,
+ secure websites.
+Information Technology Laboratory
+Computer Security Resource Center
+Publications
+ NIST IR 7966
+Security of Interactive and Automated Access Management Using Secure Shell (SSH)
+Share to Facebook
+Share to X
+Share to LinkedIn
+Share ia Email
+Documentation
+Topics
+Date Published:
+October 2015 
+Author(s)
+Tatu Ylonen (SSH Communications Security)
+, 
+Paul Turner (Venafi)
+, 
+Karen Scarfone (Scarfone Cybersecurity)
+, 
+Murugiah Souppaya (NIST)
+Abstract
+Users and hosts must be able to access other hosts in an interactive or automated fashion, often with very high privileges, for a variety of reasons, including file transfers, disaster recovery, privileged access management, software and patch management, and dynamic cloud provisioning. This is often accomplished using the Secure Shell (SSH) protocol. The SSH protocol supports several mechanisms for interactive and automated authentication. Management of this access requires proper provisioning, termination, and monitoring processes. However, the security of SSH key-based access has been largely ignored to date. This publication assists organizations in understanding the basics of SSH interactive and automated access management in an enterprise, focusing on the management of SSH user keys.
+ Users and hosts must be able to access other hosts in an interactive or automated fashion, often with very high privileges, for a variety of reasons, including file transfers, disaster recovery, privileged access management, software and patch management, and dynamic cloud provisioning. This is...
+See full abstract
+Users and hosts must be able to access other hosts in an interactive or automated fashion, often with very high privileges, for a variety of reasons, including file transfers, disaster recovery, privileged access management, software and patch management, and dynamic cloud provisioning. This is often accomplished using the Secure Shell (SSH) protocol. The SSH protocol supports several mechanisms for interactive and automated authentication. Management of this access requires proper provisioning, termination, and monitoring processes. However, the security of SSH key-based access has been largely ignored to date. This publication assists organizations in understanding the basics of SSH interactive and automated access management in an enterprise, focusing on the management of SSH user keys.
+Hide full abstract
+Keywords
+access control
+; 
+authentication
+; 
+automated access management
+; 
+device authentication
+; 
+interactive access management
+; 
+Secure Shell (SSH)
+; 
+user authentication
+Control Families
+Access Control
+; 
+Audit and Accountability
+; 
+Assessment, Authorization and Monitoring
+; 
+Contingency Planning
+; 
+Identification and Authentication
+; 
+Maintenance
+; 
+Planning
+; 
+Personnel Security
+; 
+Risk Assessment
+; 
+System and Communications Protection
+; 
+System and Information Integrity
+Documentation
+Publication:
+ https://doi.org/10.6028/NIST.IR.7966
+ Download URL
+Supplemental Material:
+None available
+Document History:
+ 10/15/15: 
+IR 7966 (Final)
+Topics
+Security and Privacy
+access control
+, 
+authentication
+, 
+cryptography
+, 
+public key infrastructure
+, 
+risk management
+, 
+security automation
+Laws and Regulations
+Federal Information Security Modernization Act
+, 
+Health Insurance Portability and Accountability Act
