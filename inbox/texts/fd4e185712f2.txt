@@ -1,0 +1,116 @@
+URL: https://www.shippio.io/news/20261204/
+
+【重要】当社への不正アクセスに関するご報告（第四報） | Shippio
+2026/12/04 
+お知らせ
+【重要】当社への不正アクセスに関するご報告（第四報）
+平素はShippioをご利用いただき、誠にありがとうございます。
+2026年10月30日（金）および11月1日（日）から2日（月）にかけて、当社が提供するShippio Platformおよび当社社内システムへの不正アクセスについて、お客様をはじめ、関係する皆様に多大なるご迷惑とご心配をおかけしておりますことを、深くお詫び申し上げます。
+これまでに公表いたしました第一報（
+https://www.shippio.io/news/20261104/
+）、第二報（
+https://www.shippio.io/news/20261105/
+）、第三報（
+https://www.shippio.io/news/20261116/
+）以降、当社内部の調査が完了し、不正に取得された情報の範囲を確定いたしましたので、下記のとおりご報告申し上げます。
+1. 調査の結果
+2026年10月30日（金）、当社が利用していた業務自動化ツールに攻撃者が侵入し、同ツールに保存されていた認証情報が取得されました。
+10月30日（金）および11月1日（日）19時30分頃から11月2日（月）19時05分頃にかけて、取得された認証情報等を用いて、Shippio Platformおよび当社社内システムに対し、複数回にわたる不正アクセスが行われました。
+11月2日（月）朝に攻撃を検知し、同日10時40分にサービスを一時停止し、同日17時38分に、Shippio Platformへの不正アクセスの遮断を完了しました。
+侵入経路の閉鎖、認証情報の無効化、データの復旧およびシステムの修正を行ったうえで、11月5日（木）にお客様向けサービスを再開し、以降安定して稼働しております。
+すべてのシステムの記録を確認し、11月2日（月）19時05分頃以降、攻撃者によるアクセスがないことを確認しております。
+2. 不正に取得された情報の範囲（確定）
+本項にいう「お客様」には、解約済みのお客様、トライアル中のお客様、パートナーとしてご利用いただいているお客様を含め、これまでにShippio Platformをご利用いただいたすべてのお客様を含みます。いずれもAPI・データベース等を通じて取得されたもので、ログ上、攻撃者がお客様向けの画面を閲覧した形跡は確認されておりません。お客様ごとの具体的な影響範囲は、個別にご報告しております。
+(1) Shippio Platform上でお客様にご登録いただいた情報
+※対象となる項目は、お客様のご利用状況により異なります。
+【すべてのお客様】
+会社名、チーム名
+【多くのお客様】
+ユーザー情報（ユーザーID、氏名、メールアドレス）
+シップメント情報（登録されているシップメントの情報）
+ファイル関連情報（書類のファイル名、アップロード日時等。書類の内容は含みません）
+場所情報（場所管理に登録されている情報）
+【一部のお客様】
+シップメントに登録された書類ファイルの内容（該当するお客様には、11月5日（木）以降、個別にご連絡しております）
+ユーザーのパスワードハッシュ（2022年以前に旧方式でパスワードを設定されていたユーザーのみ。パスワードを元に戻せない形に変換した値で、パスワードそのものではありません）
+コンテナ情報、チャット情報、取引先情報、商品マスタ情報、チーム情報、パートナー情報等
+当社フォワーディングサービスに関する情報（同サービスをご利用のお客様の一部。シップメントの日程、請求明細等）
+このほか、ログイン状態を保持するための情報、パスワード再設定用の情報、シップメント共有リンク用の情報も取得されましたが、11月2日（月）から5日（木）にかけてすべて無効化しており、現在は使用できません。
+また、Shippioアカウントをお持ちの方で、2026年10月2日から11月1日までにShippio Platformをご利用になったた方は、ご利用時のIPアドレスも取得されたおそれがあります。なお、ユーザーご本人の電話番号およびクレジットカード情報の取得は確認されておりません。
+(2) 当社社内システムに保存されていた情報
+当社従業員のメールボックス、社内共有ファイル、社内ナレッジ管理ツールの一部の情報が不正に取得されました。また、社内チャットツールについては、一部の従業員の権限でメッセージの検索が行われており、検索結果として投稿が取得されたおそれがあります。
+一部のお取引先に関する企業情報（社名・所在地等）、シップメント情報、業務書類、取引書類（注文書、振込先、領収書等）、お取引先に関する当社保有の資料など
+3. 本人へのご連絡について
+個人情報が漏えいしたおそれのある方には、2026年12月4日（金）午後より、順次当社よりメールにてご連絡いたします。（送信元メールアドレス：privacy@shippio.io）お客様から個人データの取扱いを委託いただいている場合は、お客様と連名でご連絡する場合がございます。
+当社からメールでパスワードや認証情報をお尋ねすることはありません。
+ご連絡がメールで届かない方への対応については、あらためてお知らせいたします。
+4. 二次被害の状況
+現時点で、本件により取得された情報の外部への公開や、当社に対する金銭等の要求は確認されておりません。また、金銭的被害や貨物の不正な引取り等の実害についても、当社が把握している限り、お客様からのご報告は受けておりません。なお、お客様から不審なメールに関するお問い合わせをいただいておりますが、現時点で本件との関連は確認されておりません。
+5. お願い
+なりすましや不審なメール・電話等、不正に取得された連絡先情報やシップメント情報等が悪用される可能性がありますので、ご注意ください。不審なメール・電話を受けられた場合は、下記の窓口までご一報ください。
+シップメント情報（B/L番号等）を悪用した貨物の不正な引取り等のおそれもございます。貨物の引渡し等に関して不審な連絡があった場合には、当社または関係する船会社・事業者にご確認ください。
+請求書の送付先や振込先口座の変更を装った不審な連絡にもご注意ください。振込先の変更等の連絡を受けた場合は、担当営業または下記の窓口にご確認ください。
+旧方式でパスワードを設定されていたユーザーについては、同じパスワードを他のサービスでもご利用の場合、念のため当該サービスのパスワードの変更をお勧めいたします。
+6. 今後について
+引き続き、外部の専門機関による点検の実施と、再発防止に向けたセキュリティ対策の強化を進めてまいります。また、新たにお知らせすべき事実が判明した場合は、速やかにお知らせいたします。
+このような重大な事態が発生したことを厳粛に受け止め、全社を挙げて再発防止と信頼回復に努めてまいります。
+このたびは、多大なるご迷惑とご心配をおかけしておりますことを、重ねて深くお詫び申し上げます。
+株式会社Shippio
+代表取締役 佐藤 孝徳
+お問い合わせ窓口
+※お問い合わせへのご回答に、お時間をいただく場合がございます。ご了承ください。
+【ユーザー様】メール：support@shippio.zohodesk.jp
+【報道関係の方】メール：pr@shippio.io
+[Important] Notice Regarding Unauthorized Access to Our Systems (Fourth Report)
+Thank you for using Shippio.
+We sincerely apologize for the significant inconvenience and concern caused to our customers and all other parties concerned by the unauthorized access to Shippio Platform and our internal systems, which took place on Friday, October 30, 2026, and from Sunday, November 1 to Monday, November 2, 2026.
+Following our First Report (https://www.shippio.io/news/20261104/), Second Report (https://www.shippio.io/news/20261105/), and Third Report (https://www.shippio.io/news/20261116/), we have completed our internal investigation and finalized the scope of the information acquired without authorization. We report the details as set out below.
+1. Findings of the Investigation
+On Friday, October 30, 2026, an attacker gained entry to a business automation tool we were using and acquired the credentials stored in that tool.
+On Friday, October 30, and from around 19:30 JST on Sunday, November 1 to around 19:05 JST on Monday, November 2, the attacker used the acquired credentials and other information to gain unauthorized access to Shippio Platform and our internal systems on multiple occasions.
+We detected the attack on the morning of Monday, November 2, temporarily suspended our service at 10:40 JST the same day, and completed blocking the unauthorized access to Shippio Platform at 17:38 JST the same day.
+After closing the intrusion route, invalidating credentials, restoring data, and fixing our systems, we resumed our services on Thursday, November 5, and they have been operating stably since then.
+We have reviewed the records of all our systems and confirmed that there has been no access by the attacker since around 19:05 JST on Monday, November 2.
+2. Scope of Information Acquired Without Authorization (Finalized)
+In this section, “customers” refers to all customers who have ever used Shippio Platform, including former customers who have cancelled their contracts, customers on a trial, and customers using the platform as partners. All of the information below was acquired through APIs, databases, and similar means, and our logs show no indication that the attacker viewed any customer-facing screens. We are reporting the specific scope of impact to each customer individually.
+(1) Information Registered by Customers on Shippio Platform
+*The applicable items vary depending on each customer’s use of the service.
+[All customers]
+Company name and team name
+[Many customers]
+User information (user ID, name, email address)
+Shipment information (information on registered shipments)
+File-related information (document file names, upload dates and times, etc.; the contents of documents are not included)
+Location information (information registered in location management)
+[Some customers]
+Contents of document files registered to shipments (we have been contacting the affected customers individually since Thursday, November 5)
+User password hashes (only for users who set their passwords using our former method in 2022 or earlier; these are values converted so that the original passwords cannot be restored, and are not the passwords themselves)
+Container information, chat information, business partner information, product master information, team information, connected partner information, etc.
+Information related to our forwarding service (for some customers using that service; shipment schedules, billing details, etc.)
+In addition, information used to keep users logged in, information for password resets, and information for shipment sharing links were also acquired. However, all of this information was invalidated between Monday, November 2 and Thursday, November 5, and can no longer be used.
+Furthermore, for Shippio account holders who used Shippio Platform between October 2 and November 1, 2026, the IP addresses used at that time may also have been acquired. We have not confirmed any acquisition of users’ own phone numbers or credit card information.
+(2) Information Stored in Our Internal Systems
+Some information in our employees’ mailboxes, internal shared files, and our internal knowledge management tool was acquired without authorization. In addition, in our internal chat tool, messages were searched using the permissions of some employees, and posts may have been acquired as search results.
+Corporate information on some of our business partners (company names, addresses, etc.), shipment information, business documents, transaction documents (purchase orders, bank account details for payment, receipts, etc.), materials we hold concerning our business partners, and other information
+3. Notification to Affected Individuals
+Starting in the afternoon of Friday, December 4, 2026, we will notify individuals whose personal information may have been leaked by email from Shippio, on a rolling basis. (Sender address: privacy@shippio.io) Where a customer has entrusted us with the handling of personal data, we may send the notification jointly with that customer.
+We will never ask for your password or authentication information by email.
+We will announce separately how we will respond to individuals whom we are unable to reach by email.
+4. Status of Secondary Harm
+As of today, we have not confirmed any public disclosure of the acquired information or any demand for money or other consideration made to us. To the best of our knowledge, we have also not received any reports from customers of actual harm, such as financial loss or the fraudulent collection of cargo. We have received inquiries from customers about suspicious emails, but at this time we have not confirmed any connection between those emails and this incident.
+5. Requests to Customers
+The contact information, shipment information, and other information acquired without authorization may be misused, for example for impersonation or in suspicious emails or phone calls. Please remain vigilant. If you receive a suspicious email or call, please contact us at the address below.
+Shipment information (such as B/L numbers) may also be misused to fraudulently collect cargo. If you receive any suspicious communication regarding the release of cargo, please check with us or with the relevant shipping line or service provider.
+Please also beware of suspicious communications claiming a change to the billing address or the bank account for payment. If you are notified of a change to bank account details, please confirm it with your sales representative or contact us at the address below.
+If you set your password using our former method and use the same password for other services, we recommend changing your password for those services as a precaution.
+6. Going Forward
+We will proceed with an inspection by an external cybersecurity specialist organization and continue strengthening our security measures to prevent recurrence. If any new facts come to light, we will promptly announce them.
+We take this serious incident with the utmost gravity and will do everything we can, as a company, to prevent recurrence and to regain your trust.
+Once again, we sincerely apologize for the considerable inconvenience and concern this has caused.
+Shippio, Inc.
+Takanori Sato, Representative Director
+Contact
+*Responses to inquiries may take some time. Thank you for your understanding.
+[For users] Email: support@shippio.zohodesk.jp
+[For members of the press] Email: pr@shippio.io
+一覧に戻る

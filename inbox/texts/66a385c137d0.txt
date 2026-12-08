@@ -1,0 +1,529 @@
+URL: https://www.mixpanelstatus.com/
+
+Mixpanel Status
+Subscribe to Updates
+Subscribe
+ x
+ Get email notifications whenever Mixpanel 
+creates
+, 
+updates
+ or 
+resolves
+ an incident.
+Email address:
+Enter OTP:
+Resend OTP in: 
+ seconds 
+ Didn't receive the OTP?
+Resend OTP 
+ This site is protected by reCAPTCHA and the Google 
+Privacy Policy
+ and 
+Terms of Service
+ apply.
+ Get text message notifications whenever Mixpanel 
+creates
+ or 
+resolves
+ an incident.
+Country code:
+Afghanistan (+93)
+Albania (+355)
+Algeria (+213)
+American Samoa (+1)
+Andorra (+376)
+Angola (+244)
+Anguilla (+1)
+Antigua and Barbuda (+1)
+Argentina (+54)
+Armenia (+374)
+Aruba (+297)
+Australia/Cocos/Christmas Island (+61)
+Austria (+43)
+Azerbaijan (+994)
+Bahamas (+1)
+Bahrain (+973)
+Bangladesh (+880)
+Barbados (+1)
+Belarus (+375)
+Belgium (+32)
+Belize (+501)
+Benin (+229)
+Bermuda (+1)
+Bolivia (+591)
+Bosnia and Herzegovina (+387)
+Botswana (+267)
+Brazil (+55)
+Brunei (+673)
+Bulgaria (+359)
+Burkina Faso (+226)
+Burundi (+257)
+Cambodia (+855)
+Cameroon (+237)
+Canada (+1)
+Cape Verde (+238)
+Cayman Islands (+1)
+Central Africa (+236)
+Chad (+235)
+Chile (+56)
+China (+86)
+Colombia (+57)
+Comoros (+269)
+Congo (+242)
+Congo, Dem Rep (+243)
+Costa Rica (+506)
+Croatia (+385)
+Cyprus (+357)
+Czech Republic (+420)
+Denmark (+45)
+Djibouti (+253)
+Dominica (+1)
+Dominican Republic (+1)
+Egypt (+20)
+El Salvador (+503)
+Equatorial Guinea (+240)
+Estonia (+372)
+Ethiopia (+251)
+Faroe Islands (+298)
+Fiji (+679)
+Finland/Aland Islands (+358)
+France (+33)
+French Guiana (+594)
+French Polynesia (+689)
+Gabon (+241)
+Gambia (+220)
+Georgia (+995)
+Germany (+49)
+Ghana (+233)
+Gibraltar (+350)
+Greece (+30)
+Greenland (+299)
+Grenada (+1)
+Guadeloupe (+590)
+Guam (+1)
+Guatemala (+502)
+Guinea (+224)
+Guyana (+592)
+Haiti (+509)
+Honduras (+504)
+Hong Kong (+852)
+Hungary (+36)
+Iceland (+354)
+India (+91)
+Indonesia (+62)
+Iraq (+964)
+Ireland (+353)
+Israel (+972)
+Italy (+39)
+Jamaica (+1)
+Japan (+81)
+Jordan (+962)
+Kenya (+254)
+Korea, Republic of (+82)
+Kosovo (+383)
+Kuwait (+965)
+Kyrgyzstan (+996)
+Laos (+856)
+Latvia (+371)
+Lebanon (+961)
+Lesotho (+266)
+Liberia (+231)
+Libya (+218)
+Liechtenstein (+423)
+Lithuania (+370)
+Luxembourg (+352)
+Macao (+853)
+Macedonia (+389)
+Madagascar (+261)
+Malawi (+265)
+Malaysia (+60)
+Maldives (+960)
+Mali (+223)
+Malta (+356)
+Martinique (+596)
+Mauritania (+222)
+Mauritius (+230)
+Mexico (+52)
+Monaco (+377)
+Mongolia (+976)
+Montenegro (+382)
+Montserrat (+1)
+Morocco/Western Sahara (+212)
+Mozambique (+258)
+Namibia (+264)
+Nepal (+977)
+Netherlands (+31)
+New Zealand (+64)
+Nicaragua (+505)
+Niger (+227)
+Nigeria (+234)
+Norway (+47)
+Oman (+968)
+Pakistan (+92)
+Palestinian Territory (+970)
+Panama (+507)
+Paraguay (+595)
+Peru (+51)
+Philippines (+63)
+Poland (+48)
+Portugal (+351)
+Puerto Rico (+1)
+Qatar (+974)
+Reunion/Mayotte (+262)
+Romania (+40)
+Russia/Kazakhstan (+7)
+Rwanda (+250)
+Samoa (+685)
+San Marino (+378)
+Saudi Arabia (+966)
+Senegal (+221)
+Serbia (+381)
+Seychelles (+248)
+Sierra Leone (+232)
+Singapore (+65)
+Slovakia (+421)
+Slovenia (+386)
+South Africa (+27)
+Spain (+34)
+Sri Lanka (+94)
+St Kitts and Nevis (+1)
+St Lucia (+1)
+St Vincent Grenadines (+1)
+Sudan (+249)
+Suriname (+597)
+Swaziland (+268)
+Sweden (+46)
+Switzerland (+41)
+Taiwan (+886)
+Tajikistan (+992)
+Tanzania (+255)
+Thailand (+66)
+Togo (+228)
+Tonga (+676)
+Trinidad and Tobago (+1)
+Tunisia (+216)
+Turkey (+90)
+Turks and Caicos Islands (+1)
+Uganda (+256)
+Ukraine (+380)
+United Arab Emirates (+971)
+United Kingdom (+44)
+United States (+1)
+Uruguay (+598)
+Uzbekistan (+998)
+Venezuela (+58)
+Vietnam (+84)
+Virgin Islands, British (+1)
+Virgin Islands, U.S. (+1)
+Yemen (+967)
+Zambia (+260)
+Zimbabwe (+263)
+Phone number:
+Change number
+Enter OTP:
+Resend OTP in: 
+30
+ seconds 
+ Didn't receive the OTP?
+Resend OTP 
+Message and data rates may apply. By subscribing you agree to the Atlassian 
+Terms of Service
+, and the Atlassian 
+Privacy Policy
+. This site is protected by reCAPTCHA and the Google 
+Privacy Policy
+ and 
+Terms of Service
+ apply.
+ Get incident updates and maintenance status messages in Slack.
+Subscribe via Slack
+By subscribing you agree to the Atlassian 
+Cloud Terms of Service
+ and acknowledge Atlassian's 
+Privacy Policy
+.
+ Get webhook notifications whenever Mixpanel 
+creates
+ an incident, 
+updates
+ an incident, 
+resolves
+ an incident or 
+changes
+ a component status.
+Webhook URL:
+The URL we should send the webhooks to
+Email address:
+We'll send you email if your endpoint fails
+ This site is protected by reCAPTCHA and the Google 
+Privacy Policy
+ and 
+Terms of Service
+ apply.
+Follow @mixpanelstatus
+ or 
+view our profile
+.
+ Visit our 
+support site
+.
+ Get the 
+Atom Feed
+ or 
+RSS Feed
+.
+ All Systems Operational
+ Uptime over the past 
+90
+ days. 
+View historical uptime.
+ Application Availability
+?
+ Operational
+ Application Availability (US)
+?
+ Operational
+ Application Availability (EU)
+?
+ Operational
+ Application Availability (IN)
+?
+ Operational
+ Data Ingestion
+?
+ Operational
+ Ingestion API Availability (US)
+?
+ Operational
+ Ingestion API Availability (EU)
+?
+ Operational
+ Ingestion API Availability (IN)
+?
+ Operational
+ Warehouse Connectors
+?
+ Operational
+ Data Export
+?
+ Operational
+ JavaScript Library CDN
+?
+ Operational
+ Operational
+ Degraded Performance
+ Partial Outage
+ Major Outage
+ Maintenance
+ Major outage
+ Partial outage
+ No downtime recorded on this day.
+ No data exists for this day.
+ had a major outage.
+ had a partial outage.
+Related
+No incidents or maintenance related to this downtime.
+System Metrics
+Month
+Week
+Day
+ Website Uptime
+Fetching
+ Query API Uptime
+ ?
+Fetching
+ JavaScript Library CDN Uptime
+Fetching
+ Track API Uptime
+ ?
+Fetching
+ People API Uptime
+ ?
+Fetching
+ Export API Uptime
+ ?
+Fetching
+ App Server Uptime
+ ?
+Fetching
+Past Incidents
+Dec 
+ 7
+, 
+2026
+No incidents reported today.
+Dec 
+ 6
+, 
+2026
+No incidents reported.
+Dec 
+ 5
+, 
+2026
+No incidents reported.
+Dec 
+ 4
+, 
+2026
+Authentication issues affecting query/export endpoints
+Resolved
+ -
+The issues recently observed in our platform have been resolved for customers who have taken the appropriate steps outlined below. Please refer to our 
+Trust Center
+ for more information.
+ Dec 
+ 4
+, 
+19:30
+ PST
+Update
+ -
+The authentication issues recently observed in our platform remain under investigation.
+ Dec 
+ 4
+, 
+15:37
+ PST
+Update
+ -
+The authentication issues recently observed in our platform remain under investigation.
+ Dec 
+ 3
+, 
+21:03
+ PST
+Update
+ -
+The authentication issues recently observed in our platform remain under investigation. Refer to the instructions in a previous update to restore account access.
+ Dec 
+ 3
+, 
+15:54
+ PST
+Update
+ -
+We are continuing to investigate the authentication issues recently observed in our platform. As previously communicated, API access has been restored for rotated API secrets, and users can restore access using newly created credentials.
+Instructions for rotating your credentials:
+Service account: 
+https://docs.mixpanel.com/reference/service-accounts#managing-service-accounts
+OAuth Token: 
+https://docs.mixpanel.com/docs/privacy/end-user-data-management#generate-oauth-token
+Instructions for resetting your API secret: 
+https://docs.mixpanel.com/docs/orgs-and-projects/managing-projects#reset-project-api-secret-and-api-key
+ Dec 
+ 3
+, 
+12:01
+ PST
+Update
+ -
+Access using API secrets has been restored for rotated secrets. If you haven't, please reset your API secret and update your integrations to use the new one. Requests using the new secret will now succeed, with no further action needed. Previous API secrets will not be restored.
+Instructions for resetting your API secret: 
+https://docs.mixpanel.com/docs/orgs-and-projects/managing-projects#reset-project-api-secret-and-api-key
+ Dec 
+ 2
+, 
+18:29
+ PST
+Update
+ -
+To restore access to our APIs, please create new credentials and update your integrations to use them. Previous API secrets, GDPR tokens/OAuth tokens, and service accounts will not be restored. Requests that use the old credentials will continue to fail.
+You can find instructions for rotating credentials below:
+Service account: 
+https://docs.mixpanel.com/reference/service-accounts#managing-service-accounts
+OAuth Token: 
+https://docs.mixpanel.com/docs/privacy/end-user-data-management#generate-oauth-token
+If you use an API secret: resetting your API secret does not yet restore access. We're working on a fix and will post an update here once it's in place. In the meantime, you can restore access now by creating a service account using the instructions above.
+A note on our status page: There was no API outage during this time. The authentication error affected the tests behind the System Metrics charts on this page, so they showed downtime that didn't happen. We're replacing these charts with more reliable metrics.
+If you have any questions, feel free to reach out to our support team anytime.
+ Dec 
+ 2
+, 
+10:44
+ PST
+Investigating
+ -
+Our engineering team has detected an issue with authentication causing requests to our query/export endpoints to fail. Creating a new service account and using those credentials will restore your queries to working state. We’ll post updates as soon as possible.
+To recreate a service account please follow the instructions 
+here
+.
+ Dec 
+ 1
+, 
+14:42
+ PST
+Dec 
+ 3
+, 
+2026
+Dec 
+ 2
+, 
+2026
+Dec 
+ 1
+, 
+2026
+Nov 
+30
+, 
+2026
+No incidents reported.
+Nov 
+29
+, 
+2026
+No incidents reported.
+Nov 
+28
+, 
+2026
+No incidents reported.
+Nov 
+27
+, 
+2026
+No incidents reported.
+Nov 
+26
+, 
+2026
+No incidents reported.
+Nov 
+25
+, 
+2026
+No incidents reported.
+Nov 
+24
+, 
+2026
+No incidents reported.
+Nov 
+23
+, 
+2026
+Event Ingestion Issue: /import Endpoint (Project Secret Authentication)
+Postmortem
+ -
+Read details
+ Nov 
+30
+, 
+15:07
+ PST
+Resolved
+ -
+From 11:42 AM CT, Mon Nov 23 to 8:08 AM CT, Tues Nov 24 (17:42 UTC to 14:08 UTC), events sent to the /import API using Project Secret authentication were not stored for a subset of projects. Events sent to /import using Service Account or Project Token authentication were not impacted.
+Data sent during this window with Project Secret auth may need to be resubmitted. If you haven’t already, please migrate to using Service Accounts, as Project Secret authentication will be fully retired on March 3, 2027.
+If you have any questions, feel free to reach out to our support team anytime.
+ Nov 
+23
+, 
+10:00
+ PST
+←
+ Incident History
+Powered by Atlassian Statuspage
