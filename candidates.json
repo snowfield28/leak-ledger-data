@@ -9089,43 +9089,6 @@
    "pendingReason": "公式の第1報は個人情報への影響を確認中とするのみ。続報待ち。"
   },
   {
-   "id": "yamada-tsukumo-akuru-2612",
-   "co": "株式会社ヤマダデンキ（TSUKUMOの通販／委託先 アクル）",
-   "date": "2026-12-04",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "sum": "報道によると、ID、氏名、メールアドレス、電話番号、住所などが流出した可能性があり、人数は確認中。",
-   "status": "ongoing",
-   "statusText": "続報待ち。",
-   "resp": "",
-   "official": [
-    [
-     "ヤマダデンキのお知らせ（本文未確認）（2026/12/4）",
-     "https://www.yamada-denki.jp/information/pdf/261204_1.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "AKIBA PC Hotline!",
-     "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162204.html"
-    ],
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/yamada-denki-tsukumo-akuru-data-breach-202612/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "自動取得不可（公式PDFは error:ConnectTimeout。2026/12/8もWebFetchで開けず）。manual/ に公式文面を貼れば反映できる。公式: https://www.yamada-denki.jp/information/pdf/261204_1.pdf"
-  },
-  {
    "id": "logic-carewing-2612",
    "co": "ロジック（介護向け「Care-wing」）",
    "date": "2026-12-02",
