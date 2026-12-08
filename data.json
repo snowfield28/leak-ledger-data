@@ -74713,6 +74713,68 @@
    "occurred": "2026-11-12",
    "last": "2026-12-07",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "seibu-prince-club-2612",
+   "co": "株式会社西武ホールディングス・株式会社西武・プリンスホテルズワールドワイド（SEIBU PRINCE CLUB）",
+   "date": "2026-12-07",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 2860000,
+   "label": "約286万人",
+   "st": "c",
+   "items": [
+    "name",
+    "birth",
+    "addr",
+    "tel",
+    "mail",
+    "id"
+   ],
+   "itemsText": "お客さま番号（家族の番号を含む）、氏名、生年月日、性別、配偶者の有無、住所、電話番号、メールアドレス、ポイント数、PASMO番号、菊華会情報、アプリ決済に紐づけたカードの枚数（登録があるもの）",
+   "sum": "アプリで会員誌を表示する際に使う仕組みに第三者が直接アクセスを繰り返し、11月19日から12月1日にかけて会員情報が照会され、一部が漏えいした。不審なアクセスは12月4日に判明した。",
+   "status": "ongoing",
+   "statusText": "2026年12月7日公表。「興味・関心事」の登録内容が変更されたかは調査中。",
+   "resp": "不正に使われた経路を停止し、不審な接続元を遮断。対象会員へ順次個別に連絡。個人情報保護委員会など関係当局へ報告を進める。第三者の点検を含め安全対策を強化。",
+   "official": [
+    [
+     "SEIBU PRINCE CLUB 会員情報への不正アクセスに関するお詫びとお知らせ（2026/12/7）",
+     "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "NHK",
+     "https://news.web.nhk/newsweb/na/nd-20261207de88006"
+    ],
+    [
+     "SmartScope",
+     "https://smartscope.blog/blog/seibu-prince-club-data-breach-about-2-86-2026"
+    ]
+   ],
+   "ind": "生活サービス・レジャー",
+   "announced": "2026-12-07",
+   "occurred": "2026-11-19",
+   "notIncl": "ログインパスワード、クレジットカード番号",
+   "who": [
+    "cust"
+   ],
+   "contact": {
+    "forms": [
+     [
+      "SEIBU PRINCE CLUB 会員情報のお問い合わせ",
+      "https://support.id.seibugroup.jp/hc/ja/requests/new/"
+     ],
+     [
+      "Seibu Prince Global Rewards のお問い合わせ",
+      "https://seibuprince-sphr.spiral-site.com/inquiries"
+     ]
+    ],
+    "src": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+   },
+   "verified": "2026-12-08"
   }
  ],
  "statusLabels": {
@@ -74745,7 +74807,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 356,
+ "pendingCount": 355,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",

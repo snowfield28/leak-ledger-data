@@ -9216,42 +9216,6 @@
    ],
    "ind": "小売・EC",
    "pendingReason": "自動取得不可（thin＝本文がJS描画の可能性。WebFetchでも開けず）。manual/ に公式文面を貼れば反映できる。公式: https://www.matsuyaginza.com/jp/ginza/notice/20261203"
-  },
-  {
-   "id": "seibu-prince-club-2612",
-   "co": "西武ホールディングス（SEIBU PRINCE CLUB）",
-   "date": "2026-12-07",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 2860000,
-   "label": "約286万人（報道による）",
-   "st": "c",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "sum": "報道によると、会員サイトへの不正アクセスで約286万人分の会員情報が漏えいした。パスワードとクレジットカード番号は含まれないと伝えられる。",
-   "status": "ongoing",
-   "statusText": "公式本文の確認待ち。",
-   "resp": "",
-   "official": [
-    [
-     "SEIBU PRINCE CLUB 会員情報への不正アクセスに関するお詫びとお知らせ（本文未確認）（2026/12/7）",
-     "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "NHK",
-     "https://news.web.nhk/newsweb/na/nd-20261207de88006"
-    ],
-    [
-     "SmartScope",
-     "https://smartscope.blog/blog/seibu-prince-club-data-breach-about-2-86-2026"
-    ]
-   ],
-   "ind": "生活サービス・レジャー",
-   "pendingReason": "自動取得不可（公式PDFをWebFetchで開けず）。manual/ に公式文面を貼れば反映できる。公式: https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
   }
  ]
 }
