@@ -1016,6 +1016,46 @@
     "https://www.chemiphar.co.jp/ir/release/2026/20261204_1_nl.pdf"
    ],
    "checked": "2026-12-08"
+  },
+  {
+   "id": "goldwin-ec-2612",
+   "co": "株式会社ゴールドウイン（自社ECシステム）",
+   "date": "2026-12-07",
+   "reason": "公式発表は不正アクセスとサービス停止を知らせ、情報漏えいの有無は調査中とするのみで、漏えいやその可能性は公表していない。続報待ち。",
+   "official": [
+    "https://about.goldwin.co.jp/news/page-41146"
+   ],
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "macromill-myresearch-2612",
+   "co": "株式会社マクロミル（法人向け「マクロミル Myリサーチページ」）",
+   "date": "2026-12-03",
+   "reason": "公式発表は不正アクセスの確認と緊急停止を知らせるもので、漏えいやその可能性には触れていない。続報待ち。",
+   "official": [
+    "https://www.macromill.com/press/info/20261203.html"
+   ],
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "daiki-securities-2612",
+   "co": "大起証券株式会社（FX・CFDのPC版取引システム）",
+   "date": "2026-12-08",
+   "reason": "公式発表は不正アクセスに伴う取引システム停止と、原因・影響範囲の調査中を知らせるもので、漏えいには触れていない。続報待ち。",
+   "official": [
+    "https://www.daikiweb.co.jp/wordpress/wp-content/uploads/2026/12/ds20261208.pdf"
+   ],
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "seidensha-web-2612",
+   "co": "精電舎電子工業株式会社（委託先サーバーのウェブサイト）",
+   "date": "2026-12-07",
+   "reason": "公式発表に、委託先の調査の結果、当社ウェブサイトのデータの外部流出は確認されなかったと明記。",
+   "official": [
+    "https://sedeco.co.jp/news/detail/?itemid=118&dispmid=567"
+   ],
+   "checked": "2026-12-09"
   }
  ]
 }

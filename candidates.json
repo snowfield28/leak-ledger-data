@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9146,6 +9146,140 @@
    ],
    "ind": "メディア・出版",
    "pendingReason": "報道も公式発表も本文を取得できない。公式発表のURLか文面を manual/ に貼れば反映できる。date は仮置き。"
+  },
+  {
+   "id": "sompo-japan-ientry-2612",
+   "co": "損害保険ジャパン株式会社（委託先 スカラコミュニケーションズ「i-entry」）",
+   "date": "2026-12-07",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "公式発表（2026/12/7）",
+     "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/sompo-japan-scala-i-entry-data-breach-20261207/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "自動取得不可（公式PDFがHTTP 403、別経路でも開けない）。manual/ に公式文面を貼れば反映できる。公式: https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
+  },
+  {
+   "id": "jaccs-ientry-2612",
+   "co": "株式会社ジャックス（委託先 スカラコミュニケーションズ「i-entry」）",
+   "date": "2026-12-07",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": 48521,
+   "label": "最大48,521件（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "公式発表（2026/12/7）",
+     "https://www.jaccs.co.jp/information/emerge/page_01229.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/jaccs-scala-i-entry-data-breach-20261207/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "自動取得不可（公式ページがHTTP 403、別経路でも開けない）。件数は報道の値。manual/ に公式文面を貼れば反映できる。公式: https://www.jaccs.co.jp/information/emerge/page_01229.html"
+  },
+  {
+   "id": "odk-kizuna-x-2612",
+   "co": "株式会社ODKソリューションズ（「KIZUNA-X」）",
+   "date": "2026-12-07",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "当社が提供するシステムへの不正アクセス及びお客様情報の漏えいの可能性に関するお知らせ（2026/12/7）",
+     "https://ssl4.eir-parts.net/doc/3839/tdnet/2926916/00.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/odk-pwm-kizuna-x-data-breach-2026/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可（公式PDFは eir-parts の robots 拒否）。公式トップで12/7の「不正アクセス及びお客様情報の漏えいの可能性」の掲載は確認。manual/ に公式文面を貼れば反映できる。公式: https://ssl4.eir-parts.net/doc/3839/tdnet/2926916/00.pdf"
+  },
+  {
+   "id": "toyota-indonesia-2612",
+   "co": "トヨタ自動車のインドネシア子会社（業務データ）",
+   "date": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "公式発表（2026/12）",
+     "https://newsroom.toyota.co.id/en/news/pengungkapan-data-operasional-perusahaan-tanpa-izin"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/toyota-indonesia-malaysia-everest-data-breach-2026/"
+    ]
+   ],
+   "ind": "製造",
+   "pendingReason": "自動取得不可（公式ページが接続タイムアウト、別経路でも開けない）。個人情報を含むかも未確認（現地報道には顧客データは安全とするものがある）。date は報道の収集日。manual/ に公式文面を貼れば反映できる。公式: https://newsroom.toyota.co.id/en/news/pengungkapan-data-operasional-perusahaan-tanpa-izin"
   }
  ]
 }
