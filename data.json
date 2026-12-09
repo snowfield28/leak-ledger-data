@@ -76275,6 +76275,97 @@
    "ind": "小売・EC",
    "verified": "2026-12-09",
    "group": "karte"
+  },
+  {
+   "id": "sompo-japan-ientry-2612",
+   "co": "損害保険ジャパン株式会社（委託先 スカラコミュニケーションズ「i-entry」）",
+   "date": "2026-12-07",
+   "announced": "2026-12-07",
+   "occurred": "2026-12-04",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（件数・項目は精査中）。対象は契約手続き・保険金サービスのお客さまアンケート、過去のアンケート・フォーム（自動車保険のキャンペーン、ID照会・退会フォーム、社員・退職者向けアンケート）",
+   "notIncl": "口座情報・クレジットカード情報（申告する手続きがなく、漏えいは確認されていない）",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "アンケートの集約に使う委託先の総合アンケートシステム「i-entry」のサーバーが12月4日3時28分頃から18時11分頃に不正アクセスを受け、同社のお客さま情報が漏えいした可能性がある。損保ジャパン自身のシステムへの不正アクセスは確認されていない。",
+   "status": "ongoing",
+   "statusText": "2026年12月7日公表。項目・件数は精査中で、判明次第あらためて案内するとしている。",
+   "resp": "委託先が不正アクセス経路を遮断。対象のお客さまへ調査完了後に順次個別連絡。インターネット上への公開・拡散は確認されておらず、継続監視と、委託先と連携した原因究明・再発防止、委託先管理の検証を行う。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-565-855",
+      "hours": "お客さま専用窓口。平日9〜17時（土日祝・年末年始を除く）"
+     }
+    ],
+    "src": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
+   },
+   "official": [
+    [
+     "外部委託先システムへの不正アクセスによるお客さま情報漏えいの可能性について（2026/12/7）",
+     "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/sompo-japan-scala-i-entry-data-breach-20261207/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "verified": "2026-12-09"
+  },
+  {
+   "id": "keio-sfc-chatplus-2612",
+   "co": "慶應義塾大学 湘南藤沢メディアセンター（チャットプラス「ChatPlus」）",
+   "date": "2026-12-01",
+   "announced": "2026-12-01",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（チャットサービス内で管理していた過去のお問い合わせ履歴等が対象に含まれるか調査中）",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "委託先チャットプラスのWebサーバーが不正アクセスを受け、顧客の個人データが閲覧・取得された可能性がある。同館のデータが対象に含まれるかは同社に調査・報告を求めている。",
+   "status": "ongoing",
+   "statusText": "2026年12月1日公表。対象に含まれるかを調査中。",
+   "resp": "チャットサービスによる問い合わせ受付を11月末で終了。管理者アカウントのパスワード変更を実施し、不正ログイン履歴は確認されていない。不審なメール・SMS・電話への注意を呼びかけ。",
+   "contact": {
+    "note": "公式発表に窓口の記載なし",
+    "src": "https://www.lib.keio.ac.jp/news/012397_Jp.html"
+   },
+   "official": [
+    [
+     "チャットサービスへの不正アクセスに伴う個人情報漏洩の可能性について（2026/12/1）",
+     "https://www.lib.keio.ac.jp/news/012397_Jp.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/keio-sfc-chatplus-information-leak-20261201/"
+    ]
+   ],
+   "ind": "大学・学校",
+   "verified": "2026-12-09"
   }
  ],
  "statusLabels": {
@@ -76307,7 +76398,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 357,
+ "pendingCount": 355,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",

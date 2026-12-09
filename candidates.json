@@ -8539,41 +8539,6 @@
    "pendingReason": "12/6再確認：公式ページ（https://medicalnote.co.jp/posts/klyniEA8、12/2追記あり）は冒頭の説明文しか自動取得できない。manual/ に公式文面を貼れば反映できる。"
   },
   {
-   "id": "keio-sfc-chatplus-2612",
-   "co": "慶應義塾大学 湘南藤沢メディアセンター（チャットプラス「ChatPlus」）",
-   "date": "2026-12-01",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "過去のお問い合わせ履歴等が対象に含まれるか調査中",
-   "who": [
-    "cust"
-   ],
-   "sum": "チャットプラスへの不正アクセスを受けチャットサービスの受付を終了。同館データが漏えい対象に含まれるかをチャットプラスに調査依頼中。",
-   "status": "ongoing",
-   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
-   "official": [
-    [
-     "チャットサービスへの不正アクセスに伴う個人情報漏洩の可能性について（2026/12/1）",
-     "https://www.lib.keio.ac.jp/news/012397_Jp.html"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/keio-sfc-chatplus-information-leak-20261201/"
-    ]
-   ],
-   "ind": "大学・学校",
-   "pendingReason": "自動取得不可（公式発表は「対象に含まれるか調査中」で、漏えいの可能性の確認には至っていない）。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "recruit-zexy-zebra-2612",
    "co": "株式会社リクルート（ブライダル事業者向けシステム「zebra」・リクルートID）",
    "date": "2026-12-04",
@@ -9146,40 +9111,6 @@
    ],
    "ind": "メディア・出版",
    "pendingReason": "報道も公式発表も本文を取得できない。公式発表のURLか文面を manual/ に貼れば反映できる。date は仮置き。"
-  },
-  {
-   "id": "sompo-japan-ientry-2612",
-   "co": "損害保険ジャパン株式会社（委託先 スカラコミュニケーションズ「i-entry」）",
-   "date": "2026-12-07",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス",
-    "委託先経由"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "公式発表（2026/12/7）",
-     "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/sompo-japan-scala-i-entry-data-breach-20261207/"
-    ]
-   ],
-   "ind": "金融・保険",
-   "pendingReason": "自動取得不可（公式PDFがHTTP 403、別経路でも開けない）。manual/ に公式文面を貼れば反映できる。公式: https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
   },
   {
    "id": "jaccs-ientry-2612",
