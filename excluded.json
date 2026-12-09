@@ -1056,6 +1056,37 @@
     "https://sedeco.co.jp/news/detail/?itemid=118&dispmid=567"
    ],
    "checked": "2026-12-09"
+  },
+  {
+   "id": "yamaguchi-pref-ifilter-2612",
+   "co": "山口県教育委員会（「i-FILTER@Cloud」／提供元 デジタルアーツ）",
+   "date": "2026-12-07",
+   "reason": "公式発表は児童生徒約15,000人分のメールアドレスを含むログ・設定情報が閲覧され得る状態だったとする一方、「個人情報の漏えいは確認されておらず、第三者による閲覧・取得や持ち出し、悪用も確認されていない」と明記し、漏えいの可能性があるとは書いていない。",
+   "official": [
+    "https://www.pref.yamaguchi.lg.jp/press/372657.html"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "nikkansports-ransomware-2612",
+   "co": "日刊スポーツホールディングス（新聞製作システム）",
+   "date": "2026-12-08",
+   "reason": "公式発表はランサムウェア被害が疑われるシステム障害の内容のみで、個人情報の漏えいに触れていない。",
+   "official": [
+    "https://www.nikkansports.com/info/news/202612080001718.html",
+    "https://www.nikkansports.com/info/news/202612080001790.html"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "eyecity-2612",
+   "co": "アイシティ（コンタクトレンズ販売）",
+   "date": "2026-12-05",
+   "reason": "公式発表は不正アクセスの検知と一部サービス停止、影響範囲の調査中という内容で、個人情報の漏えい・漏えいの可能性に触れていない（調査結果が出れば再確認）。",
+   "official": [
+    "https://www.eyecity.jp/news/view/20261205/"
+   ],
+   "checked": "2026-12-10"
   }
  ]
 }

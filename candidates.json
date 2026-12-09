@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -7612,34 +7612,6 @@
    "pendingReason": "公式発表が見つからず/robotsで取得不可。公式に漏えいの記載があるか未確認"
   },
   {
-   "id": "digitalarts-cloud-2610",
-   "co": "デジタルアーツ株式会社（クラウドサービス運用環境）",
-   "date": "2026-10-21",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "クラウドサービスの運用環境と社内環境への不正アクセスで、一部の顧客の情報が閲覧された可能性があるとして公表。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/shibuya_city_digital_arts_web_filtering_educn_civic_ict_unauthorized_access_2026/"
-    ]
-   ],
-   "ind": "通信・IT",
-   "pendingReason": "公式発表（2026/10/21 daj.jp/webtopics/1354/）は「一部のお客様の情報が第三者に閲覧された可能性」「外部への持ち出しは確認されていない」とあるが、個人情報の漏えいかどうかの記載がなく、台帳の対象か判断できない。続報待ち。"
-  },
-  {
    "id": "shibuya-daj-filtering-2611",
    "co": "東京都渋谷区（教育ICT基盤・民生ICT基盤／Webフィルタリング提供事業者 デジタルアーツ）",
    "date": "2026-11-13",
@@ -8536,7 +8508,7 @@
     ]
    ],
    "ind": "医療・製薬",
-   "pendingReason": "12/6再確認：公式ページ（https://medicalnote.co.jp/posts/klyniEA8、12/2追記あり）は冒頭の説明文しか自動取得できない。manual/ に公式文面を貼れば反映できる。"
+   "pendingReason": "12/10再確認：公式ページ（https://medicalnote.co.jp/posts/klyniEA8）は冒頭の説明文しか自動取得できない。manual/ に公式文面を貼れば反映できる。"
   },
   {
    "id": "recruit-zexy-zebra-2612",
@@ -9211,6 +9183,85 @@
    ],
    "ind": "製造",
    "pendingReason": "自動取得不可（公式ページが接続タイムアウト、別経路でも開けない）。個人情報を含むかも未確認（現地報道には顧客データは安全とするものがある）。date は報道の収集日。manual/ に公式文面を貼れば反映できる。公式: https://newsroom.toyota.co.id/en/news/pengungkapan-data-operasional-perusahaan-tanpa-izin"
+  },
+  {
+   "id": "montbell-website-2612",
+   "co": "株式会社モンベル（モンベル・ウェブサイト montbell.jp）",
+   "date": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 4390000,
+   "label": "延べ約439万件（報道）",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "birth",
+    "mail",
+    "id",
+    "card"
+   ],
+   "itemsText": "氏名、住所、電話番号、性別、生年月日、メールアドレス、お客さま番号、ログインID、暗号化パスワード、ポイント数、カード番号の一部と有効期限（報道ベース）",
+   "sum": "ウェブサイトへの不正アクセスで会員などの個人情報が漏えいしたと報じられた。9月に公表されたグローバルサイトの事案とは別。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "official": [
+    [
+     "モンベル・ウェブサイトへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ（2026/12/8）",
+     "https://www.montbell.jp/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/montbell-cyberattack-data-breach-4390000-20261208/"
+    ],
+    [
+     "テクノエッジ",
+     "https://www.techno-edge.net/article/2026/12/09/5945.html"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（公式サイト https://www.montbell.jp/ は接続タイムアウト等で本文を取得できず）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "loccitane-ordergroove-2612",
+   "co": "ロクシタン（定期お届け便／委託先 Ordergroove）",
+   "date": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "name",
+    "mail",
+    "deal"
+   ],
+   "itemsText": "氏名、メールアドレス、注文情報等（報道ベース）",
+   "sum": "定期お届け便に使う外部サービスへの不正アクセスで、一部の顧客情報が閲覧・取得されたと報じられた。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "official": [
+    [
+     "定期お届け便におけるお客様情報への不正アクセスについて（2026/12/8）",
+     "https://jp.loccitane.com/announcement-news-261208.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/loccitane-ordergroove-subscription-data-breach-202612/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（thin：ボット確認画面になり本文を取得できない）。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }

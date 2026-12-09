@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "itemLabels": {
   "name": "氏名",
   "addr": "住所",
@@ -1614,12 +1614,12 @@
   {
    "id": "seicomart",
    "co": "セイコーマート（セイコーマートアプリ）",
-   "date": "2026-09-28",
+   "date": "2026-09-29",
    "types": [
     "不正アクセス"
    ],
-   "n": 570000,
-   "label": "約57万アカウント",
+   "n": 574647,
+   "label": "574,647人分",
    "st": "p",
    "items": [
     "name",
@@ -1632,16 +1632,24 @@
    "itemsText": "氏名、性別、生年月日、住所、電話番号、メールアドレス、クラブカードの入会・退会日",
    "sum": "アプリのサーバーを経由して会員データのサーバーに不正アクセスされた。9月24日夜に1件のアカウントでクラブカードの不正な解約も確認。",
    "status": "ongoing",
-   "statusText": "9月29日に第2報。調査中。",
-   "resp": "お詫びと第2報を公表。ペコマーケット、公式オンラインストア、商品予約サイトを一時停止して安全を確認。9月末で失効するポイントの期限を1か月延長。",
+   "statusText": "10月5日の第四報で対象アカウント数を公表。10月26日にアプリのログインを再開。",
+   "resp": "お詫びと第2報を公表。ペコマーケット、公式オンラインストア、商品予約サイトを一時停止して安全を確認。9月末で失効するポイントの期限を1か月延長。全アプリ会員へ対象の有無を通知。認証要素を追加し、アプリ・インターネットから個人情報へアクセスできないようにして10月26日にログインを再開。",
    "official": [
+    [
+     "不正アクセスに関するお詫びとお知らせ（初報）（2026/9/29）",
+     "https://www.secoma.co.jp/images/top/202609290017.pdf"
+    ],
     [
      "第2報（2026/9/29）",
      "https://www.secoma.co.jp/info/pdf/202609291545.pdf"
     ],
     [
-     "初報",
-     "https://www.secoma.co.jp/images/top/202609290017.pdf"
+     "個人情報の閲覧に関するお詫びとお知らせ（第四報）（2026/10/5）",
+     "https://www.secoma.co.jp/images/top/202610051430.pdf"
+    ],
+    [
+     "アプリログイン機能再開のお知らせ（2026/10/26）",
+     "https://www.secoma.co.jp/images/top/20261026.pdf"
     ]
    ],
    "src": [
@@ -1653,7 +1661,7 @@
    "notIncl": "パスワード、クレジットカード情報",
    "ind": "小売・EC",
    "cause": "cyber",
-   "verified": "2026-10-09",
+   "verified": "2026-12-10",
    "contact": {
     "tels": [
      {
@@ -1665,7 +1673,10 @@
    },
    "who": [
     "cust"
-   ]
+   ],
+   "announced": "2026-09-29",
+   "occurred": "2026-09-28",
+   "last": "2026-10-26"
   },
   {
    "id": "eplus",
@@ -1948,30 +1959,34 @@
   {
    "id": "nikkei",
    "co": "日本経済新聞社（社員のメールアカウント）",
-   "date": "2026-09-30",
+   "date": "2026-10-04",
    "types": [
     "不正アクセス"
    ],
-   "n": null,
-   "label": "未公表",
+   "n": 6353,
+   "label": "6,353件（社外505件・従業員等5,848件）",
    "st": "p",
    "items": [
     "name",
     "mail"
    ],
-   "itemsText": "なりすましメールの受信者の氏名・メールアドレス、一部はメール本文",
+   "itemsText": "氏名、メールアドレス（一部は電話番号、住所、勤務先、学歴に関する情報も）",
    "sum": "社員のMicrosoft 365アカウントに不正ログインされ、取材先などに悪性サイトへ誘導するなりすましメール約9,000通が送られた。集計サイトによると、別にGoogle Workspaceの事案（1,646件）も同日に公表されている。",
    "status": "ongoing",
-   "statusText": "10月4日に公表。範囲と件数を調査中。",
-   "resp": "受信者へ個別に連絡し、メールの削除を依頼。セキュリティ対策と情報管理を強化。",
+   "statusText": "2026年11月30日に第2報。二次被害は確認されていない。",
+   "resp": "受信者へ個別に連絡し、セキュリティ対策を強化。漏えいが確認された人へ個別に通知し、個人情報保護委員会へ報告。",
    "official": [
     [
-     "お知らせ（Microsoft 365）",
+     "サイバー攻撃による情報漏洩、不審メールの送信について（Microsoft 365）（2026/10/4）",
      "https://www.nikkei.co.jp/nikkeiinfo/news/information/1554.html"
     ],
     [
-     "お知らせ（Google Workspace）",
+     "不正ログインによる情報漏洩について（Google Workspace）（2026/10/4）",
      "https://www.nikkei.co.jp/nikkeiinfo/news/information/1547.html"
+    ],
+    [
+     "サイバー攻撃による情報漏洩について（第2報）（2026/11/30）",
+     "https://www.nikkei.co.jp/nikkeiinfo/news/information/1593.html"
     ]
    ],
    "src": [
@@ -1984,22 +1999,25 @@
      "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/"
     ]
    ],
-   "notIncl": "",
+   "notIncl": "クレジットカード情報とパスワードの漏えいは確認されていない",
    "ind": "メディア・出版",
    "cause": "cyber",
-   "verified": "2026-10-09",
+   "verified": "2026-12-10",
    "contact": {
     "forms": [
      [
-      "問い合わせフォーム",
-      "https://support.nikkei.com/app/ask_0101/p/19"
+      "お問い合わせフォーム",
+      "https://support.nikkei.com/app/ask_2301/p19"
      ]
     ],
-    "src": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1554.html"
+    "src": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1593.html"
    },
    "who": [
-    "unk"
-   ]
+    "unk",
+    "staff"
+   ],
+   "announced": "2026-10-04",
+   "last": "2026-11-30"
   },
   {
    "id": "harada-beer",
@@ -15643,7 +15661,7 @@
     ]
    ],
    "ind": "公共機関",
-   "verified": "2026-10-10",
+   "verified": "2026-12-10",
    "contact": {
     "tels": [
      {
@@ -15659,7 +15677,8 @@
     ],
     "note": "産業振興課（空き家バンク担当）／デジタル戦略課（情報セキュリティ担当）",
     "src": "https://www.city.kama.lg.jp/soshiki/0/41631.html"
-   }
+   },
+   "announced": "2026-01-26"
   },
   {
    "id": "authense-2601",
@@ -19879,7 +19898,7 @@
    "co": "庄内町（委託先 YCC情報システム）",
    "date": "2026-04-17",
    "occurred": "2026-04-02",
-   "last": "2026-04-17",
+   "last": "2026-06-12",
    "types": [
     "ランサムウェア",
     "委託先経由"
@@ -19901,8 +19920,8 @@
    ],
    "sum": "委託先の株式会社YCC情報システムが2026年4月2日にサイバー攻撃を受け、庄内町の図書管理の利用者情報と指定管理団体のトレーニングルーム利用者情報が対象となった。4月17日までの調査で判明。",
    "status": "ongoing",
-   "statusText": "2026年4月17日時点で、情報が漏えいされたという事実は確認されていないとしている。委託先に原因究明と再発防止策の報告を求めている。",
-   "resp": "個人情報保護委員会、総務省、山形県に報告。委託先に原因究明と再発防止策の報告を要請。二次被害防止の対応を委託先と協議し実施予定。町からの個別通知等は現段階では予定していない。",
+   "statusText": "2026年6月12日更新の続報：情報漏えいを裏付ける事実は確認されていないが、可能性は完全には否定できないとしている。",
+   "resp": "個人情報保護委員会、総務省、山形県に報告。続報では、現住所が確認できた対象者へ郵送で順次個別に通知し、郵送が難しい人には照会窓口の設置や掲示で対応するとしている。",
    "contact": {
     "tels": [
      {
@@ -19928,6 +19947,10 @@
     [
      "お知らせ（更新日2026/4/17）",
      "https://www.town.shonai.lg.jp/gyousei/johokokai/incident.html"
+    ],
+    [
+     "株式会社YCC情報システムに対する不正アクセス発生に関する続報（2026/6/12更新）",
+     "https://www.town.shonai.lg.jp/gyousei/johokokai/kikaku720260604130955647.html"
     ]
    ],
    "src": [
@@ -19937,7 +19960,8 @@
     ]
    ],
    "ind": "公共機関",
-   "verified": "2026-10-13"
+   "verified": "2026-12-10",
+   "announced": "2026-04-17"
   },
   {
    "id": "hokkaido-gas-lng",
@@ -23267,13 +23291,13 @@
    "date": "2026-10-16",
    "announced": "2026-10-16",
    "occurred": "2026-10-07",
-   "last": "2026-10-16",
+   "last": "2026-12-07",
    "cause": "cyber",
    "types": [
     "不正アクセス"
    ],
-   "n": 1830000,
-   "label": "約183万件",
+   "n": 1975174,
+   "label": "1,975,174件",
    "st": "c",
    "items": [
     "name",
@@ -23282,13 +23306,13 @@
     "tel",
     "birth"
    ],
-   "itemsText": "氏名、メールアドレス、住所、電話番号、生年月日のいずれかを含むもの約15万件（うちメールアドレスを含むもの約12万件）、個人を単独では特定できない識別子のみのもの約168万件",
+   "itemsText": "識別子のみ1,814,001件、識別子に加え氏名・メールアドレス・住所・電話番号・生年月日の全部または一部80,811件、氏名・メールアドレス・住所・電話番号の全部または一部80,362件",
    "who": [
     "unk"
    ],
-   "sum": "システム開発に使うクラウドサービスのアクセス用認証情報が何らかの方法で盗まれ、10月7日未明から朝にかけて不正アクセスを受けて個人情報が漏えいしたことが判明。16日時点の漏えいは約183万件で、内訳は氏名等を含むものが約15万件、単独では個人を特定できない識別子のみのものが約168万件。二次被害やシステム停止・改ざんなどの異常は確認されていない。",
+   "sum": "システム開発に使うクラウドサービスの認証情報が盗まれ、不正アクセスで個人情報が漏えいした。10月16日の公表は約183万件で、12月7日の第2報で1,975,174件の漏えいを確認したと修正した。",
    "status": "ongoing",
-   "statusText": "2026年10月16日時点で侵害範囲と漏えい情報を精査中。",
+   "statusText": "2026年12月7日に第2報。二次被害は確認されていない。",
    "resp": "不正アクセスに使われた認証情報を無効化。10月11日に個人情報保護委員会へ報告。漏えいが確認された人には個別に通知する。原因究明とセキュリティ強化を進める。",
    "contact": {
     "forms": [
@@ -23303,6 +23327,10 @@
     [
      "不正アクセスによる個人情報漏洩について（2026/10/16）",
      "https://www.nikkei.co.jp/nikkeiinfo/news/information/1561.html"
+    ],
+    [
+     "不正アクセスによる個人情報漏洩について（第2報）（2026/12/7）",
+     "https://www.nikkei.co.jp/nikkeiinfo/news/information/1602.html"
     ]
    ],
    "src": [
@@ -23312,7 +23340,8 @@
     ]
    ],
    "ind": "メディア・出版",
-   "verified": "2026-10-16"
+   "verified": "2026-12-10",
+   "notIncl": "クレジットカード情報、パスワード"
   },
   {
    "id": "comic-cmoa-solmare-2610",
@@ -24504,7 +24533,7 @@
    },
    "official": [
     [
-     "とよかわ安心メールへの不正アクセスによる情報漏えいの可能性について",
+     "とよかわ安心メールへの不正アクセスによる情報漏えいの可能性について（2026/10/14）",
      "https://www.city.toyokawa.lg.jp/soshiki/kikaku/johoseisaku/2/31497.html"
     ]
    ],
@@ -24515,7 +24544,8 @@
     ]
    ],
    "ind": "公共機関",
-   "verified": "2026-10-18"
+   "verified": "2026-12-10",
+   "announced": "2026-10-14"
   },
   {
    "id": "link-u-studio-2610",
@@ -55561,7 +55591,7 @@
    "co": "チャットプラス株式会社（ChatPlus・AI AgentPlus・FAQPlus）",
    "date": "2026-11-17",
    "announced": "2026-11-17",
-   "occurred": "2026-11-13",
+   "occurred": "2026-11-12",
    "cause": "cyber",
    "types": [
     "不正アクセス"
@@ -55574,16 +55604,21 @@
    "who": [
     "cust"
    ],
-   "sum": "チャットボット等のサービスに使うWebサーバーの一部が、11月13日に第三者から不正アクセスを受けた。11月17日にシステム監視で痕跡を検知し、同日遮断した。預かっている個人データが閲覧または取得された可能性があり、有無と範囲は外部専門機関と調査中。各サービスは通常どおり稼働している。",
+   "sum": "サービスに使うWebサーバーの一部が不正アクセスを受けた。12月8日の第二報で、不正アクセスは11月12日〜17日で、ファイルアップロードの不備を突いて不正なプログラムを置かれ、認証情報を取られて一部のデータベースとクラウドストレージにアクセスされたと判明した。漏えいの有無と範囲は調査中。",
    "status": "ongoing",
-   "statusText": "第一報（2026年11月17日16時時点）。漏えいの有無と影響範囲を調査中で、判明次第公表するとしている。",
-   "resp": "該当サーバーのネットワーク遮断・隔離、監視体制の強化、原因箇所の遮断とセキュリティ対策、外部専門機関と連携した調査。不審メールへの注意喚起。",
+   "statusText": "2026年12月8日に第二報（侵入経路と原因の特定が完了）。漏えいの有無と影響範囲は調査中。",
+   "resp": "サーバーを廃棄して再構築、認証情報と暗号鍵の変更、アクセス制御とWAFの強化、監視体制の拡大。個人情報保護委員会へ報告し警察へ相談。対象の利用企業へ個別に連絡。",
    "contact": {
+    "tels": [
+     {
+      "tel": "050-8882-5558",
+      "hours": "サポート窓口"
+     }
+    ],
     "mails": [
      "support@chatplus.jp"
     ],
-    "note": "チャットプラス株式会社 サポート窓口",
-    "src": "https://www.chatplus.jp/news/news20261117/"
+    "src": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20261207592809/140120261207592809.pdf"
    },
    "official": [
     [
@@ -55593,16 +55628,25 @@
     [
      "当社サービスに対する不正アクセスに関するお知らせ（第一報）（2026/11/17）",
      "https://kabuyoho-sls-disclose.ifis.co.jp/9fc/140120261117582334.pdf"
+    ],
+    [
+     "当社サービスに対する不正アクセスに関するお知らせ（第二報）（2026/12/8）",
+     "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20261207592809/140120261207592809.pdf"
     ]
    ],
    "src": [
     [
      "セキュリティ対策Lab",
      "https://rocket-boys.co.jp/security-measures-lab/chatplus_aiagentplus_faqplus_unauthorized_access_2026/"
+    ],
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/chatplus-cyberattack-file-upload-database-cloud-storage-followup-2026/"
     ]
    ],
    "ind": "通信・IT",
-   "verified": "2026-11-18"
+   "verified": "2026-12-10",
+   "last": "2026-12-08"
   },
   {
    "id": "keiyogas-with-2611",
@@ -56341,9 +56385,9 @@
     "unk"
    ],
    "sum": "メール誤送信防止に利用するデジタルアーツ「m-FILTER MailAdviser Microsoft 365 対応版」のクラウド運用環境への不正アクセスにより、GPIFの役職員が送信したメールのアドレスの一部が第三者に閲覧された可能性がある。11月13日に判明し、11月18日に件数を確認。",
-   "status": "ongoing",
-   "statusText": "2026年11月18日公表。提供元からは情報の持ち出しや悪用は確認されていないとの報告を受けている。",
-   "resp": "11月16日に個人情報保護委員会へ報告。提供元が認証情報の無効化・交換、管理用アカウントの接続元制限を実施し、新たな不正アクセスは確認されていない。不審なメールへの注意喚起。",
+   "status": "closed",
+   "statusText": "2026年12月3日、提供元の調査結果を受けた続報を公表。実際の閲覧・取得や持ち出し、悪用は確認されていない。",
+   "resp": "11月16日に個人情報保護委員会へ報告。提供元が認証情報の無効化・交換、管理用アカウントの接続元制限を実施し、新たな不正アクセスは確認されていない。不審なメールへの注意喚起。閲覧された可能性があるアドレス8,859件に個別に連絡。",
    "contact": {
     "tels": [
      {
@@ -56361,6 +56405,10 @@
     [
      "デジタルアーツ：当社への不正アクセスに関するお知らせとお詫び（2026/10/21）",
      "https://www.daj.jp/webtopics/1354/"
+    ],
+    [
+     "情報セキュリティサービスの提供事業者に対する不正アクセスに関する続報について（2026/12/3）",
+     "https://www.gpif.go.jp/topics/_gpif_/release_20261203.pdf"
     ]
    ],
    "src": [
@@ -56370,7 +56418,8 @@
     ]
    ],
    "ind": "公共機関",
-   "verified": "2026-11-20"
+   "verified": "2026-12-10",
+   "last": "2026-12-03"
   },
   {
    "id": "meetsmore-karte-2611",
@@ -68018,8 +68067,8 @@
    "types": [
     "不正アクセス"
    ],
-   "n": 520000,
-   "label": "最大約52万人（マイページ未利用者を含む可能性）",
+   "n": 322234,
+   "label": "322,234名（うち口座情報も205,477名）",
    "st": "c",
    "items": [
     "name",
@@ -68028,38 +68077,47 @@
     "birth",
     "acct"
    ],
-   "itemsText": "契約者氏名、被保険者氏名、生年月日、性別、住所、電話番号、記号証券番号、口座情報（口座振替の契約）",
-   "notIncl": "マイナンバー・マイナンバーカード情報、クレジットカード情報（現時点で確認した範囲）。企業向け保険のみの加入者は対象外",
+   "itemsText": "契約者の氏名、生年月日、性別、住所、電話番号、記号証券番号、保険料振替口座、預り金残高、被保険者の氏名",
+   "notIncl": "保健医療情報、マイナンバー・マイナンバーカード情報、クレジットカード情報。企業向け保険のみの加入者は対象外",
    "who": [
     "cust"
    ],
-   "sum": "マイページへの通常と異なる大量のアクセスを検知し、第三者の不正アクセスで個人情報が漏えいしたことを確認。マイページ未利用の契約者も対象となる可能性がある。",
+   "sum": "マイページへの不正アクセスで個人情報が漏えいした。当初は対象となる可能性がある人を約52万人としていたが、12月8日の第二報で漏えい対象は契約者322,234名（うち口座情報も205,477名）と判明し、預り金残高の漏えいも分かった。",
    "status": "ongoing",
-   "statusText": "2026年12月2日公表。影響範囲を調査中。不正利用の事実は確認されていない。",
-   "resp": "マイページを停止。漏えいが判明した顧客へ順次連絡。なりすましメール・SMS・電話への注意を呼びかけ。",
+   "statusText": "2026年12月8日に第二報。原因究明と再発防止策の策定を継続中。",
+   "resp": "マイページを停止。漏えいが判明した顧客へ12月中旬頃から個別に連絡。なりすましへの注意を呼びかけ。",
    "contact": {
     "tels": [
      {
       "tel": "0120-177-259",
-      "hours": "お客さまセンター・平日9〜17時（12/30〜1/3除く）"
+      "hours": "お客さまセンター・平日と土日9〜17時（12/30〜1/3除く）"
      }
     ],
-    "src": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+    "src": "https://www.fukoku-life.co.jp/about/news/upload/20261208.pdf"
    },
    "official": [
     [
      "当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び（2026/12/2）",
      "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+    ],
+    [
+     "当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び（第二報）（2026/12/8）",
+     "https://www.fukoku-life.co.jp/about/news/upload/20261208.pdf"
     ]
    ],
    "src": [
     [
      "セキュリティ対策Lab",
      "https://rocket-boys.co.jp/security-measures-lab/fukoku-life-mypage-cyberattack-data-breach-520000/"
+    ],
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/fukoku-life-data-breach-322234-second-report-20261208/"
     ]
    ],
    "ind": "金融・保険",
-   "verified": "2026-12-03"
+   "verified": "2026-12-10",
+   "last": "2026-12-08"
   },
   {
    "id": "cinemas109-tokyu-rec-2612",
@@ -69842,16 +69900,21 @@
    ],
    "sum": "2026年11月25〜27日に断続的な攻撃を受け、内部処理の脆弱性を悪用されて一部データが不正取得された可能性がある。対象は利用団体のうち43団体の会員・受講者。人数は公表されていない。",
    "status": "ongoing",
-   "statusText": "2026年12月2日公表（12月3日更新）の第1報。調査と点検を継続中。",
+   "statusText": "2026年12月2日公表の第1報（12月3日・7日更新）。調査と点検を継続中。",
    "resp": "12月1日に不正アクセスを遮断し、該当機能を停止・削除。12月2日に個人情報保護委員会へ速報。対象団体へ個別に連絡。",
    "contact": {
+    "tels": [
+     {
+      "tel": "0120-426-647",
+      "hours": "平日10時〜18時（12/8受付開始）"
+     }
+    ],
     "forms": [
      [
       "お問い合わせフォーム（24時間受付）",
       "https://share-na2.hsforms.com/2RCW9MEV4TNe4Rj8TLgbz1Q5mpc3"
      ]
     ],
-    "note": "電話窓口は開設準備中",
     "src": "https://corp.manaable.com/news/2026/news20261202.html"
    },
    "official": [
@@ -69869,8 +69932,8 @@
    "ind": "通信・IT",
    "announced": "2026-12-02",
    "occurred": "2026-11-25",
-   "last": "2026-12-03",
-   "verified": "2026-12-04"
+   "last": "2026-12-07",
+   "verified": "2026-12-10"
   },
   {
    "id": "pal-closet-2612",
@@ -71350,31 +71413,57 @@
    "types": [
     "不正アクセス"
    ],
-   "n": null,
-   "label": "未公表",
+   "n": 20635,
+   "label": "最大20,635件（顧客・代理店のアカウント情報）ほか",
    "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "who": [
-    "cust"
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "deal"
    ],
-   "sum": "契約管理システムが外部から不正アクセスを受け、登録されている一部の顧客の情報が読み取られた可能性があると公表した。件数と情報の項目は示されていない。",
+   "itemsText": "顧客・販売代理店の企業名、氏名、住所、電話番号、メールアドレス、契約情報等（最大20,635件）、問い合わせ内容の一部（最大2,543件）、Platio開発者情報（185件）、株主番号・持株数等（延べ20,901件）。Q&Aではパスワードのハッシュ値を含む可能性にも触れている",
+   "who": [
+    "cust",
+    "biz"
+   ],
+   "sum": "11月24日から12月1日にかけて自社システムと契約管理システムへの不正アクセスを確認した。12月8日の発表で、顧客・販売代理店のアカウント情報や株主情報などが読み取られた可能性があるとして件数を公表した。",
    "status": "ongoing",
-   "statusText": "2026年12月3日公表。被害の範囲と原因は調査中。",
-   "resp": "同システムの利用者にパスワードの変更を依頼。新たな事実が判明した場合は知らせるとしている。",
+   "statusText": "2026年12月8日に件数と項目を公表。",
+   "resp": "侵入経路の遮断と認証情報の無効化・再設定、パスワード再設定の依頼、監視強化、個人情報保護委員会へ報告。対象の顧客・代理店へ順次案内。",
    "contact": {
-    "note": "窓口は「アステリア株式会社」とのみ記載（電話・メールの記載なし）",
-    "src": "https://jp.asteria.com/news/2026120346734/"
+    "mails": [
+     "cs-info-ast@asteria.com"
+    ],
+    "note": "お客様・お取引先様ご相談窓口",
+    "src": "https://jp.asteria.com/news/2026120846869/"
    },
    "official": [
     [
      "不正アクセスの可能性に関するご報告（2026/12/3）",
      "https://jp.asteria.com/news/2026120346734/"
+    ],
+    [
+     "当社が管理するシステムへの不正アクセスによる個人情報等の漏えいの可能性に関するお詫びとお知らせ（2026/12/8）",
+     "https://jp.asteria.com/news/2026120846869/"
+    ],
+    [
+     "当社が管理するシステムへの不正アクセスに関するご質問と回答（2026/12/8）",
+     "https://jp.asteria.com/cs-info-faq202612/"
     ]
    ],
-   "src": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/asteria-cyberattack-data-breach-ai-followup-20261208/"
+    ]
+   ],
    "ind": "通信・IT",
-   "verified": "2026-12-05"
+   "verified": "2026-12-10",
+   "notIncl": "ログインパスワード、クレジットカード情報。株主情報に氏名・メールアドレスは含まれない",
+   "occurred": "2026-11-24",
+   "last": "2026-12-08"
   },
   {
    "id": "utokyo-jhpcn-2612",
@@ -74795,11 +74884,15 @@
    "sum": "アプリで会員誌を表示する際に使う仕組みに第三者が直接アクセスを繰り返し、11月19日から12月1日にかけて会員情報が照会され、一部が漏えいした。不審なアクセスは12月4日に判明した。",
    "status": "ongoing",
    "statusText": "2026年12月7日公表。「興味・関心事」の登録内容が変更されたかは調査中。",
-   "resp": "不正に使われた経路を停止し、不審な接続元を遮断。対象会員へ順次個別に連絡。個人情報保護委員会など関係当局へ報告を進める。第三者の点検を含め安全対策を強化。",
+   "resp": "不正に使われた経路を停止し、不審な接続元を遮断。対象会員へ順次個別に連絡。個人情報保護委員会など関係当局へ報告を進める。第三者の点検を含め安全対策を強化。12月8日、PASMOの運営側はPASMO ID番号が含まれることを確認し、カードを不正取得される懸念があるとして、PASMOカードからモバイルPASMO（Android）への移行機能を停止したと公表した。",
    "official": [
     [
      "SEIBU PRINCE CLUB 会員情報への不正アクセスに関するお詫びとお知らせ（2026/12/7）",
      "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    ],
+    [
+     "PASMO：SEIBU PRINCE CLUB会員情報への不正アクセスの公表を受けて（第二報）（2026/12/8）",
+     "https://www.pasmo.co.jp/src/info/news/2026/1208000260.html"
     ]
    ],
    "src": [
@@ -74810,6 +74903,10 @@
     [
      "SmartScope",
      "https://smartscope.blog/blog/seibu-prince-club-data-breach-about-2-86-2026"
+    ],
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/pasmo-android-card-transfer-suspension-seibu-data-breach-20261208/"
     ]
    ],
    "ind": "生活サービス・レジャー",
@@ -74832,7 +74929,8 @@
     ],
     "src": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
    },
-   "verified": "2026-12-08"
+   "verified": "2026-12-10",
+   "last": "2026-12-08"
   },
   {
    "id": "yamada-tsukumo-akuru-2612",
@@ -76366,6 +76464,1090 @@
    ],
    "ind": "大学・学校",
    "verified": "2026-12-09"
+  },
+  {
+   "id": "kyushu-u-anpic-arara-2612",
+   "co": "九州大学（安否確認システム「ANPIC」／メール配信 アララ）",
+   "date": "2026-12-07",
+   "announced": "2026-12-07",
+   "occurred": "2026-10-28",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 28699,
+   "label": "28,699人（メールアドレス37,023件）",
+   "st": "c",
+   "items": [
+    "mail"
+   ],
+   "itemsText": "2026年7月1日〜10月31日にANPICから送信したメールの宛先メールアドレス",
+   "notIncl": "氏名、所属組織、LINE情報等の流出は確認されていない",
+   "who": [
+    "staff",
+    "cust"
+   ],
+   "sum": "安否確認システム「ANPIC」がメール配信に使う「アララ メッセージ」が不正アクセスを受け、教職員と学生のメールアドレス37,023件（28,699人）が漏えいしたと確認した。ANPIC自体への不正アクセスはないとしている。",
+   "status": "ongoing",
+   "statusText": "2026年12月7日公表。関係事業者と原因・影響範囲の確認を進めている。",
+   "resp": "対象者への注意喚起、不審メールへの注意、災害時の代替の安否確認手段の確保、個人情報保護委員会への報告。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "092-802-2123",
+      "hours": "総務部総務課 危機管理担当"
+     }
+    ],
+    "mails": [
+     "q-crisis@jimu.kyushu-u.ac.jp"
+    ],
+    "src": "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+   },
+   "official": [
+    [
+     "外部サービスへの不正アクセスに伴う個人情報の漏えい等について（2026/12/7）",
+     "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/kyushu-university-anpic-arara-studio-data-breach-202612/"
+    ]
+   ],
+   "ind": "大学・学校",
+   "verified": "2026-12-10",
+   "group": "arara"
+  },
+  {
+   "id": "kyushu-u-studio-kifukoza-2612",
+   "co": "九州大学大学院芸術工学研究院（寄附講座ウェブサイト／委託先 Studio）",
+   "date": "2026-12-07",
+   "announced": "2026-12-07",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 4,
+   "label": "4名",
+   "st": "p",
+   "items": [
+    "name",
+    "mail"
+   ],
+   "itemsText": "本学職員3名と学外者1名の氏名、メールアドレス",
+   "notIncl": "",
+   "who": [
+    "staff",
+    "unk"
+   ],
+   "sum": "寄附講座のウェブサイトの構築・管理を委託するStudio社のクラウド環境が不正アクセスを受け、職員3名と学外者1名の情報が漏えいしたおそれがある。",
+   "status": "ongoing",
+   "statusText": "2026年12月7日公表。委託先が原因と影響範囲を調査中。",
+   "resp": "Studioのパスワード変更、問い合わせフォームの削除、対象者への説明と注意喚起、学内CSIRTと個人情報保護委員会への報告。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "092-553-4408",
+      "hours": "芸術工学部事務部総務課"
+     }
+    ],
+    "mails": [
+     "gkssyomu@jimu.kyushu-u.ac.jp"
+    ],
+    "src": "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+   },
+   "official": [
+    [
+     "外部サービスへの不正アクセスに伴う個人情報の漏えい等について（2026/12/7）",
+     "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/kyushu-university-anpic-arara-studio-data-breach-202612/"
+    ]
+   ],
+   "ind": "大学・学校",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "nihonchokuhan-2612",
+   "co": "日本直販株式会社",
+   "date": "2026-12-08",
+   "announced": "2026-12-08",
+   "occurred": "2026-11-28",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 18000,
+   "label": "約18,000名（ほか25名）",
+   "st": "p",
+   "items": [
+    "mail",
+    "name",
+    "addr",
+    "tel",
+    "deal"
+   ],
+   "itemsText": "約18,000名分：会員コード、メールアドレス、カタログ（DM）送付の可否。25名分：氏名、住所、電話番号、注文内容、一部のメールアドレス",
+   "notIncl": "ログインパスワード、クレジットカード情報",
+   "who": [
+    "cust"
+   ],
+   "sum": "従業員が業務で使うデータ保管用端末への第三者の不正アクセスを11月28日に確認した。端末には顧客情報が保存されており、情報漏えいの可能性があるとして公表した。外部流出の事実は現時点で確認されていない。",
+   "status": "ongoing",
+   "statusText": "2026年12月8日公表。外部の専門調査会社が原因と影響範囲を調査中。",
+   "resp": "端末のネットワーク遮断とデータの隔離、個人情報保護委員会への報告、警察への届出、対象者へメールや書面で個別連絡。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-10-3300",
+      "hours": "9時〜17時"
+     }
+    ],
+    "mails": [
+     "privacy_support@nihonchokuhan.jp"
+    ],
+    "src": "https://corporate.666-666.jp/news/20261208_notice/"
+   },
+   "official": [
+    [
+     "第三者不正アクセスによる情報漏えいの可能性について（2026/12/8）",
+     "https://corporate.666-666.jp/news/20261208_notice/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nihonchokuhan-cyberattack-data-breach-18000/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "kaercher-bazaarvoice-2612",
+   "co": "ケルヒャー ジャパン株式会社（製品レビュー管理の委託先 Bazaarvoice）",
+   "date": "2026-12-08",
+   "occurred": "2026-10-15",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [
+    "name",
+    "mail",
+    "deal"
+   ],
+   "itemsText": "氏名またはユーザー名、メールアドレス、注文・購入情報（注文ID、購入商品等）、IPアドレス、概算の位置情報",
+   "notIncl": "ログインパスワード、クレジットカード情報などの決済情報",
+   "who": [
+    "cust"
+   ],
+   "sum": "公式オンラインショップの製品レビュー管理に使うBazaarvoice社のクラウド環境が10月15日〜22日に不正アクセスを受け、一部の顧客情報が流出した可能性がある。自社システムへの不正アクセスは確認されていない。",
+   "status": "ongoing",
+   "statusText": "公式発表は2026年12月掲載（本文に日付の記載なし。掲載日付は報道による）。外部専門機関が調査中。",
+   "resp": "委託先が不正アクセス経路を遮断し、環境を点検・強化。不審なメールへの注意喚起。",
+   "contact": {
+    "mails": [
+     "contact.jp@karcher.com"
+    ],
+    "note": "ケルヒャー ジャパン お客様問い合わせ窓口",
+    "src": "https://www.kaercher.com/jp/inside-kaercher/kaercher-newsroom/news/news202612.html"
+   },
+   "official": [
+    [
+     "弊社委託先（Bazaarvoice社）における不正アクセスおよび個人情報流出の可能性に関するお知らせとお詫び（2026/12）",
+     "https://www.kaercher.com/jp/inside-kaercher/kaercher-newsroom/news/news202612.html"
+    ],
+    [
+     "Bazaarvoice：Notice of Security Incident（2026/12/7更新）",
+     "https://www.bazaarvoice.com/press/cybersecurity-incident-nov-2026"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/kaercher-japan-bazaarvoice-data-breach-20261208/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "okm-infonet-2612",
+   "co": "株式会社オーケーエム（コーポレートサイトの問い合わせフォーム／委託先 インフォネット）",
+   "date": "2026-12-08",
+   "announced": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 560,
+   "label": "560件",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "work"
+   ],
+   "itemsText": "会社名、氏名、郵便番号、住所、メールアドレス、電話番号、問い合わせ内容",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "サイトの管理・運用を委託するインフォネットのシステムが不正アクセスを受け、2025年9月11日〜2026年11月21日に問い合わせフォームから送信された情報の一部が外部に取得された。",
+   "status": "ongoing",
+   "statusText": "2026年12月8日公表。原因と影響範囲を調査中。",
+   "resp": "問い合わせフォームを停止し、個人情報保護委員会へ報告。対象者への対応と再発防止策を検討。不正利用は確認されていない。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "077-518-1260",
+      "hours": "平日9:00〜17:00"
+     }
+    ],
+    "mails": [
+     "prir@okm-net.co.jp"
+    ],
+    "note": "経営企画部",
+    "src": "https://www.okm-net.jp/news/%E5%BD%93%E7%A4%BE%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E5%8F%8A%E3%81%B3%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf"
+   },
+   "official": [
+    [
+     "当社コーポレートサイトへの不正アクセス及び個人情報漏えいに関するお知らせとお詫び（2026/12/8）",
+     "https://www.okm-net.jp/news/%E5%BD%93%E7%A4%BE%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E5%8F%8A%E3%81%B3%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/okm-infonet-website-data-breach-560-20261208/"
+    ]
+   ],
+   "ind": "製造",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "jvnf-manaable-2612",
+   "co": "公益財団法人日本訪問看護財団（研修プラットフォーム「manaable」）",
+   "date": "2026-12-03",
+   "announced": "2026-12-03",
+   "occurred": "2026-11-25",
+   "last": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 25165,
+   "label": "25,165名（会員13,624名・非会員11,541名）",
+   "st": "p",
+   "items": [
+    "name"
+   ],
+   "itemsText": "氏名（財団の発表による。manaable社は利用団体全体の対象項目としてメールアドレス、電話番号、生年月日、住所なども挙げている）",
+   "notIncl": "パスワード",
+   "who": [
+    "cust"
+   ],
+   "sum": "研修に使うmanaable社のシステムが11月25日〜27日に不正アクセスを受け、研修受講者などの個人情報が漏えいした可能性がある。対象者数は12月8日の更新で公表された。",
+   "status": "ongoing",
+   "statusText": "2026年12月3日掲載、12月8日更新。対象者・項目はmanaable社が精査中。",
+   "resp": "manaable社が不正アクセスを遮断し、脆弱性のある機能を削除、個人情報保護委員会へ速報。対象者へ個別に案内。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-426-647",
+      "hours": "manaable社・平日10時〜18時"
+     }
+    ],
+    "forms": [
+     [
+      "manaable社 お問い合わせフォーム",
+      "https://share-na2.hsforms.com/2RCW9MEV4TNe4Rj8TLgbz1Q5mpc3"
+     ]
+    ],
+    "src": "https://www.jvnf.or.jp/news/261203-2jvnf-tsuchi/"
+   },
+   "official": [
+    [
+     "研修プラットフォーム「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお知らせ（2026/12/3、12/8更新）",
+     "https://www.jvnf.or.jp/news/261203-2jvnf-tsuchi/"
+    ],
+    [
+     "manaable：不正アクセスによる個人情報漏えいの可能性に関するお知らせ（第1報）（2026/12/2）",
+     "https://corp.manaable.com/news/2026/news20261202.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/jvnf-manaable-data-breach-25165-202612/"
+    ]
+   ],
+   "ind": "団体",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "tokushima-pref-ifilter-2612",
+   "co": "徳島県教育委員会（県立学校の「i-FILTER@Cloud」／提供元 デジタルアーツ）",
+   "date": "2026-12-04",
+   "announced": "2026-12-04",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 8400,
+   "label": "約8,400名",
+   "st": "p",
+   "items": [
+    "mail"
+   ],
+   "itemsText": "児童生徒のメールアドレス（個人名・学校名を含まないランダムな文字列）",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "端末のWebフィルタリングを提供するデジタルアーツへの不正アクセスで、県立学校30校の児童生徒約8,400名分のメールアドレスが第三者に閲覧され得る状態にあった。県は漏えいの可能性がある情報として公表した。",
+   "status": "ongoing",
+   "statusText": "2026年12月4日公表。二次被害は確認されていない。",
+   "resp": "対象の学校を通じて児童生徒と保護者へ文書で通知。事業者はセキュリティ対策を完了。",
+   "contact": {
+    "note": "公式発表に窓口の記載なし",
+    "src": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/"
+   },
+   "official": [
+    [
+     "デジタルアーツ社への不正アクセスに係る県立学校への影響について（2026/12/4）",
+     "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/"
+    ],
+    [
+     "デジタルアーツ：調査結果および個人情報保護委員会への確報提出について（2026/12/1）",
+     "https://www.daj.jp/webtopics/1367/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/digital-arts-ifilter-cloud-yamaguchi-tokushima-23400-202612/"
+    ]
+   ],
+   "ind": "公共機関",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "digitalarts-cloud-2610",
+   "co": "デジタルアーツ株式会社（クラウドサービス運用環境）",
+   "date": "2026-10-21",
+   "announced": "2026-10-21",
+   "occurred": "2026-10-09",
+   "last": "2026-12-01",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [
+    "mail"
+   ],
+   "itemsText": "顧客の利用に関するログ・設定情報。製品や設定により、メールアドレス等の個人情報が含まれる場合がある",
+   "notIncl": "",
+   "who": [
+    "biz"
+   ],
+   "sum": "クラウドサービスの運用環境と社内環境への不正アクセスを10月9日に発見した。12月1日の調査結果で、顧客のログ・設定情報が第三者に閲覧され得る状態だったと確認し、メールアドレス等を漏えいのおそれがある項目として個人情報保護委員会へ確報を提出したと公表した。実際の閲覧・取得や持ち出しは確認されていない。",
+   "status": "closed",
+   "statusText": "2026年12月1日に外部専門機関の調査結果を公表（調査は11月25日に終了）。",
+   "resp": "認証情報の無効化と交換、不審なプログラムの停止、サーバー認証鍵の交換、パスワード変更の依頼、個人情報保護委員会へ速報・続報・確報を提出。対象の顧客に本人通知を案内。",
+   "contact": {
+    "mails": [
+     "k-support@daj.co.jp"
+    ],
+    "note": "お客様・パートナー様向け窓口",
+    "src": "https://www.daj.jp/webtopics/1367/"
+   },
+   "official": [
+    [
+     "当社への不正アクセスに関するお知らせとお詫び（2026/10/21）",
+     "https://www.daj.jp/ir/data/daj2326_202703_3q_1.pdf"
+    ],
+    [
+     "当社への不正アクセスに関する調査結果および個人情報保護委員会への確報提出について（2026/12/1）",
+     "https://www.daj.jp/webtopics/1367/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/digital_arts_cloud_unauthorized_access_investigation_results_2026/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "ieej-m365app-2612",
+   "co": "日本エネルギー経済研究所（所員23名のメール・2件目の不正アクセス）",
+   "date": "2026-12-07",
+   "announced": "2026-12-07",
+   "occurred": "2026-11-04",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "所員23名のメール約9万6千件の閲覧痕跡",
+   "st": "p",
+   "items": [],
+   "itemsText": "所員23名のメール（個人情報の項目は公表資料に記載なし）",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "外部機関からの確認依頼をきっかけに調べた結果、2026年1月から8月の間に所員23名のメールシステムが不正アクセスを受け、閲覧により情報が漏えいした可能性があると11月4日に判明した。9月・10月に公表した事案とは別の手法としている。",
+   "status": "ongoing",
+   "statusText": "2026年12月7日公表。調査を継続中。",
+   "resp": "悪用された可能性があるアプリケーションを無効化し、個人情報保護委員会と警察へ報告。監視の強化などを進める。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "03-5547-0222",
+      "hours": "業務ユニット"
+     }
+    ],
+    "mails": [
+     "ieej-mail@tky.ieej.or.jp"
+    ],
+    "src": "https://eneken.ieej.or.jp/press/press261207.pdf"
+   },
+   "official": [
+    [
+     "不正アクセスによる情報漏えいの可能性に関するお詫びとお知らせ（2026/12/7）",
+     "https://eneken.ieej.or.jp/press/press261207.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/ieej-email-unauthorized-access-economic-security-202612/"
+    ]
+   ],
+   "ind": "団体",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "komehyo-karte-2611",
+   "co": "株式会社コメ兵（コメ兵ホールディングス子会社／委託先 プレイド「KARTE」）",
+   "date": "2026-11-16",
+   "announced": "2026-11-16",
+   "occurred": "2026-11-13",
+   "last": "2026-11-30",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 393087,
+   "label": "393,087件",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "mail"
+   ],
+   "itemsText": "氏名、性別、住所、メールアドレス、顧客管理番号、LINE内部識別子（顧客により異なる）",
+   "notIncl": "クレジットカード情報",
+   "who": [
+    "cust"
+   ],
+   "sum": "利用するプレイドの「KARTE」が不正アクセスを受けた。11月16日に流出の可能性を公表し、11月30日の調査結果で393,087件の漏えいを確認した。",
+   "status": "closed",
+   "statusText": "2026年11月30日に調査結果を公表。",
+   "resp": "KARTEとの接続を遮断・分離し、対象の顧客へ個別に案内。個人情報保護委員会等への報告を準備。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-808-126",
+      "hours": "10:30〜18:00"
+     }
+    ],
+    "mails": [
+     "dedicated-support@komehyo.co.jp"
+    ],
+    "src": "https://komehyohds.com/2026/11/30/%E5%BD%93%E7%A4%BE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%8C%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E5%A4%96%E9%83%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%A7%94/"
+   },
+   "official": [
+    [
+     "当社の子会社が利用する外部システム（委託先「KARTE」）からの個人情報漏えいに関するお知らせ（2026/11/16、11/30更新）",
+     "https://komehyohds.com/2026/11/30/%E5%BD%93%E7%A4%BE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%8C%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E5%A4%96%E9%83%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%A7%94/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/komehyo-karte-data-breach-393087-20261130/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-10",
+   "group": "karte"
+  },
+  {
+   "id": "babylife-starx-2611",
+   "co": "パスクリエイト株式会社（ベビーライフ研究所／配送委託先が使うスタークス「クラウドロジ」）",
+   "date": "2026-11-20",
+   "announced": "2026-11-20",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail"
+   ],
+   "itemsText": "氏名、住所、電話番号、メールアドレス（2026年10月23日以前に商品を発送した顧客）",
+   "notIncl": "クレジットカード番号、パスワード",
+   "who": [
+    "cust"
+   ],
+   "sum": "商品発送の委託先が使う物流システム「クラウドロジ」の提供元への不正アクセスで、顧客情報が漏えいした可能性が高いとの報告を受けた。",
+   "status": "ongoing",
+   "statusText": "2026年11月20日公表。漏えい範囲は調査中。",
+   "resp": "当該システムとの連携を一時停止し安全確認後に再開。社内対策本部を設置し、個人情報保護委員会へ報告。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-905-147",
+      "hours": "土日祝を除く9:00〜17:00"
+     }
+    ],
+    "mails": [
+     "info@babylife-lab.com"
+    ],
+    "note": "ベビーライフ研究所 カスタマーサポート",
+    "src": "https://babylife-lab.com/news"
+   },
+   "official": [
+    [
+     "当社の委託する配送事業者が利用するシステムへの不正アクセスによるお客様情報漏えいのおそれに関するお詫びとお知らせ（2026/11/20）",
+     "https://babylife-lab.com/news"
+    ],
+    [
+     "スタークス：Metabaseへの不正アクセスに関するご報告（第三報）（2026/11/18）",
+     "https://starx.co.jp/news/1048.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/babylife-lab-cloudlogi-starx-data-breach-20261120/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "niigata-pref-heartmatch-2612",
+   "co": "新潟県（婚活マッチングシステム「ハートマッチにいがた」／保守委託先 愛媛電算）",
+   "date": "2026-12-08",
+   "announced": "2026-12-08",
+   "occurred": "2026-12-07",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": 6529,
+   "label": "6,529件（退会者を含む）",
+   "st": "c",
+   "items": [
+    "name",
+    "birth",
+    "addr",
+    "mail",
+    "tel",
+    "work"
+   ],
+   "itemsText": "氏名、生年月日、性別、住所、メールアドレス、電話番号、身長、最終学歴、職業、家族構成、婚歴、勤務先、年収等",
+   "notIncl": "プロフィール写真等の画像データ",
+   "who": [
+    "cust"
+   ],
+   "sum": "システムのサーバーへの不正アクセスを保守委託先が12月7日に検知し、退会者を含む会員の登録情報6,529件の漏えいが分かった。",
+   "status": "ongoing",
+   "statusText": "2026年12月8日に第1報。原因を調査中。",
+   "resp": "サービスを一時停止し、原因特定と再発防止策を検討。現会員と退会者へ連絡し、不審な連絡への注意を呼びかけ。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "025-280-5214",
+      "hours": "こども家庭課こども政策室"
+     }
+    ],
+    "forms": [
+     [
+      "問い合わせフォーム",
+      "https://www.pref.niigata.lg.jp/form/detail.php?sec_sec1=40&lif_id=873307"
+     ]
+    ],
+    "src": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0873307.html"
+   },
+   "official": [
+    [
+     "県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第1報）（2026/12/8）",
+     "https://www.pref.niigata.lg.jp/sec/kodomokatei/0873307.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/niigata-heartmatch-data-breach-6529-20261208/"
+    ]
+   ],
+   "ind": "公共機関",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "parco-digital-pictona-2612",
+   "co": "株式会社パルコデジタルマーケティング（「PICTONA」「SCコンシェルジュ」）",
+   "date": "2026-12-01",
+   "announced": "2026-12-01",
+   "occurred": "2026-11-28",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中（関連サイト・システム最大230件）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（利用企業の顧客・取引先の個人情報等を調査中）",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "商業施設向けに提供する2つのシステムへの不正アクセスを11月28日と30日に検知した。現時点で漏えいは確認されていないが、有無と範囲を調査しており、親会社は漏えいの可能性があるとして開示した。",
+   "status": "ongoing",
+   "statusText": "2026年12月8日に詳細を公表。外部専門機関と調査中。",
+   "resp": "両サービスを停止し、対象サーバーをネットワークから隔離。対象の顧客・取引先へ順次連絡。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-772-280",
+      "hours": "2026/12/8〜12/25の10時〜18時（12/14以降は平日のみ）"
+     }
+    ],
+    "src": "https://www.parco-digital.co.jp/detail/261208.html"
+   },
+   "official": [
+    [
+     "当社システムへの不正アクセスおよびサービス一時停止に関するお詫びとお知らせ（2026/12/8）",
+     "https://www.parco-digital.co.jp/detail/261208.html"
+    ],
+    [
+     "J.フロント リテイリング適時開示（2026/12/8）",
+     "https://www.nikkei.com/nkd/disclosure/tdnr/20261208593210/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/parco-digital-marketing-pictona-scc-cyberattack-2026/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "daimaru-pictona-2612",
+   "co": "株式会社大丸松坂屋百貨店（取引先との業務情報共有システム「PICTONA」／委託先 パルコデジタルマーケティング）",
+   "date": "2026-12-08",
+   "announced": "2026-12-08",
+   "occurred": "2026-11-28",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 139377,
+   "label": "最大139,377件（顧客3,567件・取引先等135,810件）",
+   "st": "p",
+   "items": [
+    "name",
+    "work",
+    "tel",
+    "addr",
+    "card",
+    "id"
+   ],
+   "itemsText": "顧客：お客様IDまたはポイントカード番号、氏名、購入日時など（現時点で25件に住所・電話番号・クレジットカード番号等）。取引先・勤務者：会社名・ショップ名、氏名、電話番号、雇用形態、勤務者IDなど",
+   "notIncl": "顧客情報のメールアドレス、クレジットカードの有効期限・セキュリティコード",
+   "who": [
+    "cust",
+    "biz"
+   ],
+   "sum": "取引先との業務連絡に使うグループウェアが11月28日に不正アクセスを受けた。現時点で漏えいは確認されていないが、保管情報の漏えいの有無と範囲を調査している。件数は保管されている情報の最大値。",
+   "status": "ongoing",
+   "statusText": "2026年12月8日に第一報。調査中。",
+   "resp": "PICTONAを全て停止して調査。漏えいの可能性がある顧客へ個別にメールで連絡し、不審な電話や振込先変更依頼への注意を呼びかけ。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-772-280",
+      "hours": "2026/12/8〜12/25の10時〜18時（12/14以降は平日のみ）"
+     }
+    ],
+    "src": "https://dmdepart.jp/news/273.html"
+   },
+   "official": [
+    [
+     "当社が利用するお取引先様との業務情報共有システムへの不正アクセスに関するお詫びとお知らせ（第一報）（2026/12/8）",
+     "https://dmdepart.jp/news/273.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/parco-digital-marketing-pictona-scc-cyberattack-2026/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "okinawa-ogb-m365-2611",
+   "co": "内閣府 沖縄総合事務局（Microsoft365のメール）",
+   "date": "2026-11-27",
+   "announced": "2026-11-27",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 9567,
+   "label": "メールアドレス9,567件ほか（メール68,091件）",
+   "st": "p",
+   "items": [
+    "name",
+    "work",
+    "mail",
+    "tel",
+    "addr"
+   ],
+   "itemsText": "氏名7,900件、所属・役職1,432件、メールアドレス9,567件、電話番号1,343件、住所107件",
+   "notIncl": "要配慮個人情報、クレジットカード情報等",
+   "who": [
+    "unk"
+   ],
+   "sum": "Microsoft365の認証情報が不正に使われ、15アカウントのメールボックスに不正アクセスされた。2024年6月から2026年7月に送受信した68,091件のメールに含まれる個人情報が漏えいしたおそれがある。",
+   "status": "closed",
+   "statusText": "2026年11月27日に調査と再発防止の対応が終了したとして公表。",
+   "resp": "外部専門機関による調査とセキュリティ対策を実施。連絡先が分かる人へ本人通知。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "098-866-0050",
+      "hours": "総務部情報システム管理課"
+     }
+    ],
+    "src": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf"
+   },
+   "official": [
+    [
+     "不正アクセスによる個人情報漏えいの可能性について（2026/11/27）",
+     "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "ScanNetSecurity",
+     "https://scan.netsecurity.ne.jp/article/2026/12/09/56998.html"
+    ]
+   ],
+   "ind": "公共機関",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "atsugi-city-hospital-medicalnote-2611",
+   "co": "厚木市立病院（ウェブ予約システム／提供事業者 メディカルノート）",
+   "date": "2026-11-30",
+   "announced": "2026-11-30",
+   "occurred": "2026-11-25",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 2800,
+   "label": "最大延べ2,800件（ほか職員3人程度）",
+   "st": "p",
+   "items": [
+    "name",
+    "birth",
+    "addr",
+    "tel",
+    "mail",
+    "id"
+   ],
+   "itemsText": "患者：氏名、ふりがな、生年月日、性別、住所、電話番号、メールアドレス、予約希望日時、問診回答、健康状態、診察券などの画像。職員：氏名、メールアドレス、ログインID等",
+   "notIncl": "",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "ウェブ予約システムの提供事業者が11月25日夜から26日にかけて不正アクセスを受け、患者の予約情報などが漏えいした可能性がある。",
+   "status": "ongoing",
+   "statusText": "2026年11月30日公表。システムは停止中。",
+   "resp": "事業者が外部アクセスを遮断してサービスを停止。病院サイトで注意喚起し、対象の患者へは事業者から通知予定。個人情報保護委員会へ報告予定。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "046-225-2506",
+      "hours": "市立病院 医事課"
+     }
+    ],
+    "src": "https://www.city.atsugi.kanagawa.jp/material/files/group/3/byouinhuseiakusesu.pdf"
+   },
+   "official": [
+    [
+     "ウェブ予約システムに不正アクセス 市立病院の予約情報漏えいの恐れ（2026/11/30）",
+     "https://www.city.atsugi.kanagawa.jp/material/files/group/3/byouinhuseiakusesu.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "piyolog",
+     "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235"
+    ]
+   ],
+   "ind": "病院・医療",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "toyama-jrc-medicalnote-2612",
+   "co": "富山赤十字病院（ウェブ予約システム／提供事業者 メディカルノート）",
+   "date": "2026-12-01",
+   "announced": "2026-12-01",
+   "occurred": "2026-11-25",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 51,
+   "label": "患者48名・職員3名",
+   "st": "p",
+   "items": [
+    "name",
+    "birth",
+    "addr",
+    "tel",
+    "mail",
+    "id"
+   ],
+   "itemsText": "患者：氏名、生年月日、住所、電話番号、メールアドレス等の予約関連情報、問診内容や健康状態の入力情報。職員：氏名、メールアドレス、ログインID等",
+   "notIncl": "",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "ウェブ予約システムの提供事業者が11月25日から26日にかけて不正アクセスを受け、患者と職員の情報が漏えいした可能性がある。",
+   "status": "ongoing",
+   "statusText": "2026年12月1日公表。事業者が調査中。",
+   "resp": "事業者が外部アクセスを遮断。システムは11月27日から停止。関係機関へ報告し、注意喚起。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "076-433-2222",
+      "hours": "総務課（代表）"
+     }
+    ],
+    "src": "https://www.toyama-med.jrc.or.jp/wp/wp-content/uploads/20261201kozinjoho.pdf"
+   },
+   "official": [
+    [
+     "ウェブ予約システムへの不正アクセスについて（2026/12/1）",
+     "https://www.toyama-med.jrc.or.jp/wp/wp-content/uploads/20261201kozinjoho.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "piyolog",
+     "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235"
+    ]
+   ],
+   "ind": "病院・医療",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "teine-keijinkai-medicalnote-2612",
+   "co": "手稲渓仁会病院（紹介患者用WEB予約システム／提供事業者 メディカルノート）",
+   "date": "2026-12-01",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [
+    "name",
+    "birth",
+    "addr",
+    "tel",
+    "mail"
+   ],
+   "itemsText": "氏名、フリガナ、生年月日、性別、郵便番号、住所、電話番号、メールアドレス、予約希望日時",
+   "notIncl": "診療内容に関する情報の漏えいは確認されていない",
+   "who": [
+    "cust"
+   ],
+   "sum": "紹介患者用の予約システムの提供事業者が不正アクセスを受けた。漏えいの有無は確認できていないが、漏えいした可能性があるものとして対応している。",
+   "status": "ongoing",
+   "statusText": "2026年12月1日公表。11月27日のサービス一時停止の案内の続報。",
+   "resp": "事業者が調査し、警察へ通報、個人情報保護委員会へ報告。なりすましへの注意を呼びかけ。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "011-685-2904",
+      "hours": "患者サポートセンター WEB紹介不正アクセス相談担当"
+     }
+    ],
+    "src": "https://www.keijinkai.com/teine/topics/10423/"
+   },
+   "official": [
+    [
+     "紹介患者用WEB予約システムへの不正アクセス発生に伴う個人情報漏えいの可能性について（2026/12/1）",
+     "https://www.keijinkai.com/teine/topics/10423/"
+    ]
+   ],
+   "src": [
+    [
+     "piyolog",
+     "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235"
+    ]
+   ],
+   "ind": "病院・医療",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "wch-opho-medicalnote-2612",
+   "co": "大阪母子医療センター（産科初診WEB予約システム／提供事業者 メディカルノート）",
+   "date": "2026-12-01",
+   "occurred": "2026-11-25",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "c",
+   "items": [
+    "name",
+    "birth",
+    "addr",
+    "tel",
+    "mail"
+   ],
+   "itemsText": "氏名、フリガナ、生年月日、性別、住所、電話番号、メールアドレス、予約希望日時、問診の回答",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "産科の初診予約システムの提供事業者が11月25日夜から26日夜にかけて不正アクセスを受け、患者の予約情報の一部が外部に流出した。",
+   "status": "ongoing",
+   "statusText": "2026年12月1日付の公表。詳細を調査中。",
+   "resp": "システムを停止し、初診は電話で受付。個人情報保護委員会へ報告。",
+   "contact": {
+    "note": "公式発表に窓口の記載なし",
+    "src": "https://www.wch.opho.jp/data/media/opho/page/news/notice/pdf/20261202.pdf"
+   },
+   "official": [
+    [
+     "大阪母子医療センター 報道発表資料（不正アクセスによる患者情報の流出）（2026/12/1）",
+     "https://www.wch.opho.jp/data/media/opho/page/news/notice/pdf/20261202.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "piyolog",
+     "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235"
+    ]
+   ],
+   "ind": "病院・医療",
+   "verified": "2026-12-10"
+  },
+  {
+   "id": "jfcr-medicalnote-2612",
+   "co": "がん研有明病院（オンラインセカンドオピニオン／外部サービス「Hospital Manager」＝メディカルノート）",
+   "date": "2026-12-02",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "利用している予約サービス「Hospital Manager」の提供元が不正アクセスを受け、利用者の個人情報の一部が漏えいしたと提供元が公表した。病院は対象件数や項目を示していない。",
+   "status": "ongoing",
+   "statusText": "2026年12月2日の続報。",
+   "resp": "オンラインセカンドオピニオンの受付を一時停止。",
+   "contact": {
+    "mails": [
+     "info_privacy@medicalnote.co.jp"
+    ],
+    "forms": [
+     [
+      "メディカルノート 個人情報お問い合わせ",
+      "https://medicalnote.co.jp/contact/info_privacy"
+     ]
+    ],
+    "src": "https://www.jfcr.or.jp/hospital/information/general/12380.html"
+   },
+   "official": [
+    [
+     "【続報】外部サービス「Hospital Manager」への不正アクセスに伴うオンラインセカンドオピニオンの一時停止について（2026/12/2）",
+     "https://www.jfcr.or.jp/hospital/information/general/12380.html"
+    ]
+   ],
+   "src": [
+    [
+     "piyolog",
+     "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235"
+    ]
+   ],
+   "ind": "病院・医療",
+   "verified": "2026-12-10"
   }
  ],
  "statusLabels": {
@@ -76398,7 +77580,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 355,
+ "pendingCount": 356,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",
