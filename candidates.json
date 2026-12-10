@@ -8477,40 +8477,6 @@
    "pendingReason": "自動取得不可（公式サイトのPDF https://www.anrakutei.co.jp/ir/2026/20261202_01.pdf が取得エラー）。manual/ に公式文面を貼れば反映できる。"
   },
   {
-   "id": "medicalnote-2612",
-   "co": "株式会社メディカルノート",
-   "date": "2026-12-01",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 577000,
-   "label": "約57.7万件（報道）",
-   "st": "p",
-   "items": [],
-   "itemsText": "会員情報、医療相談内容（報道ベース）",
-   "who": [
-    "cust"
-   ],
-   "sum": "サイバー攻撃で会員情報や医療相談内容が漏えい・漏えいの恐れがあり、パスワードの不正変更も確認されたと報じられた。",
-   "status": "ongoing",
-   "statusText": "報道ベース（公式発表の本文を確認できていない）。",
-   "official": [
-    [
-     "当社サービスへの不正アクセスによる個人情報の漏洩に関するお詫びとお知らせ（2026/12/1、12/2追記）",
-     "https://medicalnote.co.jp/posts/klyniEA8"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/medicalnote-data-breach/"
-    ]
-   ],
-   "ind": "医療・製薬",
-   "pendingReason": "12/10再確認：公式ページ（https://medicalnote.co.jp/posts/klyniEA8）は冒頭の説明文しか自動取得できない。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "recruit-zexy-zebra-2612",
    "co": "株式会社リクルート（ブライダル事業者向けシステム「zebra」・リクルートID）",
    "date": "2026-12-04",
