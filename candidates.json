@@ -9185,49 +9185,6 @@
    "pendingReason": "自動取得不可（公式ページが接続タイムアウト、別経路でも開けない）。個人情報を含むかも未確認（現地報道には顧客データは安全とするものがある）。date は報道の収集日。manual/ に公式文面を貼れば反映できる。公式: https://newsroom.toyota.co.id/en/news/pengungkapan-data-operasional-perusahaan-tanpa-izin"
   },
   {
-   "id": "montbell-website-2612",
-   "co": "株式会社モンベル（モンベル・ウェブサイト montbell.jp）",
-   "date": "2026-12-08",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 4390000,
-   "label": "延べ約439万件（報道）",
-   "st": "p",
-   "items": [
-    "name",
-    "addr",
-    "tel",
-    "birth",
-    "mail",
-    "id",
-    "card"
-   ],
-   "itemsText": "氏名、住所、電話番号、性別、生年月日、メールアドレス、お客さま番号、ログインID、暗号化パスワード、ポイント数、カード番号の一部と有効期限（報道ベース）",
-   "sum": "ウェブサイトへの不正アクセスで会員などの個人情報が漏えいしたと報じられた。9月に公表されたグローバルサイトの事案とは別。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "official": [
-    [
-     "モンベル・ウェブサイトへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ（2026/12/8）",
-     "https://www.montbell.jp/"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/montbell-cyberattack-data-breach-4390000-20261208/"
-    ],
-    [
-     "テクノエッジ",
-     "https://www.techno-edge.net/article/2026/12/09/5945.html"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "自動取得不可（公式サイト https://www.montbell.jp/ は接続タイムアウト等で本文を取得できず）。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "loccitane-ordergroove-2612",
    "co": "ロクシタン（定期お届け便／委託先 Ordergroove）",
    "date": "2026-12-08",
