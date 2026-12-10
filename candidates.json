@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9149,6 +9149,240 @@
    ],
    "ind": "製造",
    "pendingReason": "自動取得不可（公式ページが接続タイムアウト、別経路でも開けない）。個人情報を含むかも未確認（現地報道には顧客データは安全とするものがある）。date は報道の収集日。manual/ に公式文面を貼れば反映できる。公式: https://newsroom.toyota.co.id/en/news/pengungkapan-data-operasional-perusahaan-tanpa-izin"
+  },
+  {
+   "id": "nhn-techorus-mmds-2612",
+   "co": "NHNテコラス株式会社（メール配信「MMDS」）",
+   "date": "2026-12-09",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "MMDSに関するお知らせ（第3報）（2026/12/9）",
+     "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nhn-techorus-mmds-data-breach-third-report-20261209/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可（公式サポートページが取得拒否。読めた同社の第2報ページは情報漏えいを精査中とするのみ）。manual/ に公式文面を貼れば反映できる。公式: https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105"
+  },
+  {
+   "id": "tokyu-ps-billing-2612",
+   "co": "東急パワーサプライ株式会社（料金システム）",
+   "date": "2026-12-09",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "不正アクセスに関するお知らせ（2026/12/9）",
+     "https://www.tokyu-ps.co.jp/home/denkigas/information/2026/12091500/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/tokyu-power-supply-billing-system-unauthorized-access-20261209/"
+    ]
+   ],
+   "ind": "エネルギー",
+   "pendingReason": "公式発表は読めたが、お客さま情報への影響の有無を確認中で、漏えいやその可能性の公表はまだない。続報待ち。"
+  },
+  {
+   "id": "himeji-wellcard-giftpad-2612",
+   "co": "姫路市（ひめじウェルカード／委託先 ギフトパッド）",
+   "date": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "委託先における不正アクセスに伴う個人情報漏えいについて（2026/12）",
+     "https://www.city.himeji.lg.jp/shisei/0000034907.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/himeji-well-card-giftpad-data-breach-42392/"
+    ]
+   ],
+   "ind": "公共機関",
+   "pendingReason": "自動取得不可（公式ページを自動取得できない。報道では42,392件）。manual/ に公式文面を貼れば反映できる。公式: https://www.city.himeji.lg.jp/shisei/0000034907.html"
+  },
+  {
+   "id": "metlife-ientry-2612",
+   "co": "メットライフ生命保険株式会社（委託先「i-entry」）",
+   "date": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "委託先への不正アクセスに関するお知らせ（2026/12/8）",
+     "https://www.metlife.co.jp/content/dam/metlifecom/jp/corp/pdf/about/press/2026/261208.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/metlife-scala-communications-data-breach-20261208/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "自動取得不可（公式PDFが403）。manual/ に公式文面を貼れば反映できる。公式: https://www.metlife.co.jp/content/dam/metlifecom/jp/corp/pdf/about/press/2026/261208.pdf"
+  },
+  {
+   "id": "staffservice-valuehr-2612",
+   "co": "株式会社スタッフサービス・ホールディングス（委託先 バリューHR）",
+   "date": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "委託先への不正アクセスに関するお知らせ（2026/12/8）",
+     "https://www.staffservice.co.jp/nt-files/nr_261208.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/staffservice-hd-valuehr-data-breach-1386-20261208/"
+    ]
+   ],
+   "ind": "人材・教育・業務支援",
+   "pendingReason": "自動取得不可（公式ページの取得に失敗。報道では1,386名）。manual/ に公式文面を貼れば反映できる。公式: https://www.staffservice.co.jp/nt-files/nr_261208.html"
+  },
+  {
+   "id": "kokumin-minshu-2612",
+   "co": "国民民主党",
+   "date": "2026-12-09",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "不正アクセスに関するお知らせ（2026/12/9）",
+     "https://new-kokumin.jp/news/business/20261209_1"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/kokumin-minshuto-cyberattack-data-breach-924-20261209/"
+    ]
+   ],
+   "ind": "団体",
+   "pendingReason": "自動取得不可（公式ページの取得に失敗。報道では924名）。manual/ に公式文面を貼れば反映できる。公式: https://new-kokumin.jp/news/business/20261209_1"
+  },
+  {
+   "id": "hirose-lionfx-2612",
+   "co": "ヒロセ通商株式会社（「LION FX」）",
+   "date": "2026-12-09",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "不正ログインに関するお知らせ（2026/12/9）",
+     "https://hirose-fx.co.jp/contents/news/HeView?hrsCrpNo=194811"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/hirose-lion-fx-brute-force-unauthorized-login-9-accounts-20261209/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "自動取得不可（公式お知らせが403。報道では9口座）。manual/ に公式文面を貼れば反映できる。公式: https://hirose-fx.co.jp/contents/news/HeView?hrsCrpNo=194811"
   }
  ]
 }

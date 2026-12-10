@@ -618,16 +618,6 @@
    "checked": "2026-10-19"
   },
   {
-   "id": "jfa-passport-2610",
-   "co": "公益財団法人日本サッカー協会（公式アプリ JFA Passport）",
-   "date": "2026-10-18",
-   "reason": "10月18日の発表は、10月17日の不正アクセスで一部機能を停止したとし、個人情報を含む利用者情報への影響は「調査中」とするのみで、漏えいやその可能性には触れていない。続報で漏えいが公表されれば対象に戻す。",
-   "official": [
-    "https://www.jfa.jp/news/00036934/"
-   ],
-   "checked": "2026-10-20"
-  },
-  {
    "id": "softbank-mysoftbank-2610",
    "co": "ソフトバンク株式会社（My SoftBank ウェブサイト）",
    "date": "2026-10-19",
@@ -1087,6 +1077,37 @@
     "https://www.eyecity.jp/news/view/20261205/"
    ],
    "checked": "2026-12-10"
+  },
+  {
+   "id": "cygames-nhn-techorus-2612",
+   "co": "株式会社Cygames",
+   "date": "2026-12-10",
+   "reason": "公式発表はゲームの利用データの漏えいを認めるが、氏名・住所・電話番号・メールアドレス等の個人情報は影響を受けていないと確認している。",
+   "official": [
+    "https://www.cygames.co.jp/news/id-25214/"
+   ],
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "fighters-mmds-2612",
+   "co": "北海道日本ハムファイターズ",
+   "date": "2026-12-08",
+   "reason": "公式発表で、個人情報の流出などは確認されていないとしている。",
+   "official": [
+    "https://news.fighters.co.jp/news/105/",
+    "https://news.fighters.co.jp/news/108/"
+   ],
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "magmag-2612",
+   "co": "株式会社まぐまぐ",
+   "date": "2026-12-09",
+   "reason": "公式発表で顧客情報流出の事実は確認されていないとし、閲覧された問い合わせ35件に個人情報はない。クラウド保管領域の一部は閲覧の有無を精査中のため、続報で漏えいが公表されれば対象に戻す。",
+   "official": [
+    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261209/20261209593926.pdf"
+   ],
+   "checked": "2026-12-11"
   }
  ]
 }
