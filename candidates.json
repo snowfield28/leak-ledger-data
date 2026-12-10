@@ -9183,42 +9183,6 @@
    ],
    "ind": "製造",
    "pendingReason": "自動取得不可（公式ページが接続タイムアウト、別経路でも開けない）。個人情報を含むかも未確認（現地報道には顧客データは安全とするものがある）。date は報道の収集日。manual/ に公式文面を貼れば反映できる。公式: https://newsroom.toyota.co.id/en/news/pengungkapan-data-operasional-perusahaan-tanpa-izin"
-  },
-  {
-   "id": "loccitane-ordergroove-2612",
-   "co": "ロクシタン（定期お届け便／委託先 Ordergroove）",
-   "date": "2026-12-08",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [
-    "name",
-    "mail",
-    "deal"
-   ],
-   "itemsText": "氏名、メールアドレス、注文情報等（報道ベース）",
-   "sum": "定期お届け便に使う外部サービスへの不正アクセスで、一部の顧客情報が閲覧・取得されたと報じられた。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "official": [
-    [
-     "定期お届け便におけるお客様情報への不正アクセスについて（2026/12/8）",
-     "https://jp.loccitane.com/announcement-news-261208.html"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/loccitane-ordergroove-subscription-data-breach-202612/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "自動取得不可（thin：ボット確認画面になり本文を取得できない）。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }

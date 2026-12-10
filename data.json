@@ -77615,6 +77615,58 @@
     "src": "https://www.montbell.jp/"
    },
    "verified": "2026-12-10"
+  },
+  {
+   "id": "loccitane-ordergroove-2612",
+   "co": "ロクシタン（定期お届け便／委託先 Ordergroove）",
+   "date": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "c",
+   "items": [
+    "name",
+    "mail",
+    "deal"
+   ],
+   "itemsText": "定期便利用者に関する情報（漏えい項目の一覧は公表されていない。公式発表は氏名、メールアドレス、注文情報等の悪用の可能性に注意を呼びかけている）",
+   "sum": "定期お届け便の運営に使う外部サービス提供会社Ordergrooveで不正アクセスが発生し、定期便を利用したことのある一部の顧客の情報が第三者に閲覧・取得されたことが確認された。件数は公表されていない。",
+   "status": "ongoing",
+   "statusText": "2026年12月8日公表。影響範囲と事実関係を確認中。",
+   "official": [
+    [
+     "定期お届け便におけるお客様情報への不正アクセスについて（2026/12/8）",
+     "https://jp.loccitane.com/announcement-news-261208.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/loccitane-ordergroove-subscription-data-breach-202612/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "announced": "2026-12-08",
+   "notIncl": "クレジットカード番号の全桁とセキュリティコードが対象となった事実は確認されていない",
+   "who": [
+    "cust"
+   ],
+   "resp": "Ordergrooveと詳細調査と再発防止策の確認を実施。対象者を特定後に個別に連絡。不審なメール・SMS・電話への注意を呼びかけ。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-17-6940",
+      "hours": "9:00〜18:00（土日祝・年末年始を除く）"
+     }
+    ],
+    "note": "ロクシタンカスタマーサービス（公式サイトの「お問い合わせ」メールフォームあり）",
+    "src": "https://jp.loccitane.com/announcement-news-261208.html"
+   },
+   "verified": "2026-12-10"
   }
  ],
  "statusLabels": {
@@ -77647,7 +77699,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 355,
+ "pendingCount": 354,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",
