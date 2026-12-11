@@ -9156,39 +9156,6 @@
    "pendingReason": "公式発表は読めたが、お客さま情報への影響の有無を確認中で、漏えいやその可能性の公表はまだない。続報待ち。"
   },
   {
-   "id": "kokumin-minshu-2612",
-   "co": "国民民主党",
-   "date": "2026-12-09",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "不正アクセスに関するお知らせ（2026/12/9）",
-     "https://new-kokumin.jp/news/business/20261209_1"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/kokumin-minshuto-cyberattack-data-breach-924-20261209/"
-    ]
-   ],
-   "ind": "団体",
-   "pendingReason": "自動取得不可（公式ページの取得に失敗。報道では924名）。manual/ に公式文面を貼れば反映できる。公式: https://new-kokumin.jp/news/business/20261209_1"
-  },
-  {
    "id": "inter-edu-2612",
    "co": "株式会社インターエデュ・ドットコム（「インターエデュ」「エデュスタ」）",
    "date": "2026-12-10",
