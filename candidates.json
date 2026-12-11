@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9220,39 +9220,6 @@
    ],
    "ind": "団体",
    "pendingReason": "自動取得不可（公式ページの取得に失敗。報道では924名）。manual/ に公式文面を貼れば反映できる。公式: https://new-kokumin.jp/news/business/20261209_1"
-  },
-  {
-   "id": "every-delishkitchen-auth-2612",
-   "co": "株式会社エブリー（「デリッシュキッチン」の認証の不備）",
-   "date": "2026-12-10",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道などで把握した事案。件数や項目を公式発表の本文で確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "公式発表（2026/12/10）",
-     "https://corp.every.tv/news/20261210"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/delish-kitchen-every-cyberattack-data-breach-4289-20261210/"
-    ]
-   ],
-   "ind": "通信・IT",
-   "pendingReason": "自動取得不可（公式ページを自動取得できない。報道では4,289名）。manual/ に公式文面を貼れば反映できる。公式: https://corp.every.tv/news/20261210"
   },
   {
    "id": "sanai-obbli-unirita-2612",
