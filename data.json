@@ -79969,6 +79969,169 @@
    "ind": "金融・保険",
    "verified": "2026-12-11",
    "group": "karte"
+  },
+  {
+   "id": "animate-online-files-2612",
+   "co": "株式会社アニメイト（アニメイト通販のサーバー内ファイル）",
+   "date": "2026-12-10",
+   "announced": "2026-12-10",
+   "occurred": "2026-11-17",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 9873,
+   "label": "顧客6,163件・退職した従業員3,710件（ほか在職従業員、件数非公表）",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "deal"
+   ],
+   "itemsText": "顧客：氏名、住所、電話番号、メールアドレス、購入商品等。従業員：従業員番号、メールアドレス、所属店舗番号、所属法人番号",
+   "notIncl": "クレジットカード情報とパスワードは含まれない",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "2026年11月17日以降の不正アクセスで、サーバー内の個人情報を含むファイル（2017〜2021年の出荷関連データなど）が取得された。10月公表のメール配信サービス経由の事案とは別。",
+   "status": "ongoing",
+   "statusText": "2026年12月10日公表。",
+   "resp": "12月7日に外部からのアクセスを遮断し、ファイルを非公開化。対象者へ個別に連絡。サーバー設定の点検、旧サーバーの廃棄、脆弱性診断を実施。",
+   "contact": {
+    "forms": [
+     [
+      "アニメイトサポートセンター",
+      "https://support.animate-onlineshop.jp/store/"
+     ]
+    ],
+    "src": "https://www.animate.co.jp/news/56435/"
+   },
+   "official": [
+    [
+     "アニメイト通販における個人情報漏えいに関するお詫びとお知らせ（2026/12/10）",
+     "https://www.animate.co.jp/news/56435/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/animate-online-shop-data-breach-9873-20261210/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "shopchannel-2612",
+   "co": "ジュピターショップチャンネル株式会社（通販サイト3件）",
+   "date": "2026-12-10",
+   "announced": "2026-12-10",
+   "occurred": "2026-12-05",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 50770,
+   "label": "漏えい確認641件／可能性50,770件",
+   "st": "c",
+   "items": [
+    "name",
+    "birth",
+    "tel",
+    "mail"
+   ],
+   "itemsText": "可能性：氏名・生年月日（50,770件）。確認：氏名・電話番号・メールアドレス（430件）、メールアドレス（194件）、氏名・電話番号（17件）",
+   "notIncl": "ログインパスワード、クレジットカード情報、住所は含まれない",
+   "who": [
+    "cust"
+   ],
+   "sum": "12月5日から7日にかけて不正アクセスを受け、「ショップチャンネル」「うちのね、」「CanauBi」の顧客情報が漏えいした。件数は重複の有無が公表されていないため合算していない（nは可能性の件数）。",
+   "status": "ongoing",
+   "statusText": "2026年12月10日公表。原因と影響範囲を調査中。",
+   "resp": "経路を遮断。個人情報保護委員会へ報告、警察へ相談。外部専門機関が追加調査。対象者へメールか郵送で順次案内。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-076395",
+      "hours": "専用ダイヤル 10時〜20時（土日祝を含む毎日）"
+     },
+     {
+      "tel": "0120-000123",
+      "hours": "専用ダイヤル開設期間外。カスタマーサービスセンター 9時〜21時"
+     }
+    ],
+    "src": "https://www.shopch.jp/pc/cmn/a/info/notice261210"
+   },
+   "official": [
+    [
+     "当社システムへの不正アクセスに関するお詫びとお知らせ（2026/12/10）",
+     "https://www.shopch.jp/pc/cmn/a/info/notice261210"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/jupiter-shop-channel-cyberattack-data-breach-51411-2026/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "saitama-pref-phone-loss-2612",
+   "co": "埼玉県（環境部の緊急連絡用公用携帯電話）",
+   "date": "2026-12-10",
+   "announced": "2026-12-10",
+   "occurred": "2026-12-08",
+   "cause": "loss",
+   "types": [
+    "紛失・盗難"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "name",
+    "tel"
+   ],
+   "itemsText": "市町村の廃棄物担当職員の氏名、電話番号等",
+   "notIncl": "",
+   "who": [
+    "biz"
+   ],
+   "sum": "職員が市町村との緊急連絡用の公用携帯電話を紛失し、登録されていた市町村担当職員の情報が漏えいした可能性がある。件数は公表されていない。",
+   "status": "ongoing",
+   "statusText": "2026年12月10日公表。不正使用は確認されていない。",
+   "resp": "対象の市町村職員へ連絡し謝罪。携帯電話の利用を停止し、警察へ遺失届。個人情報を登録しない、パスワードを設定するなどの再発防止。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "048-830-3110"
+     }
+    ],
+    "mails": [
+     "a3100@pref.saitama.lg.jp"
+    ],
+    "note": "環境部資源循環推進課 企画調整・一般廃棄物担当",
+    "src": "https://www.pref.saitama.lg.jp/a0507/news/page/news2026121001.html"
+   },
+   "official": [
+    [
+     "市町村職員の個人情報が登録された携帯電話の紛失について（2026/12/10）",
+     "https://www.pref.saitama.lg.jp/a0507/news/page/news2026121001.html"
+    ]
+   ],
+   "src": [
+    [
+     "埼玉県",
+     "https://www.pref.saitama.lg.jp/a0507/news/page/news2026121001.html"
+    ]
+   ],
+   "ind": "公共機関",
+   "verified": "2026-12-11"
   }
  ],
  "statusLabels": {
@@ -80001,7 +80164,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 355,
+ "pendingCount": 359,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",

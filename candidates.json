@@ -7657,7 +7657,12 @@
    "status": "ongoing",
    "statusText": "公式発表の本文を確認できていない。",
    "resp": "",
-   "official": [],
+   "official": [
+    [
+     "当社リフォーム管理システムへの不正アクセスに関するお知らせ（2026/12/9）",
+     "https://www.yamada-denki.jp/information/pdf/261209_1.pdf"
+    ]
+   ],
    "src": [
     [
      "セキュリティ対策Lab",
@@ -7665,7 +7670,7 @@
     ]
    ],
    "ind": "小売・EC",
-   "pendingReason": "報道では最大350万件の個人情報漏洩の恐れ。公式PDF（yamada-denki.jp/information/pdf/261113_1.pdf）の取得が ConnectTimeout で失敗し、本文を読めていない。自動取得不可。manual/ に公式文面を貼れば反映できる。"
+   "pendingReason": "報道では最大350万件の個人情報漏洩の恐れ。公式PDF（yamada-denki.jp/information/pdf/261113_1.pdf）の取得が ConnectTimeout で失敗し、本文を読めていない。自動取得不可。manual/ に公式文面を貼れば反映できる。 2026/12/11追記：12/9の続報PDFが出たが自動取得不可（robots.txtを読めない）。報道では持ち出しの可能性は最大999,557件。manual/ に公式文面を貼れば反映できる。公式: https://www.yamada-denki.jp/information/pdf/261209_1.pdf"
   },
   {
    "id": "ecad-solutions-2611",
@@ -9215,6 +9220,134 @@
    ],
    "ind": "団体",
    "pendingReason": "自動取得不可（公式ページの取得に失敗。報道では924名）。manual/ に公式文面を貼れば反映できる。公式: https://new-kokumin.jp/news/business/20261209_1"
+  },
+  {
+   "id": "every-delishkitchen-auth-2612",
+   "co": "株式会社エブリー（「デリッシュキッチン」の認証の不備）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道などで把握した事案。件数や項目を公式発表の本文で確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "公式発表（2026/12/10）",
+     "https://corp.every.tv/news/20261210"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/delish-kitchen-every-cyberattack-data-breach-4289-20261210/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可（公式ページを自動取得できない。報道では4,289名）。manual/ に公式文面を貼れば反映できる。公式: https://corp.every.tv/news/20261210"
+  },
+  {
+   "id": "sanai-obbli-unirita-2612",
+   "co": "三愛オブリ株式会社（委託先への不正アクセス）",
+   "date": "2026-12-01",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道などで把握した事案。件数や項目を公式発表の本文で確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "当社委託先における不正アクセスによる個人情報漏えいの可能性について（2026/12/1）",
+     "https://www.san-ai-obbli.com/cms/data/news/2026/261201.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/san-ai-obbli-unirita-data-leak-202612/"
+    ]
+   ],
+   "ind": "エネルギー",
+   "pendingReason": "自動取得不可（公式PDFを自動取得できない。公式サイトのお知らせ欄に表題と12/1の日付を確認）。manual/ に公式文面を貼れば反映できる。公式: https://www.san-ai-obbli.com/cms/data/news/2026/261201.pdf"
+  },
+  {
+   "id": "inter-edu-2612",
+   "co": "株式会社インターエデュ・ドットコム（「インターエデュ」「エデュスタ」）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道などで把握した事案。件数や項目を公式発表の本文で確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "インターエデュ会員 個人情報漏えいに関するお詫びとお知らせ（2026/12/10）",
+     "https://corporate.inter-edu.com/info/18481/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/inter-edu-edusta-data-breach-119561-20261210/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "公式ページ（取得できた保存コピー）は漏えいを認めるが、件数と項目の記載がなく、報道の最大119,561件を照合できない。manual/ に件数・項目を含む公式文面を貼れば反映できる。公式: https://corporate.inter-edu.com/info/18481/"
+  },
+  {
+   "id": "gmo-wadax-wp-2612",
+   "co": "GMOグローバルサイン・ホールディングス株式会社（「WADAX あんしんWPサーバー」）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道などで把握した事案。件数や項目を公式発表の本文で確認できていない。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [],
+   "src": [
+    [
+     "INTERNET Watch",
+     "https://internet.watch.impress.co.jp/docs/news/2163869.html"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "公式発表のページが検索で見つからない。報道では712契約が影響し、メールアドレスやメール本文などが漏えい。GMO側の公式文面を manual/ に貼れば反映できる。"
   }
  ]
 }
