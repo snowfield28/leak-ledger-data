@@ -79685,6 +79685,61 @@
    ],
    "ind": "公共機関",
    "verified": "2026-12-11"
+  },
+  {
+   "id": "metlife-ientry-2612",
+   "co": "メットライフ生命保険株式会社（委託先 スカラコミュニケーションズ）",
+   "date": "2026-12-08",
+   "announced": "2026-12-08",
+   "occurred": "2026-12-04",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "name",
+    "birth",
+    "addr",
+    "tel",
+    "mail"
+   ],
+   "itemsText": "氏名、生年月日、性別、住所、電話番号、メールアドレス、社員コード等",
+   "notIncl": "機微情報（健康情報等）、クレジットカード情報、金融機関口座情報、マイナンバーは含まれない",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "研修・セミナーの申込受付やアンケートに使うスカラコミュニケーションズのサービスが不正アクセスを受け、顧客、社員、所属募集人の情報の一部に不正取得の痕跡が確認されたとして、漏えいの可能性を公表した。",
+   "status": "ongoing",
+   "statusText": "2026年12月8日公表。件数と対象人数は確認中。",
+   "resp": "12月5日に関連システムの接続遮断・停止。関係当局へ報告。個別の連絡が必要な人が特定されれば連絡する。保険契約のサービスは停止していない。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-808-732",
+      "hours": "月〜土 9:00〜18:00（日・祝日・年末年始休み）"
+     }
+    ],
+    "src": "https://www.metlife.co.jp/content/dam/metlifecom/jp/corp/pdf/about/press/2026/261208.pdf"
+   },
+   "official": [
+    [
+     "外部委託先への不正アクセスによる情報漏えいの可能性について（2026/12/8）",
+     "https://www.metlife.co.jp/content/dam/metlifecom/jp/corp/pdf/about/press/2026/261208.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/metlife-scala-communications-data-breach-20261208/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "verified": "2026-12-11"
   }
  ],
  "statusLabels": {
@@ -79717,7 +79772,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 358,
+ "pendingCount": 357,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",
