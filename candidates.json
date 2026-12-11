@@ -9215,39 +9215,6 @@
    ],
    "ind": "団体",
    "pendingReason": "自動取得不可（公式ページの取得に失敗。報道では924名）。manual/ に公式文面を貼れば反映できる。公式: https://new-kokumin.jp/news/business/20261209_1"
-  },
-  {
-   "id": "hirose-lionfx-2612",
-   "co": "ヒロセ通商株式会社（「LION FX」）",
-   "date": "2026-12-09",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "不正ログインに関するお知らせ（2026/12/9）",
-     "https://hirose-fx.co.jp/contents/news/HeView?hrsCrpNo=194811"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/hirose-lion-fx-brute-force-unauthorized-login-9-accounts-20261209/"
-    ]
-   ],
-   "ind": "金融・保険",
-   "pendingReason": "自動取得不可（公式お知らせが403。報道では9口座）。manual/ に公式文面を貼れば反映できる。公式: https://hirose-fx.co.jp/contents/news/HeView?hrsCrpNo=194811"
   }
  ]
 }
