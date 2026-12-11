@@ -6469,48 +6469,6 @@
    "announced": "2026-10-23"
   },
   {
-   "id": "jr-shikoku-tour-blastmail-2610",
-   "co": "四国旅客鉄道（JR四国ツアーウェブ会員／ブラストメール）",
-   "date": "2026-10-22",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス",
-    "委託先経由"
-   ],
-   "n": 30000,
-   "label": "約3万件",
-   "st": "p",
-   "items": [
-    "name",
-    "addr",
-    "mail",
-    "birth"
-   ],
-   "itemsText": "氏名、生年月日、住所、メールアドレス（報道）",
-   "notIncl": "",
-   "who": [
-    "cust"
-   ],
-   "sum": "報道によると、ブラストメールで配信しているJR四国ツアーウェブ会員の個人情報約3万件が漏えいした可能性があると10月22日に発表。範囲を調査中。",
-   "status": "ongoing",
-   "statusText": "10月22日の発表（報道）。範囲を調査中。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/jr-shikoku-tour-web-blastmail-30000-data-leak-risk-20261022/"
-    ],
-    [
-     "KSB瀬戸内海放送",
-     "https://news.ksb.co.jp/article/16985634"
-    ]
-   ],
-   "ind": "運輸・交通",
-   "pendingReason": "JR四国の公式発表の本文を開けていない（報道のみ。KSB・熊本日日新聞）。公式発表のURLが分かれば照合できる。manual/ に公式文面を貼れば反映できる。",
-   "announced": "2026-10-22"
-  },
-  {
    "id": "renta-papyless-2610",
    "co": "株式会社パピレス（電子書籍販売サイト「Renta!」）",
    "date": "2026-10-23",
@@ -9215,6 +9173,102 @@
    ],
    "ind": "通信・IT",
    "pendingReason": "公式発表のページが検索で見つからない。報道では712契約が影響し、メールアドレスやメール本文などが漏えい。GMO側の公式文面を manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "ntv-poshlet-yamada-2612",
+   "co": "日本テレビ（日テレポシュレ／委託先 ヤマダデンキ）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": 1658,
+   "label": "1,658件（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道によると、委託先ヤマダデンキへのサイバー攻撃で日テレポシュレの個人情報1,658件が漏えいした恐れ。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/ntv-poshlet-yamada-denki-data-breach-1658-20261210/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "公式発表を開けない（error:http403 shop.ntv.co.jp／error:ConnectTimeout yamada-denki.jp）。自動取得不可。manual/ に公式文面を貼れば反映できる（https://shop.ntv.co.jp/topic/20261210.html、https://www.yamada-denki.jp/information/pdf/261209_1.pdf）。",
+   "announced": "2026-12-10"
+  },
+  {
+   "id": "aobagasou-gazaihanbai-2612",
+   "co": "株式会社ユニグラフィック 青葉画荘（通販サイト「画材販売jp」）",
+   "date": "2026-12-09",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "会員情報・注文情報（項目は公表資料で要確認）",
+   "notIncl": "",
+   "sum": "12月9日にECサイトのサーバーが不正アクセスを受けたと判明し、会員情報・注文情報が流出した可能性。サービス一時停止中。",
+   "status": "ongoing",
+   "statusText": "第一報。調査継続中。",
+   "resp": "サイトをメンテナンス画面へ切替、サーバーを遮断・保全。",
+   "official": [
+    [
+     "不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第一報）",
+     "https://www.aobagasou.com/post/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A0%B1%EF%BC%89"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/aobagasou-gazaihanbai-cyberattack-data-breach-20261209/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "公式ページに公表日の記載がなく、第一報の日付を確認できていない（date は判明日）。公式文面を manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "aoba-bbt-aircampus-2612",
+   "co": "株式会社Aoba-BBT（AirCampus・AirSearch・オンライン出願）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "不正アクセスを確認し、AirCampus等のサービスを停止。報道は個人情報漏えいの有無を調査中。",
+   "status": "ongoing",
+   "statusText": "調査中。",
+   "resp": "サービス一時停止。",
+   "official": [
+    [
+     "AirCampus運用情報（2026/12/10）",
+     "https://aircamp.us/system_info/2026_12_10/11920"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/aoba-bbt-cyberattack-aircampus-airsearch-20261210/"
+    ]
+   ],
+   "ind": "人材・教育・業務支援",
+   "pendingReason": "取得できた公式本文は不正アクセスとサービス停止のみで、個人情報漏えいに触れていない。Aoba-BBTのお知らせ（https://aoba-bbt.com/news/）の本文が必要。manual/ に貼れば反映できる。"
   }
  ]
 }

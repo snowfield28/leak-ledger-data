@@ -1108,6 +1108,16 @@
     "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261209/20261209593926.pdf"
    ],
    "checked": "2026-12-11"
+  },
+  {
+   "id": "jr-shikoku-tour-blastmail-2610",
+   "co": "四国旅客鉄道（JR四国ツアーウェブ会員／ブラストメール）",
+   "date": "2026-10-22",
+   "reason": "JR四国公式発表(2026/12/11)に、配信先情報（氏名・生年月日・住所・メール）と配信履歴の漏えいは確認されず、漏えいは自社の契約者情報（会社名・担当者名・連絡先・契約と支払いの履歴）のみとの調査結果",
+   "official": [
+    "https://www.jr-shikoku.co.jp/03_news/press/assets/2026/12/11/20261211%2007.pdf"
+   ],
+   "checked": "2026-12-12"
   }
  ]
 }
