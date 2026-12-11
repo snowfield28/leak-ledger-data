@@ -9184,40 +9184,6 @@
    "pendingReason": "公式発表は読めたが、お客さま情報への影響の有無を確認中で、漏えいやその可能性の公表はまだない。続報待ち。"
   },
   {
-   "id": "himeji-wellcard-giftpad-2612",
-   "co": "姫路市（ひめじウェルカード／委託先 ギフトパッド）",
-   "date": "2026-12-08",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "委託先における不正アクセスに伴う個人情報漏えいについて（2026/12）",
-     "https://www.city.himeji.lg.jp/shisei/0000034907.html"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/himeji-well-card-giftpad-data-breach-42392/"
-    ]
-   ],
-   "ind": "公共機関",
-   "pendingReason": "自動取得不可（公式ページを自動取得できない。報道では42,392件）。manual/ に公式文面を貼れば反映できる。公式: https://www.city.himeji.lg.jp/shisei/0000034907.html"
-  },
-  {
    "id": "metlife-ientry-2612",
    "co": "メットライフ生命保険株式会社（委託先「i-entry」）",
    "date": "2026-12-08",
