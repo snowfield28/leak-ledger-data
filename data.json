@@ -79740,6 +79740,71 @@
    ],
    "ind": "金融・保険",
    "verified": "2026-12-11"
+  },
+  {
+   "id": "staffservice-valuehr-2612",
+   "co": "株式会社スタッフサービス・ホールディングス（委託先 バリューHR）",
+   "date": "2026-12-08",
+   "announced": "2026-12-08",
+   "occurred": "2026-11-21",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 1386,
+   "label": "1,386名",
+   "st": "c",
+   "items": [
+    "name",
+    "birth",
+    "addr",
+    "tel",
+    "mail",
+    "work",
+    "id"
+   ],
+   "itemsText": "スタッフコード・従業員番号、保険証記号・番号、ユーザID、氏名、性別、生年月日、住所、電話番号、メールアドレス、雇用元会社名・所属名、健診の予約情報（受診予定日、会場、医療機関、コースなど）",
+   "notIncl": "マイナンバー、クレジットカード情報、健診結果などの要配慮個人情報、パスワードは含まれない",
+   "who": [
+    "staff"
+   ],
+   "sum": "健診予約に使うバリューHRの「バリューカフェテリアシステム」管理者版が11月21日に不正アクセスを受け、派遣スタッフと従業員の情報が漏えいした。対象はTKP新宿の2会場で2020年1月〜2022年2月の受診を予約した人。",
+   "status": "ongoing",
+   "statusText": "2026年12月8日公表。二次被害は確認されていない。",
+   "resp": "委託先が管理者版の利用を停止。対象者へメールまたは郵送で順次連絡。委託先に原因究明と再発防止を求め、委託先管理を点検。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-898-978",
+      "hours": "バリューHR専用窓口 平日9:30〜17:00（土日祝日・年末年始を除く）"
+     }
+    ],
+    "mails": [
+     "kenshingakari@staffservice.ne.jp"
+    ],
+    "forms": [
+     [
+      "バリューHR お問い合わせフォーム",
+      "https://service.valuehr.com/vc/servlet/question.corporate.QuestionServ/corp.form?mode=inquiry"
+     ]
+    ],
+    "src": "https://www.staffservice.co.jp/nt-files/nr_261208.html"
+   },
+   "official": [
+    [
+     "委託先が提供する健診予約システムへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ（2026/12/8）",
+     "https://www.staffservice.co.jp/nt-files/nr_261208.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/staffservice-hd-valuehr-data-breach-1386-20261208/"
+    ]
+   ],
+   "ind": "人材・教育・業務支援",
+   "verified": "2026-12-11"
   }
  ],
  "statusLabels": {
@@ -79772,7 +79837,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 357,
+ "pendingCount": 356,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",
