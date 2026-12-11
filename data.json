@@ -80180,6 +80180,116 @@
    ],
    "ind": "通信・IT",
    "verified": "2026-12-12"
+  },
+  {
+   "id": "sanai-obbli-unirita-2612",
+   "co": "三愛オブリ株式会社（委託先への不正アクセス）",
+   "date": "2026-12-01",
+   "announced": "2026-12-01",
+   "occurred": "2026-09-28",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "name",
+    "work",
+    "mail",
+    "addr",
+    "tel"
+   ],
+   "itemsText": "取引先ご担当者：氏名、会社名、会社住所。従業員・元従業員：氏名、役職、部署、旧メールアドレス、勤務先住所、勤務先電話番号",
+   "notIncl": "マイナンバー、要配慮個人情報、クレジットカード情報、金融機関口座情報",
+   "who": [
+    "biz",
+    "staff"
+   ],
+   "sum": "請求書帳票システムの構築・運用を委託する株式会社ユニリタで不正アクセスがあり、同社が保有する情報の一部が窃取された。三愛オブリが同社に提供していた取引先担当者と従業員・元従業員の情報が漏えいした可能性がある。9月28日、委託先の情報を窃取したとの掲載を外部サイトで確認した。件数は公表されていない。",
+   "status": "ongoing",
+   "statusText": "2026年12月1日公表。委託先からの報告では、不正利用等の被害は確認されていない。",
+   "resp": "委託先と連携して事実確認と再発防止を進める。関係機関へ報告。対象の取引先担当者と従業員・元従業員へ把握している連絡先に順次連絡。不審なメール・SMS・電話への注意を呼びかけ。",
+   "contact": {
+    "mails": [
+     "obbli-pi2026@san-ai-obbli.com",
+     "ml-security2609@unirita.co.jp"
+    ],
+    "note": "三愛オブリ専用窓口／ユニリタ専用窓口",
+    "src": "https://www.san-ai-obbli.com/cms/data/news/2026/261201.pdf"
+   },
+   "official": [
+    [
+     "当社委託先における不正アクセスによる個人情報漏えいの可能性について（2026/12/1）",
+     "https://www.san-ai-obbli.com/cms/data/news/2026/261201.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/san-ai-obbli-unirita-data-leak-202612/"
+    ]
+   ],
+   "ind": "エネルギー",
+   "verified": "2026-12-12"
+  },
+  {
+   "id": "yamada-denki-reform-2611",
+   "co": "株式会社ヤマダデンキ（リフォーム管理システム）",
+   "date": "2026-11-13",
+   "announced": "2026-11-13",
+   "occurred": "2026-11-11",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 999557,
+   "label": "最大99万9,557件",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "deal"
+   ],
+   "itemsText": "氏名、住所、電話番号、メールアドレス、リフォームお見積データ、見積作成にかかわる資料（写真、図面など）",
+   "notIncl": "マイナンバー、クレジットカード情報。リフォーム以外の情報（店頭やECサイトでの家電購入情報等）は対象外",
+   "who": [
+    "cust"
+   ],
+   "sum": "リフォーム管理システムのサーバーに第三者が侵入し、保管データが外部へ持ち出された可能性がある。第1報では最大350万件としていたが、12月9日の第2報で、外部調査の結果、見積サーバーの最大99万9,557件のみが対象と判明した。",
+   "status": "ongoing",
+   "statusText": "2026年11月13日に第1報、12月9日に第2報を公表。二次被害は確認されていない。",
+   "resp": "11月12日にシステム稼働を停止し外部アクセスを遮断、緊急対策本部を設置。外部調査機関と調査。個人情報保護委員会へ速報報告。対象のお客様へメール・SMS・郵送で順次連絡。情報管理体制を見直し強化。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-335-537",
+      "hours": "ヤマダデンキ お客様御相談窓口・10:00〜18:00（元日を除く）"
+     }
+    ],
+    "mails": [
+     "customer.hotline@yamada-denki.jp"
+    ],
+    "src": "https://www.yamada-denki.jp/information/pdf/261209_1.pdf"
+   },
+   "official": [
+    [
+     "当社リフォーム管理システムへの不正アクセスに関するお詫びとお知らせ（第2報）（2026/12/9）",
+     "https://www.yamada-denki.jp/information/pdf/261209_1.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/yamada-denki-reform-unauthorized-access-2026/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "verified": "2026-12-12"
   }
  ],
  "statusLabels": {
@@ -80212,7 +80322,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 358,
+ "pendingCount": 356,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",

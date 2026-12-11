@@ -7640,39 +7640,6 @@
    "pendingReason": "公式発表（渋谷区 2026/11/13）は「区の教育ICT基盤・民生ICT基盤に関する情報の一部が第三者に閲覧された可能性」「外部に持ち出された事実は確認されていない」とあり、個人情報の漏えいかが明記されていない。続報待ち。"
   },
   {
-   "id": "yamada-denki-reform-2611",
-   "co": "株式会社ヤマダデンキ（リフォーム管理システム）",
-   "date": "2026-11-13",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 3500000,
-   "label": "最大約350万件（報道）",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道によるとリフォーム管理システムへの不正アクセスで最大350万件の個人情報が漏えいした恐れ。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "resp": "",
-   "official": [
-    [
-     "当社リフォーム管理システムへの不正アクセスに関するお知らせ（2026/12/9）",
-     "https://www.yamada-denki.jp/information/pdf/261209_1.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/yamada-denki-reform-unauthorized-access-2026/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "報道では最大350万件の個人情報漏洩の恐れ。公式PDF（yamada-denki.jp/information/pdf/261113_1.pdf）の取得が ConnectTimeout で失敗し、本文を読めていない。自動取得不可。manual/ に公式文面を貼れば反映できる。 2026/12/11追記：12/9の続報PDFが出たが自動取得不可（robots.txtを読めない）。報道では持ち出しの可能性は最大999,557件。manual/ に公式文面を貼れば反映できる。公式: https://www.yamada-denki.jp/information/pdf/261209_1.pdf"
-  },
-  {
    "id": "ecad-solutions-2611",
    "co": "ECADソリューションズ株式会社",
    "date": "2026-11-12",
@@ -9220,40 +9187,6 @@
    ],
    "ind": "団体",
    "pendingReason": "自動取得不可（公式ページの取得に失敗。報道では924名）。manual/ に公式文面を貼れば反映できる。公式: https://new-kokumin.jp/news/business/20261209_1"
-  },
-  {
-   "id": "sanai-obbli-unirita-2612",
-   "co": "三愛オブリ株式会社（委託先への不正アクセス）",
-   "date": "2026-12-01",
-   "cause": "cyber",
-   "types": [
-    "委託先経由",
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道などで把握した事案。件数や項目を公式発表の本文で確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "当社委託先における不正アクセスによる個人情報漏えいの可能性について（2026/12/1）",
-     "https://www.san-ai-obbli.com/cms/data/news/2026/261201.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/san-ai-obbli-unirita-data-leak-202612/"
-    ]
-   ],
-   "ind": "エネルギー",
-   "pendingReason": "自動取得不可（公式PDFを自動取得できない。公式サイトのお知らせ欄に表題と12/1の日付を確認）。manual/ に公式文面を貼れば反映できる。公式: https://www.san-ai-obbli.com/cms/data/news/2026/261201.pdf"
   },
   {
    "id": "inter-edu-2612",
