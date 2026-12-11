@@ -8,7 +8,7 @@ URL: https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html
 Note: This page is machine translated. Translated pages are not necessarily correct.
 Tweet
 令和７年４月３日
-（令和８年11月13日更新）
+（令和８年12月11日更新）
 金融庁
 インターネット取引サービスへの不正アクセス・不正取引にご注意ください
  実在する証券会社のウェブサイトを装った偽のウェブサイト（フィッシングサイト）等で窃取した顧客情報（ログインIDやパスワード等）によるインターネット取引サービスでの不正アクセス・不正取引（第三者による取引）の被害にご注意ください。 

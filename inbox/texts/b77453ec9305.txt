@@ -1,0 +1,292 @@
+URL: https://itunes.apple.com/jp/podcast/id1391532897
+
+ScanNetSecurity 最新セキュリティ情報 - ポッドキャスト - Apple Podcast
+ScanNetSecurity 最新セキュリティ情報
+株式会社イード
+ 2.0（8） 
+テクノロジー
+毎日 
+セキュリティに特化した情報メディアの音声対応版です
+最新のエピソード
+ 新しい順
+ 古い順
+エピソード
+ 10時間前 
+6割が「AIがやった作業の確認は自分でやるより手間」と回答 ～ EY 2万1,500人調査
+コンサルティング会社 EY によると、従業員の 6 割近くが、AI エージェントが仕上げた作業を検証するのは、そもそも自分でその作業をするよりも、かえって手間がかかると答えている。
+0：13
+ 10時間前 
+社長を名乗るLINEの指示から15分足らずで4,500万円送金、調査報告書が示す「どの会社にも起こり得る」7つの原因
+記者は仕事柄、かなりの数のこの手の報告書に目を通すのだが、デジタル庁が逆立ちをしてもマネができないほど実に素晴らしいまれに見る良い報告書だったので、要旨を簡潔にこうして記事としてまとめたくなった。
+0：15
+ 10時間前 
+スペースデータ、カメラ映像から猫の異変に気づく見守り技術を開発
+株式会社スペースデータは11月24日、カメラ映像から猫の普段どおりの行動と異常な行動を見分ける見守り技術を開発したと発表した。ロボットの現場実装基盤「RobotBrain」の活用例として開発した。
+0：16
+ 10時間前 
+109シネマズ、12/11上映・営業再開、オンライン販売は復旧未定
+109シネマズは、不正アクセスへの対応で休館していた全19劇場の上映・営業を12月11日に再開します。オンライン販売の再開は未定のため、10日は劇場の窓口と自動券売機で11～13日分のチケットを販売し、事前購入を呼びかけています。
+0：21
+ 10時間前 
+109シネマズ公式ウェブサイトに不正アクセス、12//8～9は全劇場を休館
+株式会社東急レクリエーションは12月5日、12月1日に公表した同社運営の109シネマズの公式ウェブサイトへの不正アクセスについて、第2報を発表した。
+0：12
+ 10時間前 
+SOC 2対応支援クラウド「Fit&Gap」が「Okta Integration Network」とSAML連携
+Okta Japan株式会社は12月1日、SecureNavi株式会社のSOC 2対応支援クラウド「Fit&Gap」が「Okta Workforce Identity」と事前連携する8,000以上のアプリテンプレート群「Okta Integration Network」にSAML連携で登録されたと発表した。
+0：21
+ 1日前 
+リーナス・トーバルズ、AI がきっかけのパッチ急増は、ピークを越えつつある“兆し”があると指摘
+たとえば、Microsoft は 9 月に、過去最多となる 974 件の欠陥を修正した。これは、6 月の 206 件、7 月の 622 件に続く、今年 3 回目の過去最多更新だった。Oracle は、1 か月で 1,449 件の欠陥に対処した。これは、IT チームの体制では、とても対応しきれないほど多くのパッチだ。 だが、トーバルズの投稿からは、こうした状況の最悪期はもしかすると過ぎたのかもしれない、との見方がうかがえる。
+0：37
+ 1日前 
+Tenable Blog 第5回 PHP2Shell に類似した脆弱性への公共部門の備えを支えるエクスポージャー管理
+PHP2Shell は、ランタイムレベルの脆弱性が公開されてから悪用が確認されるまでのスピードがいかに速いかを示しました。連邦、州、地方自治体、教育機関の各チームが PHP2Shell のような脆弱性に備えるための方法をご紹介します。
+0：19
+すべて見る（30） 
+評価とレビュー
+2
+5段階評価中
+8件の評価
+番組について
+セキュリティに特化した情報メディアの音声対応版です
+情報
+クリエイター
+株式会社イード 
+配信期間
+18年 - 26年 
+エピソード
+30 
+制限指定
+不適切な内容を含まない 
+Copyright
+℗ & © 2026 株式会社イード 
+番組のウェブサイト
+ ScanNetSecurity 最新セキュリティ情報 
+その他のおすすめ
+テクノロジー
+テクノロジー
+アップデート：毎週
+テクノロジー
+テクノロジー
+アップデート：毎週
+テクノロジー
+テクノロジー
+アップデート：週2回
+ビジネス
+ビジネス
+アップデート：毎月
+歴史
+歴史
+アップデート：週2回
+テクノロジー
+テクノロジー
+アップデート：毎週
+テクノロジー
+テクノロジー
+アップデート：毎週
+不適切な表現を含むエピソードを再生するには、サインインしてください。
+サインイン
+この番組の最新情報をチェック
+サインインまたは登録して番組をフォローし、エピソードを保存し、最新のアップデートを入手しましょう。
+サインイン
+エピソードを埋め込む
+ 埋め込みコードをコピー 
+国または地域を選択
+アフリカ、中東、インド
+すべて表示 
+Algeria
+Angola
+Armenia
+Azerbaijan
+Bahrain
+Benin
+Botswana
+Burkina Faso
+Cameroun
+Cape Verde
+Chad
+Côte d’Ivoire
+Congo, The Democratic Republic Of The
+Egypt
+Eswatini
+Gabon
+Gambia
+Ghana
+Guinea-Bissau
+India
+Iraq
+Israel
+Jordan
+Kenya
+Kuwait
+Lebanon
+Liberia
+Libya
+Madagascar
+Malawi
+Mali
+Mauritania
+Mauritius
+Morocco
+Mozambique
+Namibia
+Niger (English)
+Nigeria
+Oman
+Qatar
+Congo, Republic of
+Rwanda
+São Tomé and Príncipe
+Saudi Arabia
+Senegal
+Seychelles
+Sierra Leone
+South Africa
+Sri Lanka
+Tajikistan
+Tanzania, United Republic Of
+Tunisia
+Turkmenistan
+United Arab Emirates
+Uganda
+Yemen
+Zambia
+Zimbabwe
+アジア太平洋
+すべて表示 
+Afghanistan
+Australia
+Bhutan
+Brunei Darussalam
+Cambodia
+中国大陆
+Fiji
+香港
+Indonesia (English)
+日本
+Kazakhstan
+대한민국
+Kyrgyzstan
+Lao People's Democratic Republic
+澳門
+Malaysia (English)
+Maldives
+Micronesia, Federated States of
+Mongolia
+Myanmar
+Nauru
+Nepal
+New Zealand
+Pakistan
+Palau
+Papua New Guinea
+Philippines
+Singapore
+Solomon Islands
+台灣
+Thailand
+Tonga
+Turkmenistan
+Uzbekistan
+Vanuatu
+Vietnam
+ヨーロッパ
+すべて表示 
+Albania
+Armenia
+Österreich
+Belarus
+Belgium
+Bosnia and Herzegovina
+Bulgaria
+Croatia
+Cyprus
+Czechia
+Denmark
+Estonia
+Finland
+France (Français)
+Georgia
+Deutschland
+Greece
+Hungary
+Iceland
+Ireland
+Italia
+Kosovo
+Latvia
+Lithuania
+Luxembourg (English)
+Malta
+Moldova, Republic Of
+Montenegro
+Nederland
+North Macedonia
+Norway
+Poland
+Portugal (Português)
+Romania
+Россия
+Serbia
+Slovakia
+Slovenia
+España
+Sverige
+Schweiz
+Türkiye (English)
+Ukraine
+United Kingdom
+ラテンアメリカ、カリブ海地域
+すべて表示 
+Anguilla
+Antigua and Barbuda
+Argentina (Español)
+Bahamas
+Barbados
+Belize
+Bermuda
+Bolivia (Español)
+Brasil
+Virgin Islands, British
+Cayman Islands
+Chile (Español)
+Colombia (Español)
+Costa Rica (Español)
+Dominica
+República Dominicana
+Ecuador (Español)
+El Salvador (Español)
+Grenada
+Guatemala (Español)
+Guyana
+Honduras (Español)
+Jamaica
+México
+Montserrat
+Nicaragua (Español)
+Panamá
+Paraguay (Español)
+Perú
+St. Kitts and Nevis
+Saint Lucia
+St. Vincent and The Grenadines
+Suriname
+Trinidad and Tobago
+Turks and Caicos
+Uruguay (English)
+Venezuela (Español)
+米国およびカナダ
+すべて表示 
+Canada (English)
+Canada (Français)
+United States
+Estados Unidos (Español México)
+الولايات المتحدة
+США
+美国 (简体中文)
+États-Unis (Français France)
+미국
+Estados Unidos (Português Brasil)
+Hoa Kỳ
+美國 (繁體中文台灣)

@@ -1,0 +1,310 @@
+URL: https://www.sygna.io/jp/hub_gate/
+
+Hub & Gate - VASP向けのトラベルルールソリューション
+APIを基礎とした総合的ソリューション。相互性のある
+トラベルルール
+プロトコルの他に、サードパーティーである
+ブロックチェーンアナリティック
+と
+サンクションスクリーニング
+のサービスも統合しております
+REQUEST A DEMO
+引き続きマネーロンダリー防止ポリシーの更新に対応できる
+完全的コンプライアンスプラットフォームを提供
+Sygna Hub: 統合型コンプライアンスソリューション
+マネーロンダリー防止ソリューションのインプレメンテーション（イングレーション）経験を提供
+スムーズに使用し易いプラットフォーム
+多様なソリューションを提供
+マネーロンダリー防止ロジック搭載
+今までの経験に基づき、VASPsが効率良く統合できる簡易ワークフローを提供
+相互運用性
+Sygna Bridge, TRISA, Shyftなどの世界中のトラベルルールプロトコルが含まれています。引き続き増加中。
+技術統合を必要としない簡易なブラウザーバージョン
+トラベルルール
+信頼できるVASPsに送信リクエストを送ります
+ブロックチェーン分析とサンクションスクリーニング
+ターゲットウォレットとそのネームに対するスクリーニング
+カストディーサービス
+VASP先にトランザクションログを送ります
+デモの申込
+グレード別商品機能比較表
+Gate
+ コンプライアンスを統合したブラウザーインターフェイス
+トラベルルール
+Sygnaならではのウォレットアドレスフィルター
+ブロックチェーンアナリティック
+サンクションスクリーニング
+APIインターフェース
+ブラウザインターフェース
+VASP サーバーにおけるローカルデータストレージを備えています
+ライブステータス ー ライブ
+Hub
+ 完全なプライバシー保証と自動コントロールを搭載したオールライト型コンプライアンスソリューション 
+トラベルルール
+Sygnaならではのウォレットアドレスフィルター
+ブロックチェーンアナリティック
+サンクションスクリーニング
+APIインターフェース
+ブラウザインターフェース
+VASP サーバーにおけるローカルデータストレージを備えています
+ライブステータス ー ライブ
+直感的ブラウザ型ダッシュボード
+ウォレットアドレスの確認に協力致します
+トランザクションを行う前に、
+VASPあるいはアンホステッドウォレットかを区別します
+。
+ウォレットタイプにより
+コンプライアンス及び監査リクエストを満たすための
+行動を取ります。
+詳細はこちら
+最新動向
+暗号資産、業界の規制、
+今後の発展などに関するホットニュース
+Sort By:
+All
+News
+Press & Media
+Partnerships
+Blog
+In the News
+News
+SygnaとChainalysisがAMLコンプライアンスに関する新たなパートナーシップを発表
+Read more
+In the News
+CoolBitXとEllipticが暗号資産（仮想通貨）取引所のFATFのトラベル・ルール準拠対応サポート強化へ向けパートナーシップを締結
+Read more
+In the News
+SBI出資の仮想通貨企業がEllipticと提携、FATF規制への対応をサポートする包括的ソリューションを提供へ
+Read more
+In the News
+仮想通貨企業のFATF「トラベルルール」対応を支援、クールビックスとエリプティックが提携
+Read more
+In the News
+仮想通貨ウォレットのクールビックス、SBIやマネックスから1675万ドル調達|世界展開を強化【ニュース】
+Read more
+In the News
+台湾CoolBitXと国内仮想通貨取引所3社がMoU締結、FATF準拠のSygna Bridge
+Read more
+In the News
+台湾のブロックチェーンセキュリティスタートアップCoolBitX、SBIやマネックスから1,680万米ドルを調達——年内に日本参入へ
+Read more
+In the News
+仮想通貨セキュリティ企業のクールビックス、トラベルルール対応ソリューションのテスト実施 ｜ 日台韓の取引所が参加
+Read more
+In the News
+SBI VCやコインチェック、ビットポイントがクールビックスと覚書 FATFの仮想通貨マネロン規制遵守で 【独自】
+Read more
+Blog
+Japan’s History of Crypto Asset Regulation: 2014-2020
+Read more
+News
+Consensus 2020: CoolBitX Shares Asia’s FATF Travel Rule Lessons for Crypto Exchanges
+Read more
+Blog
+Guide: Japan Crypto Asset Regulation
+Read more
+Blog
+Joint Working Group (JWG) Adopts IVMS101 InterVASP Messaging Standard for FATF Travel Rule
+Read more
+Blog
+South Africa’s Crypto Asset Service Provider (CASP) Regulation To Align with FATF Standards and Travel Rule
+Read more
+News
+South Africa’s IFWG and CAR WG Publish FATF-Compliant Crypto Asset Regulatory Framework
+Read more
+News
+Japan’s Financial Services Agency (FSA)To Enforce New Crypto-Asset Exchange Regulations from 1 May 2020
+Read more
+News
+FATF 3rd Follow-Up Report: U.S. Crypto Regulation “Largely Compliant”, but with Deficiencies
+Read more
+News
+Why a Fed-issued Digital Dollar nearly made the U.S. Congress’ $2 Trillion Stimulus Bill
+Read more
+News
+Canada’s FINTRAC Sets New Virtual Currency Regulations for 2020/2021
+Read more
+News
+Coronavirus vs Crypto: An A-Z of Countries That Show Why Virtual Assets Will Survive COVID-19
+Read more
+Blog
+DoJ Charges Tornado Cash Founders For Money Laundering and Sanctions Violations
+Read more
+Blog
+Japan Travel Rule Starts 1 June: An In-Depth Guide for VASPs
+Read more
+News
+CFTC and SEC Target Binance and Coinbase in Operation Choke Point 2.0 Escalation
+Read more
+In the News
+SEC Charges Luna Founder Do Kwon and Terraform Labs with Securities Fraud
+Read more
+Partnerships
+Sygna and Shyft Partner to Enhance Travel Rule Interoperability and Crypto Industry AML Compliance
+Read more
+Blog
+A 2023 Crypto Regulation Preview
+Read more
+News
+SEC Charges 8 Social Media Influencers in $100 Million Scam Promoted on Discord and Twitter
+Read more
+In the News
+V20 Bali 2022: VASPs Join Regulators and Propose New AML Crypto Solutions
+Read more
+Will “Pro Crypto” New Prime Minister Rishi Sunak Reform UK Crypto Regulations?
+Read more
+In the News
+Sygna’s Q4 Crypto AML Product Updates Help VASPs Navigate Growing Regulatory Compliance Complexities
+Read more
+In the News
+Monetary Authority of Singapore’s New Crypto Regulations Say Yes to Innovation, No to Speculation
+Read more
+News
+Sygna Partners with Dow Jones Risk & Compliance for Enhanced Sanction Screening
+Read more
+News
+SEC’s Coinbase Insider Trading Charges Resurrects Crypto Securities Specter in “Regulation by Enforcement”
+Read more
+News
+Hong Kong’s New VASP Licensing Regulations To Start1 March 2023
+Read more
+News
+FATF’s June 2022 Targeted Update Reviews Crypto Travel Rule And VASP AML Progress
+Read more
+News
+Sygna Integrates Coinfirm’s AML Into Modular Platform for Holistic Crypto Compliance
+Read more
+News
+EU’s Transfer of Funds Regulation (TFR) Brings Crypto Travel Rule For All CASP Transactions
+Read more
+News
+Sygna Attends European Blockchain Convention 2022 in Barcelona
+Read more
+News
+Japan Regulates Stablecoins in Milestone Bill
+Read more
+News
+Sygna and Coinhako: A Travel Rule Implementation Case Study
+Read more
+We use cookies to keep the Sygna site reliable and secure, detect and prevent fraud, personalising content and ads, analyze technical and navigational information to better understand how our products and services are being used. 
+Find out more.
+Ok, I understand
+Ok, I understand
+連絡先などの情報をご提供のほどお願いします。担当者からご連絡させていただきます。
+Company
+This field is for validation purposes and should be left unchanged.
+Full Name
+*
+Pronunciation
+*
+Email
+*
+Country
+*
+Organization
+*
+Organization Type
+*
+職務*
+暗号資産取引所
+政府機関
+金融機関
+ブロックチェーンの全て
+その他
+Please specify your organization type if not listed above
+*
+公式ウェブサイト*
+*
+Sygnaのどの商品をご希望ですか。 （複数回答可）
+*
+Hub
+Gate
+Bridge
+Sygnaを知ったきっかけは何か。（複数回答可）
+*
+政府機関
+友達紹介
+マスメディア
+Google Search
+LinkedIn
+Twitter
+その他
+Which Government Agency made you aware of Sygna?
+Name (Person/Company) of referrer?
+Which News or Media outlet did you hear of Sygna from?
+What other source did you hear of Sygna from?
+Check this box to subscribe for updates, news and events from us.
+商品の更新やニュース、イベント開催等の最新情報をご希望の方はチェックマークを入れてください。
+CAPTCHA
+送信
+以下のフォームに記入してレポートをダウンロードしてください。
+URL
+This field is for validation purposes and should be left unchanged.
+Full Name
+*
+Pronunciation
+*
+Email
+*
+Country
+*
+Organization
+*
+Organization Type
+*
+職務*
+暗号資産取引所
+政府機関
+金融機関
+ブロックチェーンの全て
+その他
+Please specify your organization type if not listed above
+*
+公式ウェブサイト*
+*
+Sygnaのどの商品をご希望ですか。 （複数回答可）
+*
+Hub
+Gate
+Bridge
+Sygnaを知ったきっかけは何か。（複数回答可）
+*
+政府機関
+友達紹介
+マスメディア
+Google Search
+LinkedIn
+Twitter
+その他
+Which Government Agency made you aware of Sygna?
+Name (Person/Company) of referrer?
+Which News or Media outlet did you hear of Sygna from?
+What other source did you hear of Sygna from?
+CAPTCHA
+Check this box to subscribe for updates, news and events from us.
+商品の更新やニュース、イベント開催等の最新情報をご希望の方はチェックマークを入れてください。
+送信
+Please complete the form below to access the video library and play them on demand.
+Name
+This field is for validation purposes and should be left unchanged.
+Full Name
+*
+Email
+*
+Country
+*
+Organization
+*
+Organization Type
+*
+Organization Type*
+Exchange
+Government Agency
+Financial Institution
+Blockchain Project
+Other
+Official Organization Website*
+*
+Check this box to subscribe for updates, news and events from us.
+CAPTCHA
+Submit
