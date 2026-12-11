@@ -9151,39 +9151,6 @@
    "pendingReason": "自動取得不可（公式ページが接続タイムアウト、別経路でも開けない）。個人情報を含むかも未確認（現地報道には顧客データは安全とするものがある）。date は報道の収集日。manual/ に公式文面を貼れば反映できる。公式: https://newsroom.toyota.co.id/en/news/pengungkapan-data-operasional-perusahaan-tanpa-izin"
   },
   {
-   "id": "nhn-techorus-mmds-2612",
-   "co": "NHNテコラス株式会社（メール配信「MMDS」）",
-   "date": "2026-12-09",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "MMDSに関するお知らせ（第3報）（2026/12/9）",
-     "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/nhn-techorus-mmds-data-breach-third-report-20261209/"
-    ]
-   ],
-   "ind": "通信・IT",
-   "pendingReason": "自動取得不可（公式サポートページが取得拒否。読めた同社の第2報ページは情報漏えいを精査中とするのみ）。manual/ に公式文面を貼れば反映できる。公式: https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105"
-  },
-  {
    "id": "tokyu-ps-billing-2612",
    "co": "東急パワーサプライ株式会社（料金システム）",
    "date": "2026-12-09",
