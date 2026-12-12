@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9147,34 +9147,6 @@
    "pendingReason": "公式ページ（取得できた保存コピー）は漏えいを認めるが、件数と項目の記載がなく、報道の最大119,561件を照合できない。manual/ に件数・項目を含む公式文面を貼れば反映できる。公式: https://corporate.inter-edu.com/info/18481/"
   },
   {
-   "id": "gmo-wadax-wp-2612",
-   "co": "GMOグローバルサイン・ホールディングス株式会社（「WADAX あんしんWPサーバー」）",
-   "date": "2026-12-10",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道などで把握した事案。件数や項目を公式発表の本文で確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [],
-   "src": [
-    [
-     "INTERNET Watch",
-     "https://internet.watch.impress.co.jp/docs/news/2163869.html"
-    ]
-   ],
-   "ind": "通信・IT",
-   "pendingReason": "公式発表のページが検索で見つからない。報道では712契約が影響し、メールアドレスやメール本文などが漏えい。GMO側の公式文面を manual/ に貼れば反映できる。"
-  },
-  {
    "id": "aobagasou-gazaihanbai-2612",
    "co": "株式会社ユニグラフィック 青葉画荘（通販サイト「画材販売jp」）",
    "date": "2026-12-09",
@@ -9206,6 +9178,96 @@
    ],
    "ind": "小売・EC",
    "pendingReason": "公式ページに公表日の記載がなく、第一報の日付を確認できていない（date は判明日）。公式文面を manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "tv-asahi-internal-2612",
+   "co": "株式会社テレビ朝日（社内業務システム）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道によると、12月8日に社内業務システムへの不正アクセスを確認し、個人情報を含む一部の情報が漏えいした恐れがある。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/tv-asahi-cyberattack-personal-data-breach-risk-20261210/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "12/13確認：公式発表のURLを特定できない。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "acworks-2612",
+   "co": "ACワークス株式会社（写真AC・動画ACなど）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 8773,
+   "label": "動画ACクリエイター8,773名ほか（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道によると、不正アクセスで動画ACクリエイターの登録情報や一部の本人確認書類などが漏えい、または漏えいのおそれがある。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "公式発表（2026/12/10）",
+     "https://acworks.co.jp/acworks/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/acworks-video-ac-illustration-ac-data-breach-8773-20261210/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "12/13確認：自動取得不可（公式ページがHTTP 503、別経路でも開けない）。件数は報道の値。manual/ に公式文面を貼れば反映できる。公式: https://status.acworks.co.jp/incident"
+  },
+  {
+   "id": "cointrade-sygna-2612",
+   "co": "株式会社マーキュリー（CoinTrade／外部サービス「Sygna Gate」）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": 3553,
+   "label": "取引記録6,581件・3,553名（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "報道によると、Sygnaの外部サービスへの不正アクセスで、顧客情報と暗号資産の送受信記録が流出した。",
+   "status": "ongoing",
+   "statusText": "公式発表の確認待ち。",
+   "resp": "公表資料で要確認",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/cointrade-sygna-gate-data-breach-3553-6581-20261210/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "12/13確認：公式発表の本文を確認できない（同社ブログはHTTP 403、12/10の発表URLが不明）。件数は報道の値。manual/ に公式文面を貼れば反映できる。公式サイト: https://blog.coin-trade.cc/"
   }
  ]
 }

@@ -1118,6 +1118,36 @@
     "https://www.jr-shikoku.co.jp/03_news/press/assets/2026/12/11/20261211%2007.pdf"
    ],
    "checked": "2026-12-12"
+  },
+  {
+   "id": "pocketmarche-outage-2612",
+   "co": "株式会社雨風太陽（ポケットマルシェのサービス停止）",
+   "date": "2026-12-10",
+   "reason": "公式発表(2026/12/10)は不正アクセス検知によるサービス停止の告知で、個人情報の漏えいに触れていない（調査中）",
+   "official": [
+    "https://ame-kaze-taiyo.jp/news/2026121022124596/"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "asteria-handbook-2612",
+   "co": "アステリア株式会社（「Handbook」のサーバー）",
+   "date": "2026-12-10",
+   "reason": "公式発表(2026/12/10)に、保存されたコンテンツや契約情報などの外部流出は確認されていないと記載（調査中）。12/8公表の契約管理システムの件とは別",
+   "official": [
+    "https://jp.asteria.com/news/2026121047015/"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "isb-fitsdm-2611",
+   "co": "株式会社アイ・エス・ビー（「FiT SDM」「FiT サイネージ」）",
+   "date": "2026-11-24",
+   "reason": "公式発表(2026/11/24, 11/30)に外部へのデータ流出は確認されていないと記載（調査中）",
+   "official": [
+    "https://www.isb.co.jp/newsroom/general-news/release20261130/"
+   ],
+   "checked": "2026-12-13"
   }
  ]
 }
