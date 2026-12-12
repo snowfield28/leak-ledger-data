@@ -9175,36 +9175,6 @@
    "pendingReason": "公式発表のページが検索で見つからない。報道では712契約が影響し、メールアドレスやメール本文などが漏えい。GMO側の公式文面を manual/ に貼れば反映できる。"
   },
   {
-   "id": "ntv-poshlet-yamada-2612",
-   "co": "日本テレビ（日テレポシュレ／委託先 ヤマダデンキ）",
-   "date": "2026-12-10",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス",
-    "委託先経由"
-   ],
-   "n": 1658,
-   "label": "1,658件（報道）",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道によると、委託先ヤマダデンキへのサイバー攻撃で日テレポシュレの個人情報1,658件が漏えいした恐れ。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/ntv-poshlet-yamada-denki-data-breach-1658-20261210/"
-    ]
-   ],
-   "ind": "メディア・出版",
-   "pendingReason": "公式発表を開けない（error:http403 shop.ntv.co.jp／error:ConnectTimeout yamada-denki.jp）。自動取得不可。manual/ に公式文面を貼れば反映できる（https://shop.ntv.co.jp/topic/20261210.html、https://www.yamada-denki.jp/information/pdf/261209_1.pdf）。",
-   "announced": "2026-12-10"
-  },
-  {
    "id": "aobagasou-gazaihanbai-2612",
    "co": "株式会社ユニグラフィック 青葉画荘（通販サイト「画材販売jp」）",
    "date": "2026-12-09",
