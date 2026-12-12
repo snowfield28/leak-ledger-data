@@ -81328,6 +81328,51 @@
    ],
    "ind": "小売・EC",
    "verified": "2026-12-12"
+  },
+  {
+   "id": "aoba-bbt-aircampus-2612",
+   "co": "株式会社Aoba-BBT（AirCampus・AirSearch・IBコンソーシアムWebサイトほか）",
+   "date": "2026-12-10",
+   "announced": "2026-12-10",
+   "occurred": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "2026年12月10日朝にシステムへの不正アクセスを検知し、AirCampus、AirSearch、IBコンソーシアムWebサイトを停止。個人情報を含む情報の流出の有無と影響範囲は調査中。BBTオンライン英会話の予約システムはログイン認証ができない状態。",
+   "status": "ongoing",
+   "statusText": "2026年12月10日第一報（12月11日追記）。流出の有無・影響範囲は調査中。",
+   "resp": "関係システム・サービスを同日午前9時までに停止。サービス再開は安全確認後に案内。受講生の成績評価に不利益が出ないよう配慮。不審なメール・SMSへの注意喚起。",
+   "contact": {
+    "mails": [
+     "bbt-pr@bbt757.com"
+    ],
+    "note": "株式会社Aoba-BBT コーポレート・コミュニケーション部。平日10:00〜17:00。受講生は在籍する各事務局へ",
+    "src": "https://aoba-bbt.com/news/topics/6368/"
+   },
+   "official": [
+    [
+     "当社システムへの不正アクセスに関するお知らせとお詫び（第一報）（2026/12/10）",
+     "https://aoba-bbt.com/news/topics/6368/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/aoba-bbt-cyberattack-aircampus-airsearch-20261210/"
+    ]
+   ],
+   "ind": "人材・教育・業務支援",
+   "verified": "2026-12-12"
   }
  ],
  "statusLabels": {
@@ -81360,7 +81405,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 356,
+ "pendingCount": 355,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",
