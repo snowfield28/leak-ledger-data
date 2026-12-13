@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9268,6 +9268,94 @@
    ],
    "ind": "金融・保険",
    "pendingReason": "12/13確認：公式発表の本文を確認できない（同社ブログはHTTP 403、12/10の発表URLが不明）。件数は報道の値。manual/ に公式文面を貼れば反映できる。公式サイト: https://blog.coin-trade.cc/"
+  },
+  {
+   "id": "rkk-eventos-2612",
+   "co": "株式会社熊本放送（「RKKのアプリ」／外部イベント管理プラットフォーム）",
+   "date": "2026-12-11",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "id",
+    "deal"
+   ],
+   "itemsText": "ログインID、会員ID、氏名、住所、電話番号、購入履歴、決済リスト、行動ログ、アンケート回答（報道による）",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、アプリが使う外部イベント管理基盤への不正アクセスで会員情報が取得された可能性がある。",
+   "status": "ongoing",
+   "statusText": "公式本文は未確認。",
+   "resp": "未確認",
+   "contact": {
+    "note": "公式本文は未確認",
+    "src": "https://rkk.eventos.tokyo/web/portal/830/module/information/7105/530"
+   },
+   "official": [
+    [
+     "熊本放送のお知らせ（2026/12/11）",
+     "https://rkk.eventos.tokyo/web/portal/830/module/information/7105/530"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/rkk-kumamoto-broadcasting-eventos-data-breach-202612/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "自動取得不可（公式ページは status thin で本文がなく、別経路でも開けない）。manual/ に公式文面を貼れば反映できる。公式: https://rkk.eventos.tokyo/web/portal/830/module/information/7105/530"
+  },
+  {
+   "id": "nta-ebidding-2612",
+   "co": "国税庁（公売の電子入札システム）",
+   "date": "2026-12-11",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "232人分（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "報道によると、電子入札システムへの不正アクセスで個人情報が漏えいした。",
+   "status": "ongoing",
+   "statusText": "公式の漏えい発表は未確認。",
+   "resp": "未確認",
+   "contact": {
+    "note": "公式の漏えい発表は未確認",
+    "src": "https://www.nta.go.jp/files/000047321.pdf"
+   },
+   "official": [
+    [
+     "不審な通信に伴う国税庁等ホームページの停止と再開のお知らせ（2026/12/12）",
+     "https://www.nta.go.jp/files/000047321.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "MediaDogs",
+     "https://mediadogs.jp/2026/12/11/nta-unauthorized-access-e-bidding-personal-data-leak/"
+    ]
+   ],
+   "ind": "公共機関",
+   "pendingReason": "国税庁の漏えいを述べた公式発表を特定できない（12/12の公式PDFはサイト停止と再開のみで漏えいに触れていない）。date は報道日。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }
