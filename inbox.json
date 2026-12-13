@@ -1,25 +1,423 @@
 {
- "items": [],
- "generated": "2026-12-12 19:05 JST",
+ "items": [
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/chuden-fudosan-tap-recruitment-email-data-breach-20261211/",
+   "title": "中部電力グループの中電不動産、採用応募者136名の個人情報漏洩の恐れ 「TAP総合適性検査」の外部メール配信サービスにサイバー攻撃",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/d8e5f094a178.txt",
+   "official": [
+    {
+     "url": "https://www.chudenfudosan.co.jp/info/499.html",
+     "status": "ok",
+     "chars": 790,
+     "text_file": "inbox/texts/b8b9908a46e1.txt"
+    },
+    {
+     "url": "https://www.nichibun.co.jp/",
+     "status": "ok",
+     "chars": 3243,
+     "text_file": "inbox/texts/12544b2463c8.txt"
+    },
+    {
+     "url": "https://www.tap-tekisei.com/",
+     "status": "ok",
+     "chars": 502,
+     "text_file": "inbox/texts/d01d766f344f.txt"
+    },
+    {
+     "url": "https://www.chudenfudosan.co.jp/info/491.html",
+     "status": "ok",
+     "chars": 992,
+     "text_file": "inbox/texts/79aa80ff7057.txt"
+    },
+    {
+     "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/",
+     "status": "ok",
+     "chars": 5744,
+     "text_file": "inbox/texts/8dfae35f6d11.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/narafamily-narafa-app-dearone-data-breach-20261211/",
+   "title": "ならファミリーの公式アプリ「ならファ」で個人情報漏洩の恐れ 委託先DearOneにサイバー攻撃、会員情報が改ざんされた可能性も",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/48216b814e1c.txt",
+   "official": [
+    {
+     "url": "https://narafa.jp/events/events-39736/",
+     "status": "ok",
+     "chars": 1498,
+     "text_file": "inbox/texts/dc5a7f00c739.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://mastodon.social/@securityLab_jp",
+     "status": "thin",
+     "chars": 63,
+     "text_file": "inbox/texts/3bc62ca4b423.txt"
+    },
+    {
+     "url": "https://bsky.app/profile/securitylab-jp.bsky.social",
+     "status": "thin",
+     "chars": 38,
+     "text_file": "inbox/texts/36d77daa127a.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/legoland-japan-accesso-ticket-data-breach-70000-20261211/",
+   "title": "レゴランド・ジャパンで約7万人の個人情報漏洩の恐れ チケット販売システム「accesso」へのサイバー攻撃で、11月にも約15万人が影響",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/ae75be87866e.txt",
+   "official": [
+    {
+     "url": "https://www.legoland.jp/operation/news/news-release/news20261211/",
+     "status": "ok",
+     "chars": 983,
+     "text_file": "inbox/texts/8047391bc441.txt"
+    },
+    {
+     "url": "https://www.legoland.jp/en/operation/latest-news/news-release/news20261211/",
+     "status": "ok",
+     "chars": 2727,
+     "text_file": "inbox/texts/87e7ef8312ff.txt"
+    },
+    {
+     "url": "https://www.legoland.jp/operation/news/news-release/news20261118/",
+     "status": "ok",
+     "chars": 958,
+     "text_file": "inbox/texts/36cacc0cf3ac.txt"
+    },
+    {
+     "url": "https://www.legoland.jp/about-us/contact-us/2026ap-inquiries/",
+     "status": "thin",
+     "chars": 148,
+     "text_file": "inbox/texts/dd0dc67dc3ec.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/rkk-kumamoto-broadcasting-eventos-data-breach-202612/",
+   "title": "熊本放送「RKKのアプリ」で個人情報漏洩の恐れ、外部イベント管理基盤にサイバー攻撃 購入履歴・行動ログも対象、不正アカウント作成を確認",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/5553b01d4077.txt",
+   "official": [
+    {
+     "url": "https://rkk.eventos.tokyo/web/portal/830/module/information/7105/530",
+     "status": "thin",
+     "chars": 51,
+     "text_file": "inbox/texts/e321e3dd17b6.txt"
+    },
+    {
+     "url": "https://eventos.tokyo/",
+     "status": "ok",
+     "chars": 2824,
+     "text_file": "inbox/texts/da6295b66c01.txt"
+    },
+    {
+     "url": "https://www.ppc.go.jp/personalinfo/legal/leakAction/",
+     "status": "ok",
+     "chars": 5744,
+     "text_file": "inbox/texts/8dfae35f6d11.txt"
+    },
+    {
+     "url": "https://rkk.jp/app/",
+     "status": "thin",
+     "chars": 197,
+     "text_file": "inbox/texts/d0e9f6f56ae0.txt"
+    },
+    {
+     "url": "https://eventos.tokyo/case/3104/",
+     "status": "ok",
+     "chars": 4164,
+     "final_url": "https://eventos.tokyo/ibehaku/case/rkk-kumamoto-broadcasting/",
+     "text_file": "inbox/texts/b61d1c91eaeb.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/jcbl-cms-cyberattack-data-breach-11107-20261209/",
+   "title": "日本コントラクトブリッジ連盟、委託先CMSへのサイバー攻撃で11,107件の個人情報漏洩 14年以上にわたるフォーム送信情報が対象",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/5fe568a75de4.txt",
+   "official": [
+    {
+     "url": "https://jcbl.sakura.ne.jp/jcbl/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+     "status": "ok",
+     "chars": 1282,
+     "text_file": "inbox/texts/42139512c2cb.txt"
+    },
+    {
+     "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
+     "status": "ok",
+     "chars": 168118,
+     "text_file": "inbox/texts/4d4719de8334.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://mastodon.social/@securityLab_jp",
+     "status": "thin",
+     "chars": 63,
+     "text_file": "inbox/texts/3bc62ca4b423.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/nara-prefecture-nursing-association-manaable-data-breach-1600/",
+   "title": "奈良県、研修管理システム「manaable」へのサイバー攻撃で約1,600人の個人情報漏洩の恐れ 奈良県看護協会への委託研修が対象",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/9ab20ed75acb.txt",
+   "official": [
+    {
+     "url": "https://share-na2.hsforms.com/2RCW9MEV4TNe4Rj8TLgbz1Q5mpc3",
+     "status": "thin",
+     "chars": 17,
+     "text_file": "inbox/texts/625a30e0d871.txt"
+    },
+    {
+     "url": "https://www.nara-kango.or.jp/articles.php",
+     "status": "ok",
+     "chars": 11271,
+     "text_file": "inbox/texts/2200071bdd4f.txt"
+    },
+    {
+     "url": "https://corp.manaable.com/news/2026/news20261202.html",
+     "status": "ok",
+     "chars": 2532,
+     "text_file": "inbox/texts/3e27fc7a0951.txt"
+    },
+    {
+     "url": "https://nara-kango.manaable.com）をブックマークして利用する方法があります。",
+     "status": "error:InvalidURL",
+     "chars": 0
+    },
+    {
+     "url": "https://www.pref.nara.lg.jp/n082/press/p006026.html",
+     "status": "ok",
+     "chars": 1396,
+     "text_file": "inbox/texts/047b1e10f95c.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/koto-ward-lookmee-unifa-karte-data-breach-9797-20261202/",
+   "title": "江東区、区立保育園27園で延べ9,797件の個人情報漏洩 ユニファが利用する「KARTE」へのサイバー攻撃で児童の生年月日も流出",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/02cff48c190c.txt",
+   "official": [
+    {
+     "url": "https://unifa-e.com/news/info/20261117-info_news1117",
+     "status": "ok",
+     "chars": 2157,
+     "text_file": "inbox/texts/9cc56c365c02.txt"
+    },
+    {
+     "url": "https://unifa-e.com/news/info/20261120-info_news1120",
+     "status": "ok",
+     "chars": 1845,
+     "text_file": "inbox/texts/0b400f78bbc4.txt"
+    },
+    {
+     "url": "https://plaid.co.jp/news/20261116/",
+     "status": "ok",
+     "chars": 2068,
+     "text_file": "inbox/texts/d5b2af06a7ca.txt"
+    },
+    {
+     "url": "https://www.city.koto.lg.jp/285000/202611hoikuict.html",
+     "status": "ok",
+     "chars": 16050,
+     "text_file": "inbox/texts/4c3d46899a31.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/tokyo-disneyland-disneysea-eventos-data-breach-2026/",
+   "title": "東京ディズニーランド・ディズニーシーで個人情報漏洩の恐れ ファンダフル・ディズニー会員向けサービスや先行体験キャンペーンに影響、委託先にサイバー攻撃",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/dd39edf4f71e.txt",
+   "official": [
+    {
+     "url": "https://www.olc.co.jp/ja/news/news_olc/20261212_1/main/0/link/20261212.pdf",
+     "status": "error:ReadTimeout",
+     "chars": 0
+    },
+    {
+     "url": "https://eventos.tokyo/inquiry/",
+     "status": "ok",
+     "chars": 231,
+     "text_file": "inbox/texts/f6f8d96da7fe.txt"
+    },
+    {
+     "url": "https://www.tokyodisneyresort.jp/attention/20261212/",
+     "status": "error:ReadTimeout",
+     "chars": 0
+    },
+    {
+     "url": "https://eventos.tokyo/information/20261211/",
+     "status": "ok",
+     "chars": 1840,
+     "text_file": "inbox/texts/2c2f472f7d4a.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/spa-resort-hawaiians-talkappi-data-breach-10150-2026/",
+   "title": "スパリゾートハワイアンズ、委託先「talkappi」へのサイバー攻撃で10,150件の個人情報漏洩の恐れ 送迎バスの予約情報などが対象",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/66284c471360.txt",
+   "official": [
+    {
+     "url": "https://www.hawaiians.co.jp/news/4350/",
+     "status": "ok",
+     "chars": 2164,
+     "text_file": "inbox/texts/0ad4453845b5.txt"
+    },
+    {
+     "url": "https://activalues.com/articles/news/personal-information-incident-202612-01",
+     "status": "ok",
+     "chars": 2728,
+     "text_file": "inbox/texts/819bcfb55cf5.txt"
+    },
+    {
+     "url": "https://www.newotani-innyokohama.jp/info/news/entry-671.html",
+     "status": "error:http403",
+     "chars": 0
+    },
+    {
+     "url": "https://seagaia.co.jp/information/1628/",
+     "status": "ok",
+     "chars": 3437,
+     "text_file": "inbox/texts/07bfef5353c9.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2020/01/28/43590.html",
+   "title": "検索結果上位にカード情報求める詐欺サイトが表示、サイト管理会社へ不正アクセス（妙高高原ビジターセンター）",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/efb4df8cda93.txt",
+   "official": [
+    {
+     "url": "http://www.myokovc.jp/wp/info/4128.html/",
+     "status": "error:ConnectionError",
+     "chars": 0
+    },
+    {
+     "url": "http://www.myokovc.jp/wp/info/4135.html/",
+     "status": "error:ConnectionError",
+     "chars": 0
+    },
+    {
+     "url": "http://www.myokovc.jp/wp/info/4138.html/",
+     "status": "error:ConnectionError",
+     "chars": 0
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4344,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://internet.watch.impress.co.jp/docs/news/2163869.html",
+   "title": "GMOグローバルサインHD、「WADAX byGMO」の「あんしんWPサーバー」で不正アクセス、一部サーバーの設定ファイルなど含むデータが漏えい",
+   "source": "INTERNET Watch 個人情報",
+   "found": "2026-12-13",
+   "article_text_file": "inbox/texts/d98f405488e8.txt",
+   "official": [
+    {
+     "url": "https://www.cygames.co.jp/news/id-25214/",
+     "status": "error:http403",
+     "chars": 0
+    },
+    {
+     "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
+     "status": "ok",
+     "chars": 5923,
+     "text_file": "inbox/texts/d7195f8c1ab9.txt"
+    },
+    {
+     "url": "https://www.hanken.impress.jp/",
+     "status": "thin",
+     "chars": 37,
+     "text_file": "inbox/texts/389200c66247.txt"
+    },
+    {
+     "url": "https://www.impressholdings.com/",
+     "status": "ok",
+     "chars": 1020,
+     "text_file": "inbox/texts/7c29deb4a01a.txt"
+    },
+    {
+     "url": "https://dekiru.net/",
+     "status": "ok",
+     "chars": 5011,
+     "text_file": "inbox/texts/5348a3689af1.txt"
+    }
+   ]
+  }
+ ],
+ "generated": "2026-12-13 16:57 JST",
  "last_report": {
   "sources_ok": 9,
   "sources_failed": [],
   "robots_refused": {
-   "https://ssl4.eir-parts.net": {
-    "status": 200,
-    "text": "User-agent: *\nDisallow: /\n"
-   },
    "https://www.linkedin.com": {
     "status": 200,
     "text": "# Notice: The use of robots or other automated means to access LinkedIn without\n# the express permission of LinkedIn is strictly prohibited.\n# See https://www.linkedin.com/legal/user-agreement.\n# LinkedIn may, in its discretion, permit certain automated access to certain LinkedIn pages,\n# for the limited purpose of including content in approved publicly available search engines.\n# If you would like to apply for permission to crawl LinkedIn, please email whitelist-crawl@linkedin.com.\n# Any and all permitted crawling of LinkedIn is subject to LinkedIn's Crawling Terms and Conditions.\n# See http://www.linkedin.com/legal/crawling-terms.\n\nUser-agent: __usage_ai-training\nDisallow: /\n\nUser-agent: LinkedInBot\nAllow: /\n\nUser-agent: Googlebot\nDisallow: /addContacts*\nDisallow: /addressBookExport*\nDisallow: /ambry\nDisallow: /analytics/\nDisallow: /answers*\nDisallow: /authwall\nDisallow: /badges/profile/create\nDisallow: /cap/\nDisallow: /chat/\nDisallow: /checkpoint/\nDisallow: /companyDir*\nDisallow: /connections*\nDisallow: /csp/\nDisallow: /e/\nDisallow: /edurec*\nDisallow: /embed/feed/update/\nDisallow: /endorsements\nDisallow: /feed/update/\nDisallow: /find/\nDisallow: /fizzy/admin\nDisallow: /groups/\nDisallow: /groupAnswers*\nDisallow: /groupSharingMsg*\nDisallow: /inviteFromProfile*\nDisallow: /inviteMany*\nDisallow: /jobs?runSearch*\nDisallow: /jobs/view/externalApply/\nDisallow: /jobs-guest/\nDisallow: /api/jobPostings/jobs*\nDisallow: /jsearch*\nDisallow: /job-apply/\nDisallow: /learning*?auth=true\nDisa"
-   },
-   "https://www.threads.com": {
-    "status": 200,
-    "text": "# Notice: Collection of data on Threads through automated means is\n# prohibited unless you have express written permission from Threads\n# and may only be conducted for the limited purpose contained in said\n# permission.\n# All authorized user-agents listed on this page must comply with Meta’s\n# Automated Data Collection Terms available at:\n# https://www.facebook.com/legal/automated_data_collection_terms\nUser-agent: __usage_ai-training\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: uptimerobot\nDisallow: /\n\nUser-agent: viberbot\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: Yeti\nDisallow: /\n\nUser-agent: Applebot\nDisallow: /accounts/\nDisallow: /activity/\nDisallow: /ajax/\nDisallow: /client_error/\nDisallow: /deck/\nDisallow: /intent/\nDisallow: /logging/\nDisallow: /onboarding/\nDisallow: /publicapi/\nDisallow: /qp/batch_fetch_web/\nDisallow: /query/\nDisallow: /settings/\n\nUser-agent: Bingbot\nDisallow: /*/c/\nDisallow: /*/comments/\nDisallow: /*/liked_by/\nDisallow: /*/p/\nDisallow: /accounts/\nDisallow: /activity/\nDisallow: /ajax/\nDisallow: /client_error/\nDisallow: /deck/\nDisallow: /intent/\nDisallow: /logging/\nDisallow: /onboarding/\nDisallow: /publicapi/\nD"
-   },
-   "https://www.tokyu-rec.co.jp": {
-    "status": 200,
-    "text": "User-agent: *\nDisallow: /\nAllow: /business/\nAllow: /company/\nAllow: /ir/\nAllow: /recruit/\nAllow: /contact/\nAllow: /faq/\nAllow: /news/\nAllow: /wp-conent/themes/torec/\nAllow: /wp-conent/uploads/\nSitemap: https://tk2-233-26331.vs.sakura.ne.jp/sitemap.xml"
    }
   }
  }

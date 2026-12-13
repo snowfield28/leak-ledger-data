@@ -1,0 +1,25 @@
+URL: https://www.legoland.jp/en/operation/latest-news/news-release/news20261211/
+
+News20261211
+Skip To Main Content
+ Back to blog
+Notice Regarding Unauthorized Access to Ticket Purchasers' Personal Information
+Friday December 11
+th
+ 2026
+Dear Valued Guests,
+We regret to inform you that we have identified a potential data breach involving the personal information of guests who purchased tickets for LEGOLAND Japan Resort, including those who have already visited the Resort and whose tickets have since expired.
+We sincerely apologize for the concern and inconvenience this incident may cause.
+On Thursday, December 3, 2026, we were informed that an unauthorized third party had gained access to certain guest information held on the ticketing platform used by our company, which is operated by accesso Technology Group, plc (hereinafter referred to as "accesso"), between November 22 and November 30, 2026.
+At present, circa 70,000 guests may have been affected by this incident. The information potentially compromised includes guests' names, residential areas (prefecture and city, ward, town, or village), and ticket barcode numbers. A portion of the affected ticket barcodes may have expired, and the potential impact of the exposure remains under investigation. Email addresses and telephone numbers were accessible only in partially masked form. Not all categories of information listed above were necessarily affected for every guest.
+Please be assured that this incident will not affect guests' ability to enter the Resort using their tickets.
+It has also been confirmed with accesso that, based on the information currently available, credit card information and bank account details were not affected by this incident.
+Further to this, accesso has blocked the unauthorized access route, strengthened its security measures, and enhanced its monitoring systems.
+In connection with this incident, there is a possibility that guests may receive suspicious communications, including phishing emails, text messages (SMS), messages via LINE or WhatsApp, or phone calls attempting to misuse their personal information.
+Please note that we will never request payments or ask guests to provide credit card numbers, authentication codes, login credentials, or other sensitive information through these communication channels or links contained in emails.
+If you receive any suspicious emails or messages, please do not reply or click on any links. Instead, please contact us through the inquiry channel provided below.
+For inquiries regarding this incident:
+Dedicated Inquiry Form
+We will contact affected guests individually by email as soon as further details have been confirmed.
+Once again, we sincerely apologize for the concern and inconvenience this incident has caused our guests.
+LEGOLAND Japan LLC
