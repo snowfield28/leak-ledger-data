@@ -1120,16 +1120,6 @@
    "checked": "2026-12-12"
   },
   {
-   "id": "pocketmarche-outage-2612",
-   "co": "株式会社雨風太陽（ポケットマルシェのサービス停止）",
-   "date": "2026-12-10",
-   "reason": "公式発表(2026/12/10)は不正アクセス検知によるサービス停止の告知で、個人情報の漏えいに触れていない（調査中）",
-   "official": [
-    "https://ame-kaze-taiyo.jp/news/2026121022124596/"
-   ],
-   "checked": "2026-12-13"
-  },
-  {
    "id": "asteria-handbook-2612",
    "co": "アステリア株式会社（「Handbook」のサーバー）",
    "date": "2026-12-10",
@@ -1148,6 +1138,26 @@
     "https://www.isb.co.jp/newsroom/general-news/release20261130/"
    ],
    "checked": "2026-12-13"
+  },
+  {
+   "id": "rorze-rcs-ransomware-2612",
+   "co": "ローツェ株式会社（中国の連結子会社）",
+   "date": "2026-12-11",
+   "reason": "公式発表はランサムウェア被害と情報流出の有無を調査中とするもので、個人情報の漏えいやその可能性に触れていない。続報で公表されれば対象に戻す。",
+   "official": [
+    "https://www.rorze.com/news/2026/12/11/10971/"
+   ],
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "flobal-rakunet-2612",
+   "co": "フローバル株式会社（顧客専用サイト「らくねっと」）",
+   "date": "2026-12-11",
+   "reason": "公式発表(2026/12/14)は個人情報の漏えいにつながる操作は確認されていないとしている（漏えいの有無は調査中）。",
+   "official": [
+    "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261214595770/140120261214595770.pdf"
+   ],
+   "checked": "2026-12-15"
   }
  ]
 }

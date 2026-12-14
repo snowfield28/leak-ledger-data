@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -8831,38 +8831,6 @@
    "pendingReason": "自動取得不可（町公式ページはhttpsからhttpへ転送され、取得ツールで本文を開けない）。manual/ に公式文面を貼れば反映できる。件数・日付は報道のみ。"
   },
   {
-   "id": "osakagas-unauthorized-2612",
-   "co": "大阪ガス株式会社（マイ大阪ガスなど）",
-   "date": "2026-12-04",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "sum": "12月3日の不正アクセスを受けて一部サービスを停止。",
-   "status": "ongoing",
-   "statusText": "続報待ち。",
-   "resp": "",
-   "official": [
-    [
-     "当社システムへの不正アクセスについて（2026/12/4）",
-     "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html"
-    ]
-   ],
-   "src": [
-    [
-     "SBクリエイティブ（ビジネス+IT）",
-     "https://www.sbbit.jp/article/cont1/189041"
-    ]
-   ],
-   "ind": "エネルギー",
-   "pendingReason": "公式発表は情報漏洩の有無を含めて調査中とするのみで、個人情報の漏えい・可能性は公表されていない。続報待ち。"
-  },
-  {
    "id": "hokuriku-hokulink-point-2612",
    "co": "北陸電力株式会社（「ほくリンク」の不審なポイント交換）",
    "date": "2026-12-04",
@@ -9241,35 +9209,6 @@
    "pendingReason": "12/13確認：自動取得不可（公式ページがHTTP 503、別経路でも開けない）。件数は報道の値。manual/ に公式文面を貼れば反映できる。公式: https://status.acworks.co.jp/incident"
   },
   {
-   "id": "cointrade-sygna-2612",
-   "co": "株式会社マーキュリー（CoinTrade／外部サービス「Sygna Gate」）",
-   "date": "2026-12-10",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス",
-    "委託先経由"
-   ],
-   "n": 3553,
-   "label": "取引記録6,581件・3,553名（報道）",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道によると、Sygnaの外部サービスへの不正アクセスで、顧客情報と暗号資産の送受信記録が流出した。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/cointrade-sygna-gate-data-breach-3553-6581-20261210/"
-    ]
-   ],
-   "ind": "金融・保険",
-   "pendingReason": "12/13確認：公式発表の本文を確認できない（同社ブログはHTTP 403、12/10の発表URLが不明）。件数は報道の値。manual/ に公式文面を貼れば反映できる。公式サイト: https://blog.coin-trade.cc/"
-  },
-  {
    "id": "rkk-eventos-2612",
    "co": "株式会社熊本放送（「RKKのアプリ」／外部イベント管理プラットフォーム）",
    "date": "2026-12-11",
@@ -9356,6 +9295,123 @@
    ],
    "ind": "公共機関",
    "pendingReason": "国税庁の漏えいを述べた公式発表を特定できない（12/12の公式PDFはサイト停止と再開のみで漏えいに触れていない）。date は報道日。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "toysrus-bazaarvoice-2612",
+   "co": "日本トイザらス（オペレーションシェアードサービス／レビューサービス「Bazaarvoice」）",
+   "date": "2026-12-11",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 22194,
+   "label": "22,194名（二次情報）",
+   "st": "p",
+   "items": [],
+   "itemsText": "二次情報：氏名またはニックネーム、メールアドレス、注文番号、注文金額など",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "二次情報によると、委託先Bazaarvoiceへの不正アクセスで顧客情報が漏えいした。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "",
+   "official": [
+    [
+     "公式発表PDF（2026/12/11、本文未読）",
+     "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261211_01.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/toysrus-bazaarvoice-data-breach-22194/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（公式PDF https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261211_01.pdf が403）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "recruit-jalan-2612",
+   "co": "株式会社リクルート（じゃらんnet・じゃらんレンタカー）",
+   "date": "2026-12-14",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 4559,
+   "label": "最大4,559人（報道）",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "birth",
+    "card",
+    "deal",
+    "id"
+   ],
+   "itemsText": "報道：メールアドレス、予約情報、ポイント、ユーザID、氏名、生年月日、住所、電話番号、カード番号の一部など",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、じゃらんnetの関連システムへの不正アクセスで会員情報が漏えいした可能性がある。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/recruit-jalan-net-rentalcar-data-breach-4559-202612/"
+    ],
+    [
+     "TRAICY",
+     "https://www.traicy.com/posts/20261214396374/"
+    ]
+   ],
+   "ind": "生活サービス・レジャー",
+   "pendingReason": "公式発表の本文のURLを特定できない。manual/ に公式文面を貼れば反映できる。date は報道日。"
+  },
+  {
+   "id": "ntt-west-cert-2612",
+   "co": "NTT西日本株式会社（証明書発行サービス）",
+   "date": "2026-12-11",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "大学などに提供する証明書発行サービスが不正アクセスを受けた可能性があり、各大学が漏えいの可能性を公表している。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "",
+   "official": [
+    [
+     "【初報】証明書発行サービスへの不正アクセスについて（2026/12/11）",
+     "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/ntt-west-university-certificate-service-data-breach-20261211/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可（WebFetch が取得を許可せず本文未確認）。manual/ に公式文面を貼れば反映できる。公式: https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf"
   }
  ]
 }
