@@ -1,0 +1,20 @@
+URL: https://www.rorze.com/en/news/2026/12/11/3228/
+
+Notice of Ransomware Incident at an Overseas Consolidated Subsidiary - RORZE
+We have learned that the internal servers of RORZE CREATECH SEMICONDUCTOR EQUIPMENT CO., LTD. (
+“
+RCS
+”
+), our consolidated subsidiary in China, were attacked by ransomware. We hereby provide the information confirmed to date, as set out below.
+We sincerely apologize for the great concern and inconvenience this has caused to our business partners and all stakeholders.
+[Background]
+On December 10, 2026, it was discovered that RCS
+’
+s internal servers had been attacked by ransomware. We immediately isolated the affected devices from the network and carried out recovery work using backups. As a result, business systems were restored and resumed operation on the same day. We are currently verifying the integrity of the restored data and the impact on operations. In addition, with the support of external experts, we are investigating the intrusion route, the extent of the impact, and whether any information has been leaked. It is expected to take some more time to determine the full extent of the damage and its cause. At this time, no impact has been confirmed on any Group companies other than RCS.
+[Impact on Financial Results]
+At this time, there is no impact on the financial results of the Group. Should any matter requiring disclosure arise, we will announce it promptly.
+[Contact Information]
+RORZE CORPORATION, General Manager, Administration Division, Eiichi Isemura  TEL: +81-84-960-0001
+Alternatively, please contact us via the inquiry form on our website: 
+https://www.rorze.com/en/contact/
+Page Top

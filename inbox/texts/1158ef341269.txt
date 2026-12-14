@@ -1,0 +1,119 @@
+URL: https://www.jpcert.or.jp/at/2026/at260039.html
+
+.NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起
+HOME
+緊急情報を確認する
+.NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起
+通常レイアウトに戻す
+印刷
+印刷用レイアウト
+印刷
+.NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起
+最終更新: 2026-12-11
+JPCERT-AT-2026-0039
+JPCERT/CC
+2026-12-10（公開）
+2026-12-11（更新）
+I. 概要
+マイクロソフトは2026年12月9日、.NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する情報を公表しました。本脆弱性が悪用された場合、遠隔の第三者が、ASP.NETが有効化された環境で認証なしに任意のコードを実行する可能性があります。
+マイクロソフト
+.NET Framework のリモートでコードが実行される脆弱性
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
+JPCERT/CCでは、本脆弱性の実証コードが公開された後、2026年12月9日から、同コードを流用したとみられる攻撃を含め、本脆弱性の悪用が急速に拡大しているとの情報が複数のセキュリティベンダーから公開されていることを確認しています。これらの攻撃では、Webシェルの設置やASP.NETで使用される暗号鍵（machineKey）の窃取を試みる活動などが報告されています。また、本脆弱性を悪用してIISサーバー上にランサムウェアを展開する試みも報告されています。
+対象製品を使用している場合は、速やかに対策を実施するとともに、本脆弱性が悪用されていないか確認することを強く推奨します。特に、インターネットに公開しているシステムについては、優先的に対応することを推奨します。
+更新：2026年12月11日追記 
+JPCERT/CCでは、国内組織からも、本脆弱性の悪用を試みる通信を観測したとの報告や、本脆弱性を悪用したとみられる攻撃による被害の報告を受けています。
+また、マイクロソフトは2026年12月10日、本脆弱性と同様にIIS上でASP.NETを使用する環境に影響する別の脆弱性（CVE-2026-105519）に関する情報を公表し、定例外のセキュリティ更新プログラムを公開しました。同脆弱性が悪用された場合、遠隔の第三者が認証なしにアプリケーションのアクセス制限を回避し、アプリケーションの構成によっては、機密情報の取得や任意のコードの実行などが可能となる恐れがあります。CVE-2026-105519の悪用が成立するには、アプリケーションでASP.NETのフォーム認証を使用し、構成ファイルによるアクセス制限を設定している必要があります。同脆弱性についても悪用が確認されています。なお、現時点では、CVE-2026-142748とCVE-2026-105519の悪用に関連性があることを示す証拠は確認されていません。
+マイクロソフトは、特にインターネットからアクセス可能なシステムや、機密情報を扱うシステム、業務上重要なシステムなどを優先し、Windowsおよび .NET Frameworkの双方について、該当する最新のセキュリティ更新プログラムを適用することを推奨しています。なお、CVE-2026-142748に対応する更新プログラムをすでに適用している場合も、CVE-2026-105519の影響を受ける環境では、別途、該当するWindowsのセキュリティ更新プログラムを適用する必要があります。引き続き、関連する脆弱性や悪用に関する情報を注視するとともに、速やかな対策の実施および侵害の有無の調査を強く推奨します。
+マイクロソフト
+Microsoft Internet Information Services リモートでコードが実行される脆弱性
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519
+Customer guidance for the out-of-band IIS security update CVE-2026-105519
+https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519
+II. 対象
+マイクロソフトによると、次のバージョンの .NET Frameworkが本脆弱性の影響を受けます。
+- .NET Framework 4.8.1
+- .NET Framework 4.8
+- .NET Framework 4.7.2
+- .NET Framework 4.7.1
+- .NET Framework 4.7
+- .NET Framework 4.6.2
+- .NET Framework 3.5
+なお、.NET 5以降および .NET Coreは本脆弱性の影響を受けません。
+本脆弱性は、ASP.NETのランタイムコンパイル処理に起因するものであり、IIS上でASP.NETが有効化されている環境や、同処理を利用するアプリケーションや製品も影響を受ける可能性があります。Microsoft Exchange ServerやMicrosoft SharePoint Serverなどの製品についても、影響を受けることが報告されています。また、マイクロソフト社製品以外についても本脆弱性の影響を受ける可能性があることから、自組織で利用している製品で本脆弱性に関するアドバイザリが公表されないかを注視してください。影響を受ける製品やバージョンの詳細は、マイクロソフトや各製品の開発者が提供する最新の情報を確認してください。
+III. 対策
+影響を受けるWindowsおよびWindows Serverに対して、マイクロソフトが提供する .NET Frameworkのセキュリティ更新プログラムを速やかに適用し、システムを再起動してください。詳細は、開発者が提供する最新の情報を確認してください。
+IV. 緩和策
+対策の速やかな適用が困難な場合は、影響を受けるシステムの構成や利用状況に応じて、アクセスを信頼できる接続元に制限する、WAFなどのセキュリティ製品において本脆弱性の悪用を検知・遮断するルールを適用するなどの緩和策や対応を検討してください。マイクロソフトは、Azure WAFにおける本脆弱性の緩和策に関する情報を公開しています。
+Azure Network Security Blog
+Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations
+https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359
+V. 侵害調査
+本脆弱性を悪用した攻撃が広範に行われているとの情報があることから、対策の適用に加え、アクセスログやプロセスの実行履歴などを確認し、侵害の有無を調査することを推奨します。
+複数のセキュリティベンダーなどから、本脆弱性を悪用した攻撃の特徴や侵害痕跡、検知ルールなどが公開されています。後述の公開情報を参考に、侵害調査にあたっては、次のような点をご確認ください。
+（1）アクセスログの確認
+- パストラバーサルに関連する文字列（3つのドットからなる /.../ の繰り返しなど）や特殊なUnicode文字（U+201C、U+201D、U+2028など）を含む不審なHTTPリクエスト
+- WinSxSディレクトリ内のASP.NET関連ファイルへのアクセスを試みる通信や、悪用を試みる通信の送信元として報告されているIPアドレスからの通信
+（2）プロセスの実行履歴の確認
+- IISのワーカープロセス（w3wp.exe）に起因するcmd.exe、powershell.exe、whoami.exeなどの不審な実行
+- 不審なHTTPリクエストの処理に伴うVisual Basicコンパイラ（vbc.exe）の起動や、コマンドラインなどに「NEMESIIS」の文字列を含む痕跡
+（3）ファイルの生成・変更履歴の確認
+- C:\Windows\Temp\ などの一時ディレクトリにおける不審なコマンド実行結果の保存ファイル（o_に続く6文字の英数字と拡張子.txtで構成されるファイルなど）
+- Temporary ASP.NET Files配下の不審なソースコードやDLLファイル、およびWeb公開ディレクトリにおける不審なASPXファイルなどの生成・変更
+（4）認証情報の窃取や侵害後の活動の確認
+- web.configなどの構成ファイルや、ASP.NETの暗号鍵（machineKey）、その他の認証情報を取得する不審な活動
+- 不審な外部通信、ファイルのダウンロード・実行、ユーザーアカウントやスケジュールタスクの作成など
+Huntress
+Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET
+https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+Sophos
+NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys
+https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys
+CERT-EU
+Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys
+https://www.cert.europa.eu/publications/security-advisories/2026-024/
+更新：2026年12月11日修正 
+ASP.NETで使用される暗号鍵（machineKey）が窃取された場合、対策の適用後も、遠隔の第三者によって任意のコードを実行されるなどの可能性があるため、侵害の可能性が否定できない場合は、製品の構成やサービスへの影響を考慮した上で、暗号鍵（machineKey）やweb.config内の認証情報を含む機密情報などを変更することを推奨します。
+VI. 参考情報
+JPCERT/CC
+2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起
+https://www.jpcert.or.jp/at/2026/at260037.html
+GreyNoise
+NemesIIS (CVE-2026-142748) Tracker
+https://viz.greynoise.io/articles/9a21fe84-83f8-4a15-a4b1-30baa011bce6
+Bitdefender
+Technical Advisory: NemesIIS Pre-Authentication RCE in IIS and ASP.NET Framework (CVE-2026-142748)
+https://www.bitdefender.com/en-us/blog/businessinsights/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748
+今回の件につきまして提供いただける情報がございましたら、JPCERT/CCまでご連絡ください。
+改訂履歴
+2026-12-10 公開
+2026-12-11 「I. 概要」に情報を追記、「V. 侵害調査」の記載を修正
+一般社団法人JPCERTコーディネーションセンター（JPCERT/CC）
+サイバーセキュリティコーディネーショングループ
+Email：ew-info@jpcert.or.jp
+Topへ
+このページは役に立ちましたか？
+はい
+いいえ
+その他、ご意見・ご感想などございましたら、ご記入ください。
+こちらはご意見・ご感想用のフォームです。各社製品については、各社へお問い合わせください。
+※本フォームにいただいたコメントへの返信はできません。
+返信をご希望の方は「お問合せ」
+ をご利用ください。
+javascriptを有効にすると、ご回答いただけます。
+ありがとうございました。
+インシデント報告はこちらから
+<< 前へ
+次へ >>
+緊急情報を確認する
+注意喚起
+インターネット定点観測
+JVN
+脆弱性対策情報
+おすすめ情報
+JPCERT/CC Eyes「AIエージェントを用いた.NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」
+JPCERT/CC Eyes「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」
+JPCERT/CC Eyes「攻撃者によるAIリソースの悪用」
+JPCERT/CC Eyes「2026年に観測した攻撃グループKimsukyによる攻撃活動」
+JPCERT/CC Eyes「cjdnsを悪用したバックドア「CJDoor」」
+侵入型ランサムウェア攻撃を受けたら読むFAQ

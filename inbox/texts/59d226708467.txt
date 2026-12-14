@@ -1,0 +1,139 @@
+URL: https://ransomware.socradar.io/victims/camellia-line-ferry-and-roro-operations-n0n-f1a74cce
+
+Camellia Line (ferry and RoRo operations) Ransomware Attack by N0N | RansomwareRadar
+Get free access to more tools from SOCRadar
+Access Now 
+Close
+Get free access to more tools from SOCRadar
+Access Now 
+Collapse
+Access Now
+Latest Research on
+INC and The Gentlemen Ransomware: Exposed AI Infrastructure
+Read the Research
+Camellia Line (ferry and RoRo operations)
+ Ransomware Attack
+camellia-line.co.jp
+Ransomed
+Discovered
+Oct 12, 2026
+UTC
+N0N
+Group
+Japan
+Country
+About this victim
+Company
+Ferry and RoRo shipping operations in Japan.
+Threat Notes
+•
+NOT PAID — EXPOSED: files publish 2026-10-19 13:27 UTC
+Additional Notes
+•
+Freight settlement and payment records
+Overview
+View group profile
+Domain
+camellia-line.co.jp
+Industry
+Transportation
+Country
+Japan
+Discovered
+2 months ago
+Attack date
+Oct 12, 2026
+Confidence
+100%
+Severity
+Medium
+Status
+Claimed
+Threat group
+N0N
+Total victims
+332
+First seen
+Sep 2026
+Last seen
+Dec 2026
+Group status
+active
+Impact score
+102
+Threat level
+6.4
+/10
+Aggressiveness
+10
+/10
+Lethality
+n/a
+Criticality
+2.1
+/10
+Status breakdown
+Data Leaked
+0.9
+%
+3
+Negotiating
+0.3
+%
+1
+Claimed
+this victim
+98.8
+%
+328
+Targeted sectors
+Retail & E-Commerce
+Financial Services
+Healthcare
+Technology
+Transportation
+Manufacturing
+Professional Services
+Other
+Hospitality
+Energy & Utilities
+Education
+Government & Defense
+Victim's position within group
+Industry
+Transportation
+ Known target sector
+Country
+Japan
+ Frequently targeted country
+Other victims
+View all (
+332
+)
+Same group · 
+N0N
+Better Properties Eastside
+United States
+Data Leaked
+Arup Group Ltd
+United Kingdom
+Claimed
+Unilever
+United Kingdom
+Claimed
+Experian
+United Kingdom
+Claimed
+Wolseley UK
+United Kingdom
+Claimed
+Wickes
+United Kingdom
+Claimed
+Group activity
+Monthly attacks · 
+N0N
+332
+total · avg 
+83
+/mo
