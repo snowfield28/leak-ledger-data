@@ -1,0 +1,66 @@
+URL: https://www.ncsc.gov.ie/pdfs/2612100352_CVE-2026-105519.pdf
+
+NCSC Advisory
+Vulnerability in Microsoft Internet
+Information Services (IIS)
+CVE-2026-105519
+10th December 2026
+STATUS: TLP:CLEAR
+Recipients can spread this to the world, there is no limit on disclosure. Sources
+may use TLP:CLEAR when information carries minimal or no foreseeable risk of
+misuse, in accordance with applicable rules and procedures for public release.
+Subject to standard copyright rules, TLP:CLEAR information may be shared
+without restriction.
+For more information on the Traffic Light Protocol, see https://www.first.org/tlp/.
+Please treat this document in accordance with the TLP assigned.
+Tom Johnson House, Beggar’s Bush, Dublin 4, Ireland, D04 K7X4
+T +353 (0)1 678 2333 E info@ncsc.gov.ie
+ncsc.gov.ie
+TLP: CLEAR
+TLP: CLEAR
+1 https://www.first.org/cvss/
+CVE-2026-105519
+Published: 10th December 2026
+CVSS Score1: 8.1
+Products Affected
+Product Version
+Windows 10 Version 1607 View affected versions
+Windows 10 Version 1809
+Windows 10 Version 21H2
+Windows 10 Version 22H2
+Windows 11 Version 24H2
+Windows 11 Version 25H2
+Windows 11 version 26H1
+Windows 11 Version 26H2
+Windows Server 2016
+Windows Server 2016 (Server Core
+installation)
+Windows Server 2019
+Windows Server 2019 (Server Core
+installation)
+Windows Server 2022
+Windows Server 2025
+Windows Server 2025 (Server Core
+installation)
+Impact
+Improper resolution of path equivalence in Microsoft Internet Information Services
+allows an unauthorized attacker to execute code over a network.
+Tom Johnson House, Beggar’s Bush, Dublin 4, Ireland, D04 K7X4
+T +353 (0)1 678 2333 E info@ncsc.gov.ie
+ncsc.gov.ie
+TLP: CLEAR
+TLP: CLEAR
+2 https://cwe.mitre.org/
+3 https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+Common Weakness Enumeration2: CWE-41: Improper Resolution of Path
+Equivalence
+CISA Known Exploited Vulnerability3: Yes
+Recommendations
+The NCSC strongly recommends installing updates for vulnerable systems with the
+highest priority, after thorough testing. Affected organisations should review the latest
+release notes and install the relevant updates from Microsoft.
+· https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519
+· https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-
+2026-105519
+· https://nvd.nist.gov/vuln/detail/CVE-2026-105519
+· https://www.cve.org/CVERecord?id=CVE-2026-105519

@@ -1,0 +1,55 @@
+URL: https://www.cyber-records.co.jp/news/announcement20261211/
+
+弊社従業員のChatworkアカウントへの不正アクセスに関する調査結果のお知らせ | ニュース | 株式会社サイバーレコード
+ News 
+2026年12月2日にお知らせした、弊社従業員のChatworkアカウントへの不正アクセスについて、
+外部の専門調査会社による調査を行っていたところ、調査結果を受領したのでお知らせいたします。
+寄附者の皆様、自治体の皆様、関係者の皆様に、多大なるご心配とご迷惑をおかけしておりますことを、深くお詫び申し上げます。
+1.調査の結果
+外部の専門調査会社が、弊社の情報が外部に流出していないかの調査を行いました。
+その結果、寄附者の情報といった個人情報等が、ダークウェブ上のリークサイト、ハッカーフォーラム、
+攻撃者が公開している漏えい情報等において、弊社認証情報と紐づく形で漏洩していることは確認されませんでした。
+現時点で、情報が悪用された事実も確認されておりません。
+2.対象となる情報について
+不正アクセスを受けたアカウントが閲覧できたチャットの内容と添付ファイルは、
+2026年11月17日17時19分頃から11月18日12時36分までの間、第三者が閲覧できる状態にありました。
+3.皆様へのお願い
+弊社や自治体を名乗る不審な電話、メール、SMS、郵便物にご注意ください。
+・弊社から、お電話やメールで、口座の情報、クレジットカードの情報、パスワードをお尋ねすることはございません。
+・心当たりのないメッセージに記載されたURLは開かず、IDやパスワードを入力なさらないようお願いいたします。
+・不審な連絡を受けた場合は、下記の窓口までお知らせください。
+4.お問い合わせ窓口
+株式会社サイバーレコード
+メール：inquiry@cyber-records.co.jp
+一覧に戻る
+Manage Consent
+当社トラフィックの解析のためにCookieを使用します。取り扱いの詳細は、
+プライバシーポリシー
+をご覧ください。
+Functional
+Functional
+ Always active 
+The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.
+Preferences
+Preferences
+The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.
+Statistics
+Statistics
+The technical storage or access that is used exclusively for statistical purposes.
+The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.
+Marketing
+Marketing
+The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.
+Manage options
+Manage services
+Manage {vendor_count} vendors
+Read more about these purposes
+同意する
+同意しない
+詳細設定
+保存
+詳細設定
+{title}
+{title}
+{title}
+Manage consent
