@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9412,6 +9412,54 @@
    ],
    "ind": "通信・IT",
    "pendingReason": "自動取得不可（WebFetch が取得を許可せず本文未確認）。manual/ に公式文面を貼れば反映できる。公式: https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf"
+  },
+  {
+   "id": "kose-decorte-pbc-2612",
+   "co": "株式会社コーセー（DECORTÉ Personal Beauty Concierge）",
+   "date": "2026-12-15",
+   "announced": "2026-12-15",
+   "occurred": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "c",
+   "items": [
+    "mail"
+   ],
+   "itemsText": "メールアドレスなどの登録情報、肌解析画像、肌解析結果（件数表は取得本文に含まれず）",
+   "who": [
+    "cust"
+   ],
+   "sum": "オンラインカウンセリングサービスへの不正アクセスで登録情報と肌解析画像等が漏えい。12月9日にサービス停止。",
+   "status": "ongoing",
+   "statusText": "第一報（12/15）。",
+   "resp": "サービス停止、個人情報保護委員会・警察へ報告。",
+   "official": [
+    [
+     "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（2026/12/15）",
+     "https://koseholdings.co.jp/ja/kose/urgent/10373/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/kose-decorte-pbc-data-breach-5752-skin-images-202612/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "公式本文は読めたが件数表（メールアドレス・肌解析画像の件数）が取得本文に含まれず、報道の5,752件・2,958人を公式で確認できない。manual/に件数表を含む公式文面を貼れば反映できる",
+   "contact": {
+    "tels": [
+     {
+      "tel": "0120-526-776",
+      "hours": "平日9〜17時"
+     }
+    ],
+    "src": "https://koseholdings.co.jp/ja/kose/urgent/10373/"
+   }
   }
  ]
 }

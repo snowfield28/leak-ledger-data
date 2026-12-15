@@ -1,44 +1,6 @@
 {
  "items": [
   {
-   "article_url": "https://rocket-boys.co.jp/security-measures-lab/crossplus-ec-cyberattack-data-breach-89040-20261215/",
-   "title": "クロスプラスのECサイトにサイバー攻撃、89,040名の個人情報漏洩の恐れ 脆弱性悪用で顧客アカウントにも不正ログイン",
-   "source": "セキュリティ対策Lab 情報漏えい",
-   "found": "2026-12-15",
-   "article_text_file": "inbox/texts/26176ccbcade.txt",
-   "official": [
-    {
-     "url": "https://www.crossplus.co.jp/wp/wp-content/uploads/2026/12/%E5%BD%93%E7%A4%BEEC%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
-     "status": "ok",
-     "chars": 2518,
-     "text_file": "inbox/texts/52b7cc40092b.txt"
-    },
-    {
-     "url": "https://www.crossplus.co.jp/ir/",
-     "status": "ok",
-     "chars": 1306,
-     "text_file": "inbox/texts/c5928db7afe9.txt"
-    },
-    {
-     "url": "https://www.crossplus.jp/Form/Inquiry/InquiryInput.aspx",
-     "status": "error:http403",
-     "chars": 0
-    },
-    {
-     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html",
-     "status": "ok",
-     "chars": 9901,
-     "text_file": "inbox/texts/e413944d34e5.txt"
-    },
-    {
-     "url": "https://developers.cloudflare.com/fundamentals/security/protect-your-origin-server/",
-     "status": "ok",
-     "chars": 8359,
-     "text_file": "inbox/texts/8d8e3b102e1a.txt"
-    }
-   ]
-  },
-  {
    "article_url": "https://rocket-boys.co.jp/security-measures-lab/inet-ss-system-cyberattack-nemesiis-cve-2026-142748-14companies-202612/",
    "title": "アイネットにサイバー攻撃、ガソリンスタンド向けシステムに不正アクセス.NET Frameworkの脆弱性「NemesIIS（CVE-2026-142748）」とIISの脆弱性「CVE-2026-105519」を悪用",
    "source": "セキュリティ対策Lab 情報漏えい",
@@ -78,45 +40,6 @@
    ]
   },
   {
-   "article_url": "https://rocket-boys.co.jp/security-measures-lab/golfdo-online-shop-data-breach-29750-20261215/",
-   "title": "ゴルフ・ドゥのオンラインショップにサイバー攻撃、29,750人の個人情報が漏洩 問い合わせ機能の脆弱性を悪用、パスワード再設定メールで発覚",
-   "source": "セキュリティ対策Lab 情報漏えい",
-   "found": "2026-12-15",
-   "article_text_file": "inbox/texts/0418b05bc2d0.txt",
-   "official": [
-    {
-     "url": "https://monex-open-disclose.ifis.co.jp/711/140120261215597326.pdf",
-     "status": "ok",
-     "chars": 1621,
-     "text_file": "inbox/texts/98bf903dfcf6.txt"
-    },
-    {
-     "url": "https://www.golfdo.co.jp/_file/ja/article/827/pdf/0/",
-     "status": "ok",
-     "chars": 1621,
-     "text_file": "inbox/texts/1affce38bf49.txt"
-    },
-    {
-     "url": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
-     "status": "ok",
-     "chars": 5521,
-     "text_file": "inbox/texts/c484f44808e5.txt"
-    },
-    {
-     "url": "https://koseholdings.co.jp/ja/kose/news/10379/",
-     "status": "ok",
-     "chars": 2913,
-     "text_file": "inbox/texts/2061adc8d5be.txt"
-    },
-    {
-     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html",
-     "status": "ok",
-     "chars": 9901,
-     "text_file": "inbox/texts/e413944d34e5.txt"
-    }
-   ]
-  },
-  {
    "article_url": "https://rocket-boys.co.jp/security-measures-lab/meitetsu-kanko-cyberattack-data-breach-4000000-20261215/",
    "title": "名鉄観光サービスにサイバー攻撃、最大約400万件の情報を調査-パスポート番号など個人情報漏洩の恐れ、Web予約を停止",
    "source": "セキュリティ対策Lab 情報漏えい",
@@ -149,121 +72,6 @@
      "status": "thin",
      "chars": 38,
      "text_file": "inbox/texts/36d77daa127a.txt"
-    }
-   ]
-  },
-  {
-   "article_url": "https://rocket-boys.co.jp/security-measures-lab/mori-hospitality-ark-hills-club-data-breach-1200-202612/",
-   "title": "森ビルホスピタリティの「アークヒルズクラブ」にサイバー攻撃、最大1,200名のパスワードや会員情報が漏洩した可能性",
-   "source": "セキュリティ対策Lab 情報漏えい",
-   "found": "2026-12-15",
-   "article_text_file": "inbox/texts/05501f3f7257.txt",
-   "official": [
-    {
-     "url": "https://www.mori-hospitality.com/ja/InfoAppendItems/file_preview/41/20261201",
-     "status": "ok",
-     "chars": 952,
-     "text_file": "inbox/texts/994d6daae006.txt"
-    },
-    {
-     "url": "https://www.mori-hospitality.com/",
-     "status": "ok",
-     "chars": 1320,
-     "text_file": "inbox/texts/55978b115b79.txt"
-    },
-    {
-     "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
-     "status": "ok",
-     "chars": 4461,
-     "text_file": "inbox/texts/e71d665e96a6.txt"
-    },
-    {
-     "url": "https://www.npa.go.jp/bureau/safetylife/roueitaisaku.html",
-     "status": "ok",
-     "chars": 1944,
-     "text_file": "inbox/texts/b211a5864e18.txt"
-    },
-    {
-     "url": "https://www.npa.go.jp/bureau/cyber/soudan.html",
-     "status": "ok",
-     "chars": 2442,
-     "text_file": "inbox/texts/0836575086fa.txt"
-    }
-   ]
-  },
-  {
-   "article_url": "https://rocket-boys.co.jp/security-measures-lab/himaraya-app-iridge-data-breach-1542-third-incident-2026/",
-   "title": "ヒマラヤに相次ぐサイバー攻撃被害、アプリから1,542人の個人情報漏洩 12日間で3件の情報漏洩を公表",
-   "source": "セキュリティ対策Lab 情報漏えい",
-   "found": "2026-12-15",
-   "article_text_file": "inbox/texts/8be2775f8bd5.txt",
-   "official": [
-    {
-     "url": "https://www.hmry.jp/news/news-5283/",
-     "status": "ok",
-     "chars": 1319,
-     "text_file": "inbox/texts/5e8a1c82e1ca.txt"
-    },
-    {
-     "url": "https://www.hmry.jp/news/news-5275/",
-     "status": "ok",
-     "chars": 1317,
-     "text_file": "inbox/texts/894dbacb5d97.txt"
-    },
-    {
-     "url": "https://www.hmry.jp/news/news-5256/",
-     "status": "ok",
-     "chars": 1180,
-     "text_file": "inbox/texts/32d1a01df24e.txt"
-    },
-    {
-     "url": "https://www.hmry.jp/profile/",
-     "status": "ok",
-     "chars": 809,
-     "text_file": "inbox/texts/869074583f19.txt"
-    },
-    {
-     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
-     "status": "robots",
-     "chars": 0
-    }
-   ]
-  },
-  {
-   "article_url": "https://rocket-boys.co.jp/security-measures-lab/nagano-mirai-hakken-unauthorized-access-data-breach-202612/",
-   "title": "長野市「みらいハッ！ケン」にサイバー攻撃、約17万件の予約情報や約1万3,000件の精算情報に不正アクセス 事業者の口座情報やハッシュ化パスワードも対象",
-   "source": "セキュリティ対策Lab 情報漏えい",
-   "found": "2026-12-15",
-   "article_text_file": "inbox/texts/308482aa577f.txt",
-   "official": [
-    {
-     "url": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf",
-     "status": "ok",
-     "chars": 1155,
-     "text_file": "inbox/texts/6670393a14ab.txt"
-    },
-    {
-     "url": "https://www.city.nagano.nagano.jp/n115500/news/p000006.html",
-     "status": "ok",
-     "chars": 592,
-     "text_file": "inbox/texts/fd1b82b5ecd3.txt"
-    },
-    {
-     "url": "https://cfc.or.jp/archives/45130",
-     "status": "ok",
-     "chars": 956,
-     "text_file": "inbox/texts/bac7757ff2a2.txt"
-    },
-    {
-     "url": "https://www.city.nagano.nagano.jp/n115500/contents/p006162.html",
-     "status": "ok",
-     "chars": 5590,
-     "text_file": "inbox/texts/aef9d7072238.txt"
-    },
-    {
-     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
-     "status": "robots",
-     "chars": 0
     }
    ]
   },
@@ -341,45 +149,6 @@
      "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
      "status": "robots",
      "chars": 0
-    }
-   ]
-  },
-  {
-   "article_url": "https://rocket-boys.co.jp/security-measures-lab/kose-decorte-pbc-data-breach-5752-skin-images-202612/",
-   "title": "コーセーでサイバー攻撃被害が相次ぐ、コスメデコルテでメールアドレス5,752件・2,958人の肌解析画像が漏洩 約1か月で3件目の情報漏洩",
-   "source": "セキュリティ対策Lab 情報漏えい",
-   "found": "2026-12-15",
-   "article_text_file": "inbox/texts/72b4895ffe3b.txt",
-   "official": [
-    {
-     "url": "https://koseholdings.co.jp/ja/kose/urgent/10373/",
-     "status": "ok",
-     "chars": 2647,
-     "text_file": "inbox/texts/3658a1c1032e.txt"
-    },
-    {
-     "url": "https://www.decorte.com/",
-     "status": "ok",
-     "chars": 6199,
-     "text_file": "inbox/texts/3f89e2e9b820.txt"
-    },
-    {
-     "url": "https://koseholdings.co.jp/ja/kose/urgent/10275/",
-     "status": "ok",
-     "chars": 2928,
-     "text_file": "inbox/texts/4127bf0c2377.txt"
-    },
-    {
-     "url": "https://koseholdings.co.jp/ja/kose/urgent/10304/",
-     "status": "ok",
-     "chars": 2056,
-     "text_file": "inbox/texts/14f8348c093f.txt"
-    },
-    {
-     "url": "https://www.decorte.com/site/t/t20261211/",
-     "status": "ok",
-     "chars": 1806,
-     "text_file": "inbox/texts/eac4007180b4.txt"
     }
    ]
   },
