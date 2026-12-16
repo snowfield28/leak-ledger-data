@@ -1158,6 +1158,76 @@
     "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261214595770/140120261214595770.pdf"
    ],
    "checked": "2026-12-15"
+  },
+  {
+   "id": "nasva-net-2612",
+   "co": "独立行政法人自動車事故対策機構（ナスバネット）",
+   "date": "2026-12-14",
+   "reason": "公式発表で漏えいは確認されていないと明記。",
+   "official": [
+    "https://www.nasva.go.jp/gaiyou/pdf/2026/20261214_1.pdf"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "dinfo-access-2612",
+   "co": "株式会社電算インフォメーション",
+   "date": "2026-12-14",
+   "reason": "公式発表で情報が流出した痕跡はないと記載。",
+   "official": [
+    "https://www.d-info.co.jp/news/1715"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "tohan-ehon-2612",
+   "co": "株式会社トーハン（e-hon）",
+   "date": "2026-12-15",
+   "reason": "公式発表に漏えいの記載がない（サイトの一時停止）。",
+   "official": [
+    "https://www.tohan.jp/news/20261215_20085/"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "coop-kobe-app-2612",
+   "co": "生活協同組合コープこうべ",
+   "date": "2026-12-15",
+   "reason": "公式発表でパスワード流出や不正利用は確認されず、漏えいの可能性の記載もない。",
+   "official": [
+    "https://www.kobe.coop.or.jp/news/detail.php?id=149902"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "ccnet-app-2612",
+   "co": "株式会社CCNet",
+   "date": "2026-12-14",
+   "reason": "公式発表に漏えいの記載がない。",
+   "official": [
+    "https://www.ccnw.co.jp/news/043795.html"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "next-ssi-2612",
+   "co": "Next少額短期保険株式会社",
+   "date": "2026-12-14",
+   "reason": "公式発表に漏えいの記載がない。",
+   "official": [
+    "https://www.next-ssi.co.jp/news/n20261214.pdf"
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "hiratsuka-starlightpoint-2612",
+   "co": "神奈川県平塚市（ひらつか☆スターライトポイント）",
+   "date": "2026-12-15",
+   "reason": "公式発表で流出は確認されていないと記載。",
+   "official": [
+    "https://www.city.hiratsuka.kanagawa.jp/sangyo/page33_00078.html"
+   ],
+   "checked": "2026-12-17"
   }
  ]
 }

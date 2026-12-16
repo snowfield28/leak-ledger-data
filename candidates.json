@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -8890,38 +8890,6 @@
    "pendingReason": "公式の第1報は個人情報への影響を確認中とするのみ。続報待ち。"
   },
   {
-   "id": "logic-carewing-2612",
-   "co": "ロジック（介護向け「Care-wing」）",
-   "date": "2026-12-02",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "sum": "二次情報によると、利用者の氏名、生年月日、住所などが漏えいし、人数は調査中。",
-   "status": "ongoing",
-   "statusText": "続報待ち。",
-   "resp": "",
-   "official": [
-    [
-     "お知らせ（本文未確認）（2026/12/2）",
-     "https://logic-is.co.jp/news/detail/441/"
-    ]
-   ],
-   "src": [
-    [
-     "incident-radar",
-     "https://incident-radar.com/incident/logic-care-wing/"
-    ]
-   ],
-   "ind": "通信・IT",
-   "pendingReason": "自動取得不可。manual/ に公式文面を貼れば反映できる。公式: https://logic-is.co.jp/news/detail/441/ 。date は二次情報による。"
-  },
-  {
    "id": "chunichi-oshietenavi-2612",
    "co": "中日新聞社（「中日教えてナビ」）",
    "date": "2026-12-04",
@@ -9049,39 +9017,6 @@
    "pendingReason": "自動取得不可（公式ページが接続タイムアウト、別経路でも開けない）。個人情報を含むかも未確認（現地報道には顧客データは安全とするものがある）。date は報道の収集日。manual/ に公式文面を貼れば反映できる。公式: https://newsroom.toyota.co.id/en/news/pengungkapan-data-operasional-perusahaan-tanpa-izin"
   },
   {
-   "id": "tokyu-ps-billing-2612",
-   "co": "東急パワーサプライ株式会社（料金システム）",
-   "date": "2026-12-09",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道で伝えられた事案。公式発表の本文を確認できていない。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "不正アクセスに関するお知らせ（2026/12/9）",
-     "https://www.tokyu-ps.co.jp/home/denkigas/information/2026/12091500/"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/tokyu-power-supply-billing-system-unauthorized-access-20261209/"
-    ]
-   ],
-   "ind": "エネルギー",
-   "pendingReason": "公式発表は読めたが、お客さま情報への影響の有無を確認中で、漏えいやその可能性の公表はまだない。続報待ち。"
-  },
-  {
    "id": "inter-edu-2612",
    "co": "株式会社インターエデュ・ドットコム（「インターエデュ」「エデュスタ」）",
    "date": "2026-12-10",
@@ -9113,39 +9048,6 @@
    ],
    "ind": "メディア・出版",
    "pendingReason": "公式ページ（取得できた保存コピー）は漏えいを認めるが、件数と項目の記載がなく、報道の最大119,561件を照合できない。manual/ に件数・項目を含む公式文面を貼れば反映できる。公式: https://corporate.inter-edu.com/info/18481/"
-  },
-  {
-   "id": "aobagasou-gazaihanbai-2612",
-   "co": "株式会社ユニグラフィック 青葉画荘（通販サイト「画材販売jp」）",
-   "date": "2026-12-09",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "会員情報・注文情報（項目は公表資料で要確認）",
-   "notIncl": "",
-   "sum": "12月9日にECサイトのサーバーが不正アクセスを受けたと判明し、会員情報・注文情報が流出した可能性。サービス一時停止中。",
-   "status": "ongoing",
-   "statusText": "第一報。調査継続中。",
-   "resp": "サイトをメンテナンス画面へ切替、サーバーを遮断・保全。",
-   "official": [
-    [
-     "不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第一報）",
-     "https://www.aobagasou.com/post/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A0%B1%EF%BC%89"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/aobagasou-gazaihanbai-cyberattack-data-breach-20261209/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "公式ページに公表日の記載がなく、第一報の日付を確認できていない（date は判明日）。公式文面を manual/ に貼れば反映できる。"
   },
   {
    "id": "tv-asahi-internal-2612",
@@ -9460,6 +9362,282 @@
     ],
     "src": "https://koseholdings.co.jp/ja/kose/urgent/10373/"
    }
+  },
+  {
+   "id": "towerrecords-online-2611",
+   "co": "タワーレコード株式会社（タワーレコード オンライン）",
+   "date": "2026-11-21",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中（報道ではログイン情報約1,021万件など）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "報道によると、通販サイトへの不正アクセスでログイン情報や会員情報が漏えいした可能性がある。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "お知らせ（本文未確認）",
+     "https://tower.jp/information"
+    ]
+   ],
+   "src": [
+    [
+     "ScanNetSecurity",
+     "https://scan.netsecurity.ne.jp/article/2026/12/16/57070.html"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "公式ページが403で取得できず。自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。 date は報道による。"
+  },
+  {
+   "id": "densan-miyazaki-2612",
+   "co": "株式会社デンサン（宮崎市）",
+   "date": "2026-12-14",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中（報道では約35万件）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "報道によると、サイバー攻撃で顧客の個人情報を含む情報が漏えいした。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "公表資料で要確認",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/densan-miyazaki-cyberattack-data-breach-350000/"
+    ],
+    [
+     "MRT",
+     "https://newsdig.tbs.co.jp/articles/mrt/3156145"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "公式発表のURLを特定できていない。公式文面を manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "libero-rakunavi-2612",
+   "co": "株式会社リベロ（社宅ラクっとNAVI）",
+   "date": "2026-12-14",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 4558,
+   "label": "4,558名（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "報道によると、不正アクセスで4,558名の個人情報の漏えいが確認された。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "適時開示（本文未確認）（2026/12/14）",
+     "https://ssl4.eir-parts.net/doc/9245/tdnet/2929317/00.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/livero-syataku-rakutto-navi-data-breach-4558-2026/"
+    ]
+   ],
+   "ind": "建設・不動産",
+   "pendingReason": "自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "inet-ss-system-2612",
+   "co": "株式会社アイネット（サービスステーション向け情報系システム）",
+   "date": "2026-12-15",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "報道によると、システムへの不正アクセスがあり、14社に連絡した。被害は確認されていないという。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "公表資料で要確認",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/inet-ss-system-cyberattack-nemesiis-cve-2026-142748-14companies-202612/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "公式発表のURLを特定できていない。公式文面を manual/ に貼れば反映できる。漏えいの可能性の記載があるかも未確認。"
+  },
+  {
+   "id": "orico-autolease-2612",
+   "co": "オリコオートリース株式会社",
+   "date": "2026-12-15",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "報道によると、不正アクセスを受けてリース料計算システムを停止し、漏えいの有無を調査している。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "公表資料で要確認",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/orico-auto-leasing-unauthorized-access-2026/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "公式発表のURLを特定できていない。公式文面を manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "ntv-system-2612",
+   "co": "日本テレビ放送網株式会社（業務システム）",
+   "date": "2026-12-15",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 52,
+   "label": "52人（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "報道によると、業務システムへの不正アクセスで利用者52人の個人情報が漏えいした。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "公表資料で要確認",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nippon-tv-business-system-cyberattack-data-breach-52-20261214/"
+    ],
+    [
+     "livedoor",
+     "https://news.livedoor.com/article/detail/33057867/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "公式発表のURLを特定できていない。公式文面を manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "recruit-jalan-kankou-2612",
+   "co": "株式会社リクルート（じゃらん観光ガイド）",
+   "date": "2026-12-15",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 357,
+   "label": "最大357人（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、不正アクセスで旅行記を作成した会員の情報が漏えいした可能性がある。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "公表資料で要確認",
+   "official": [
+    [
+     "お知らせ（本文未確認）（2026/12/15）",
+     "https://recruit-help.jp/jln/s/article/100004266"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/recruit-jalan-kanko-guide-travel-journal-357-2026/"
+    ],
+    [
+     "トラベル Watch系（traicy）",
+     "https://www.traicy.com/posts/20261215396676/"
+    ]
+   ],
+   "ind": "生活サービス・レジャー",
+   "pendingReason": "自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "shunan-ifilter-2612",
+   "co": "山口県周南市（「i-FILTER@Cloud」／提供元 デジタルアーツ）",
+   "date": "2026-12-15",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、フィルタリングサービス提供元への不正アクセスで児童生徒の情報が漏えいした可能性がある。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を確認できていない。",
+   "resp": "公表資料で要確認",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/digital-arts-investigation-addendum-20261216/"
+    ]
+   ],
+   "ind": "公共機関",
+   "pendingReason": "公式発表のURLを特定できていない。公式文面を manual/ に貼れば反映できる。"
   }
  ]
 }
