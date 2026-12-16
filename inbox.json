@@ -1273,24 +1273,1452 @@
      "text_file": "inbox/texts/b77453ec9305.txt"
     }
    ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/felica-pocket-marketing-municipal-apps-unauthorized-access/",
+   "title": "フェリカポケットマーケティングの自治体向けアプリに不正アクセス 札幌市で最大772人の登録情報、八王子市で加盟店3店舗の口座情報が閲覧された恐れ",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/21579089d293.txt",
+   "official": [
+    {
+     "url": "https://felicapocketmk.co.jp/news/suspend/",
+     "status": "ok",
+     "chars": 1103,
+     "text_file": "inbox/texts/e7fd8fb9c005.txt"
+    },
+    {
+     "url": "https://www.city.sapporo.jp/s020/179340.html",
+     "status": "ok",
+     "chars": 2418,
+     "text_file": "inbox/texts/412f737e5da2.txt"
+    },
+    {
+     "url": "https://www.city.hachioji.tokyo.jp/tantoumadoguchi/002/001/p038655.html",
+     "status": "ok",
+     "chars": 2219,
+     "text_file": "inbox/texts/ea809c5d8674.txt"
+    },
+    {
+     "url": "https://www.city.hiratsuka.kanagawa.jp/sangyo/page33_00078.html",
+     "status": "ok",
+     "chars": 5324,
+     "text_file": "inbox/texts/c3a7450fe4fa.txt"
+    },
+    {
+     "url": "https://felicapocketmk.co.jp/case/%E3%81%B2%E3%82%89%E3%81%A4%E3%81%8B%E2%98%86%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88/",
+     "status": "ok",
+     "chars": 1625,
+     "text_file": "inbox/texts/8dae67860ade.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/kurashi-labo-shipping-data-breach-164519-202612/",
+   "title": "くらしラボ、商品発送委託先が使う倉庫管理システムへのサイバー攻撃で16万4,519件の個人情報漏洩の恐れ",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/ae19b4abf92a.txt",
+   "official": [
+    {
+     "url": "https://kurashi-labo.jp/shop/information/261210_01",
+     "status": "ok",
+     "chars": 1902,
+     "text_file": "inbox/texts/541ec8094f77.txt"
+    },
+    {
+     "url": "https://kurashi-labo.jp/shop/information/261118_01",
+     "status": "ok",
+     "chars": 1626,
+     "text_file": "inbox/texts/81389f38c10c.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://mastodon.social/@securityLab_jp",
+     "status": "thin",
+     "chars": 63,
+     "text_file": "inbox/texts/3bc62ca4b423.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/tohan-e-hon-possible-unauthorized-access-20261215/",
+   "title": "トーハン「e-hon」、不正アクセスの可能性でサイトを一時停止 確認メールが届いた注文は通常どおり処理",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/5a6cb44e39f7.txt",
+   "official": [
+    {
+     "url": "https://www.tohan.jp/news/20261215_20085/",
+     "status": "ok",
+     "chars": 717,
+     "text_file": "inbox/texts/9e6b828b8c54.txt"
+    },
+    {
+     "url": "https://www.e-hon.ne.jp/",
+     "status": "error:http403",
+     "chars": 0
+    },
+    {
+     "url": "https://www.tohan.jp/news_year/2026/",
+     "status": "ok",
+     "chars": 1528,
+     "text_file": "inbox/texts/5dfd142bc714.txt"
+    },
+    {
+     "url": "https://www2.e-hon.ne.jp/form2/pub/fm/inquiry",
+     "status": "ok",
+     "chars": 2168,
+     "text_file": "inbox/texts/76655156d7f1.txt"
+    },
+    {
+     "url": "https://www.e-hon.ne.jp/Sorry.html",
+     "status": "error:http403",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/jera-power-plant-task-app-data-breach-395-202612/",
+   "title": "JERAの発電所員向けタスク管理アプリに不正アクセス、社員・取引先の個人情報395件が流出 発電所の運転や電力供給に影響なし",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/152f2fab3107.txt",
+   "official": [
+    {
+     "url": "https://www.jera.co.jp/news/notice/20261216_2634",
+     "status": "ok",
+     "chars": 606,
+     "text_file": "inbox/texts/e2fa01a8afcd.txt"
+    },
+    {
+     "url": "https://www.jera.co.jp/news/notice/20261209_2629",
+     "status": "ok",
+     "chars": 824,
+     "text_file": "inbox/texts/beee08ffb873.txt"
+    },
+    {
+     "url": "https://www.jera.co.jp/news/notice/20261129_2615",
+     "status": "ok",
+     "chars": 441,
+     "text_file": "inbox/texts/d8ce87c39c0e.txt"
+    },
+    {
+     "url": "https://www.jera.co.jp/corporate/about/com_outline",
+     "status": "ok",
+     "chars": 652,
+     "text_file": "inbox/texts/7d0eda1e384f.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/mk-taxi-airport-charter-unauthorized-access-202612/",
+   "title": "MKタクシーの受注システムに不正アクセス、空港定額・貸切のWeb予約やキャンセルに影響 顧客情報が漏洩した恐れ",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/7525a054382d.txt",
+   "official": [
+    {
+     "url": "https://www.mk-group.co.jp/about/news/261216system-outage",
+     "status": "ok",
+     "chars": 569,
+     "text_file": "inbox/texts/a40b9c236d81.txt"
+    },
+    {
+     "url": "https://www.mk-group.co.jp/about/news/261216maintenance_east",
+     "status": "ok",
+     "chars": 458,
+     "text_file": "inbox/texts/0c5fb2d0c390.txt"
+    },
+    {
+     "url": "https://www.mk-group.co.jp/about/news/261216maintenance_west",
+     "status": "ok",
+     "chars": 431,
+     "text_file": "inbox/texts/8100ec959ed6.txt"
+    },
+    {
+     "url": "https://www.mk-group.co.jp/kyoto/inquiries/",
+     "status": "ok",
+     "chars": 2164,
+     "text_file": "inbox/texts/5aa2abbf542b.txt"
+    },
+    {
+     "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+     "status": "ok",
+     "chars": 4461,
+     "text_file": "inbox/texts/e71d665e96a6.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/nhn-techorus-mmds-data-breach-fourth-report-2026/",
+   "title": "NHNテコラスのメール配信サービス「MMDS」、全34社が利用するリレーサーバーが侵害される 一部顧客の環境からデータ持ち出しを確認",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/0cba16c5b717.txt",
+   "official": [
+    {
+     "url": "https://www.pref.aichi.jp/press-release/aichiday20261215.html",
+     "status": "ok",
+     "chars": 1866,
+     "text_file": "inbox/texts/9d96a09a1c8a.txt"
+    },
+    {
+     "url": "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105--%E7%AC%AC4%E5%A0%B1-MMDS-%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+     "status": "error:http403",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://mastodon.social/@securityLab_jp",
+     "status": "thin",
+     "chars": 63,
+     "text_file": "inbox/texts/3bc62ca4b423.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/coop-kobe-app-unauthorized-access-202612/",
+   "title": "コープこうべに不正アクセス、公式アプリの新規登録や口コミ機能などを一時停止 電子マネー・ポイントの不正利用は未確認",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/f41ac2ef2087.txt",
+   "official": [
+    {
+     "url": "https://www.kobe.coop.or.jp/news/detail.php?id=149902",
+     "status": "ok",
+     "chars": 1085,
+     "text_file": "inbox/texts/30c809ffbf36.txt"
+    },
+    {
+     "url": "https://help.coop-kobe.net/%E3%82%B3%E3%83%BC%E3%83%97%E3%81%93%E3%81%86%E3%81%B9%E3%83%8D%E3%83%83%E3%83%88%E3%83%BB%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E5%88%A9%E7%94%A8%E7%99%BB%E9%8C%B2%E3%81%AE%E6%96%B9%E6%B3%95%EF%BC%88%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E3%83%BB%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%EF%BC%89-69f31387e647fa6f9bff7e9e",
+     "status": "ok",
+     "chars": 1206,
+     "text_file": "inbox/texts/a168eddd1cbc.txt"
+    },
+    {
+     "url": "https://www.coop-kobe.net/ckapp/tasuketouch/index.html",
+     "status": "ok",
+     "chars": 1803,
+     "text_file": "inbox/texts/34386828e697.txt"
+    },
+    {
+     "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+     "status": "ok",
+     "chars": 4461,
+     "text_file": "inbox/texts/e71d665e96a6.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/aeon-retail-myscue-data-breach-203-202612/",
+   "title": "イオンリテールの介護情報サイト「MySCUE（マイスキュー）」に不正アクセス、個人情報漏洩 退会者のiAEON IDや管理者のパスワード再設定用の値も",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/811bdbaef7df.txt",
+   "official": [
+    {
+     "url": "https://mall.myscue.com/client_info/MYSCUE0907/infoimage/20261216R_myscue.pdf",
+     "status": "ok",
+     "chars": 885,
+     "text_file": "inbox/texts/902de4d7e507.txt"
+    },
+    {
+     "url": "https://www.aeonretail.jp/pdf/261120R_1.pdf",
+     "status": "ok",
+     "chars": 2642,
+     "text_file": "inbox/texts/8b812244f9eb.txt"
+    },
+    {
+     "url": "https://mall.myscue.com/topics_detail.html?info_id=263",
+     "status": "ok",
+     "chars": 1306,
+     "text_file": "inbox/texts/87b493423c30.txt"
+    },
+    {
+     "url": "https://myscue.com/",
+     "status": "error:ReadTimeout",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/pizzahut-japan-data-breach-4074382-202612/",
+   "title": "日本ピザハット、不正アクセスで407万4,382件の情報漏洩を確認 カード番号下4桁と有効期限も1万4,570件流出",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/4dbe74d641c8.txt",
+   "official": [
+    {
+     "url": "https://www.pizzahut.jp/faq",
+     "status": "error:ReadTimeout",
+     "chars": 0
+    },
+    {
+     "url": "https://corp.pizzahut.jp/info/5652",
+     "status": "ok",
+     "chars": 1881,
+     "text_file": "inbox/texts/9fb27919efb5.txt"
+    },
+    {
+     "url": "https://corp.pizzahut.jp/info/5540",
+     "status": "ok",
+     "chars": 1324,
+     "text_file": "inbox/texts/2c1d086111ab.txt"
+    },
+    {
+     "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+     "status": "ok",
+     "chars": 4461,
+     "text_file": "inbox/texts/e71d665e96a6.txt"
+    },
+    {
+     "url": "https://www.j-credit.or.jp/customer/5countermeasures-creditcard_fraud/creditcard-usage-details_confirm/In_addition_to_checking_usage-details.html",
+     "status": "ok",
+     "chars": 2931,
+     "text_file": "inbox/texts/daec07748ccb.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/next-ssi-unauthorized-access-suspected-server-shutdown-20261/",
+   "title": "Next少額短期保険、不正アクセスの可能性で全サーバーを停止 保険申込や契約者向けマイページに影響",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/ce8250cfcacc.txt",
+   "official": [
+    {
+     "url": "https://www.next-ssi.co.jp/news/n20261214.pdf",
+     "status": "ok",
+     "chars": 757,
+     "text_file": "inbox/texts/3ee1d8a3267f.txt"
+    },
+    {
+     "url": "https://www.next-ssi.co.jp/news/n20261212.pdf",
+     "status": "ok",
+     "chars": 358,
+     "text_file": "inbox/texts/bd70f2394977.txt"
+    },
+    {
+     "url": "https://www.next-ssi.co.jp/news/n20261211_2.pdf",
+     "status": "ok",
+     "chars": 504,
+     "text_file": "inbox/texts/b4921645d5a6.txt"
+    },
+    {
+     "url": "https://www.next-ssi.co.jp/news/n20261210.pdf",
+     "status": "ok",
+     "chars": 318,
+     "text_file": "inbox/texts/70a9f2bd0318.txt"
+    },
+    {
+     "url": "https://www.next-ssi.co.jp/news/",
+     "status": "ok",
+     "chars": 6956,
+     "text_file": "inbox/texts/ae1ff06f4907.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/takenaka-corporation-data-breach-980-202612/",
+   "title": "竹中工務店にサイバー攻撃、顧客・協力会社・従業員ら約980人分の個人情報が流出 協力会社の関係者が約530人",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/e183610ddd65.txt",
+   "official": [
+    {
+     "url": "https://www.takenaka.co.jp/newslog/2026/12/03/",
+     "status": "ok",
+     "chars": 1248,
+     "text_file": "inbox/texts/41cd634c4629.txt"
+    },
+    {
+     "url": "https://www.takenaka.co.jp/j_contact/anfrage/",
+     "status": "ok",
+     "chars": 1196,
+     "text_file": "inbox/texts/ca8037462195.txt"
+    },
+    {
+     "url": "https://www.ipa.go.jp/security/bec/bec_faq.html",
+     "status": "ok",
+     "chars": 3341,
+     "text_file": "inbox/texts/cb44762a79d7.txt"
+    },
+    {
+     "url": "https://www.ipa.go.jp/security/bec/bec_tokusetsu_3.html",
+     "status": "ok",
+     "chars": 2099,
+     "text_file": "inbox/texts/ff40859bf9bb.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/deloitte-us-payroll-data-breach-20261211/",
+   "title": "米デロイトにサイバー攻撃、従業員の給与データに不正アクセス 2州で計12,706人に影響",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/f00c05d6f55a.txt",
+   "official": [
+    {
+     "url": "https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf",
+     "status": "ok",
+     "chars": 15644,
+     "text_file": "inbox/texts/d4c441c45699.txt"
+    },
+    {
+     "url": "https://oag.ca.gov/privacy/databreach/list",
+     "status": "ok",
+     "chars": 4814,
+     "text_file": "inbox/texts/5081b581927f.txt"
+    },
+    {
+     "url": "https://ago.vermont.gov/categories/security-breach-notices?page=1",
+     "status": "ok",
+     "chars": 8066,
+     "text_file": "inbox/texts/3e602d54e443.txt"
+    },
+    {
+     "url": "https://www.mass.gov/doc/data-breach-report-2026/download",
+     "status": "ok",
+     "chars": 36848,
+     "text_file": "inbox/texts/bbdba95179d8.txt"
+    },
+    {
+     "url": "https://www.mass.gov/doc/2026-2229-deloitte-llp/download",
+     "status": "ok",
+     "chars": 17706,
+     "text_file": "inbox/texts/a95a9a883424.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/asteria-shareholder-meeting-data-breach-14414-20261216/",
+   "title": "アステリアの株主総会システムに不正アクセス、個人株主1万4,414名の情報漏洩の恐れ 議決権行使データや質問内容も対象",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/9c7eb115d303.txt",
+   "official": [
+    {
+     "url": "https://jp.asteria.com/news/2026121647115/",
+     "status": "ok",
+     "chars": 817,
+     "text_file": "inbox/texts/45f4362cc347.txt"
+    },
+    {
+     "url": "https://jp.asteria.com/cs-info-faq202612/",
+     "status": "ok",
+     "chars": 3528,
+     "text_file": "inbox/texts/16548d5af762.txt"
+    },
+    {
+     "url": "https://jp.asteria.com/news/2026120846869/",
+     "status": "ok",
+     "chars": 1819,
+     "text_file": "inbox/texts/192c4de9c5aa.txt"
+    },
+    {
+     "url": "https://jp.asteria.com/ir/stock/meeting/mt2022/",
+     "status": "ok",
+     "chars": 3466,
+     "text_file": "inbox/texts/f4bfb35759f8.txt"
+    },
+    {
+     "url": "https://jp.asteria.com/ir/stock/meeting/mt2023/",
+     "status": "ok",
+     "chars": 3355,
+     "text_file": "inbox/texts/dfc503d3b2ba.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/densan-system-payment-gateway-9435-orders-1016-merchants-20261215/",
+   "title": "電算システムの決済ゲートウェイに不正アクセス、注文情報最大9,435件と加盟店最大1,016社の情報漏洩の恐れ",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/fa1254d67e36.txt",
+   "official": [
+    {
+     "url": "https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf",
+     "status": "ok",
+     "chars": 1294,
+     "text_file": "inbox/texts/c8e4e57bd345.txt"
+    },
+    {
+     "url": "https://www.dsk-ec.jp/products/paperless/",
+     "status": "ok",
+     "chars": 3845,
+     "text_file": "inbox/texts/bdf3bf18dddf.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://mastodon.social/@securityLab_jp",
+     "status": "thin",
+     "chars": 63,
+     "text_file": "inbox/texts/3bc62ca4b423.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/comdesign-ct-e1-sms-credentials-data-breach-2026/",
+   "title": "コムデザインのクラウドCTI「CT-e1」で情報漏洩 .NET Frameworkの脆弱性悪用でSMS送信履歴や認証情報が流出",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/d2d514c273da.txt",
+   "official": [
+    {
+     "url": "https://comdesign.co.jp/news/20261215/",
+     "status": "ok",
+     "chars": 1194,
+     "text_file": "inbox/texts/a61451e064d3.txt"
+    },
+    {
+     "url": "https://ct-e1.comdesign.co.jp/",
+     "status": "ok",
+     "chars": 5148,
+     "text_file": "inbox/texts/d0a00a16b61e.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://mastodon.social/@securityLab_jp",
+     "status": "thin",
+     "chars": 63,
+     "text_file": "inbox/texts/3bc62ca4b423.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/tribeau-access-token-clarity-reservation-messages-206285-20261/",
+   "title": "美容医療アプリ「トリビュー」、アクセストークンが広告計測ツールに流出 20万6,285人の予約メッセージが外部分析ツールに記録された恐れ",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/f68f5f3276de.txt",
+   "official": [
+    {
+     "url": "https://corp.tribeau.jp/1365/",
+     "status": "ok",
+     "chars": 2476,
+     "text_file": "inbox/texts/d9025b9c0ebe.txt"
+    },
+    {
+     "url": "https://corp.tribeau.jp/1338/",
+     "status": "ok",
+     "chars": 2078,
+     "text_file": "inbox/texts/c0912c216de7.txt"
+    },
+    {
+     "url": "https://www.kyoritsu-biyo.com/news/20261124/",
+     "status": "ok",
+     "chars": 2200,
+     "text_file": "inbox/texts/7adda8e0810b.txt"
+    },
+    {
+     "url": "https://tribeau.jp/r/data_policy_2612",
+     "status": "thin",
+     "chars": 48,
+     "text_file": "inbox/texts/55ea955782f6.txt"
+    },
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
+     "status": "ok",
+     "chars": 113807,
+     "text_file": "inbox/texts/db9481401d0d.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/superhotel-ncsa-reservation-system-data-breach-55079-2026/",
+   "title": "スーパーホテルの予約システムに不正アクセス、5万5,079件の個人情報漏洩の可能性 予約情報を悪用した詐欺メッセージも確認",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/15ddbfa65c28.txt",
+   "official": [
+    {
+     "url": "https://ncsa.jp/application/files/3317/9731/9957/oshirase_20261215.pdf",
+     "status": "ok",
+     "chars": 2020,
+     "text_file": "inbox/texts/caeca0c41dd5.txt"
+    },
+    {
+     "url": "https://www.superhotel.co.jp/?s=09",
+     "status": "ok",
+     "chars": 1720,
+     "text_file": "inbox/texts/7aeaec13b7a0.txt"
+    },
+    {
+     "url": "https://www.superhotel.co.jp/top_information/",
+     "status": "ok",
+     "chars": 6789,
+     "text_file": "inbox/texts/1558b6731567.txt"
+    },
+    {
+     "url": "https://www.superhotel.co.jp/press/newrsv_sys2026.html",
+     "status": "ok",
+     "chars": 2350,
+     "text_file": "inbox/texts/d16875bb502d.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/recruit-jalan-kanko-guide-travel-journal-357-2026/",
+   "title": "リクルート「じゃらん観光ガイド」に不正アクセス、旅行記を作成した会員最大357人の個人情報漏洩の恐れ",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/352e4c85089c.txt",
+   "official": [
+    {
+     "url": "https://recruit-help.jp/jln/s/article/100004266",
+     "status": "thin",
+     "chars": 8,
+     "text_file": "inbox/texts/519c6cae887c.txt"
+    },
+    {
+     "url": "https://help.jalan.net/jln/s/ask?otoiawase",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://times.abema.tv/articles/-/10297174?page=1",
+     "status": "ok",
+     "chars": 2141,
+     "text_file": "inbox/texts/aeee0bdbf437.txt"
+    },
+    {
+     "url": "https://www.traicy.com/posts/20261215396676/",
+     "status": "ok",
+     "chars": 1509,
+     "text_file": "inbox/texts/db28c60ba8d9.txt"
+    },
+    {
+     "url": "https://www.ipa.go.jp/security/anshin/attention/2025/mgdayori20250828.html",
+     "status": "ok",
+     "chars": 4632,
+     "text_file": "inbox/texts/2d7b91fcc83e.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/qkamura-reservation-test-environment-data-breach-23385-202612/",
+   "title": "休暇村にサイバー攻撃、23,385件の個人情報漏洩の恐れ 12年以上前の予約者データがテスト環境に残存、パスワードも対象",
+   "source": "セキュリティ対策Lab 情報漏えい",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/c7d320b92540.txt",
+   "official": [
+    {
+     "url": "https://www.qkamura.or.jp/information/detail.asp?nid=342",
+     "status": "error:http403",
+     "chars": 0
+    },
+    {
+     "url": "https://qkamura.or.jp/outline/",
+     "status": "ok",
+     "chars": 2782,
+     "text_file": "inbox/texts/fe7daa7ccb55.txt"
+    },
+    {
+     "url": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/",
+     "status": "ok",
+     "chars": 225,
+     "text_file": "inbox/texts/3f25c855e0e5.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/mitsui-realty-rehouse-appraisal-system-data-breach-733-2026/",
+   "title": "三井不動産リアルティ「三井のリハウス」にサイバー攻撃、顧客情報733件が漏洩 不動産の査定価格や登記情報も流出、売却サポートページを停止",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/77943cf73bbe.txt",
+   "official": [
+    {
+     "url": "https://www.mf-realty.jp/news/2026/re_pdf/20261214_01.pdf",
+     "status": "ok",
+     "chars": 1380,
+     "text_file": "inbox/texts/5090275875a3.txt"
+    },
+    {
+     "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/0901/download/sonota/20260901.pdf",
+     "status": "ok",
+     "chars": 1249,
+     "text_file": "inbox/texts/b7850d0c2a07.txt"
+    },
+    {
+     "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/0928_03/download/sonota/20260928_03.pdf",
+     "status": "ok",
+     "chars": 1704,
+     "text_file": "inbox/texts/cc7066ce09f2.txt"
+    },
+    {
+     "url": "https://www.ipa.go.jp/security/bec/bec_measures.html",
+     "status": "ok",
+     "chars": 897,
+     "text_file": "inbox/texts/d4f62023940f.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/orico-auto-leasing-unauthorized-access-2026/",
+   "title": "オリコオートリースに不正アクセス、リース料計算システムを停止 情報漏洩の有無を調査",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/171856f94f7a.txt",
+   "official": [
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://mastodon.social/@securityLab_jp",
+     "status": "thin",
+     "chars": 63,
+     "text_file": "inbox/texts/3bc62ca4b423.txt"
+    },
+    {
+     "url": "https://bsky.app/profile/securitylab-jp.bsky.social",
+     "status": "thin",
+     "chars": 38,
+     "text_file": "inbox/texts/36d77daa127a.txt"
+    },
+    {
+     "url": "https://www.threads.com/@securitylab_jp",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/digital-arts-investigation-addendum-20261216/",
+   "title": "デジタルアーツへのサイバー攻撃、山口県・周南市・徳島県で児童生徒延べ約3万2,300人分の情報が閲覧可能に 「i-FILTER@Cloud」に影響",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/449879482296.txt",
+   "official": [
+    {
+     "url": "https://www.gpif.go.jp/topics/_gpif_/release_20261203.pdf",
+     "status": "ok",
+     "chars": 983,
+     "text_file": "inbox/texts/852a06169bf3.txt"
+    },
+    {
+     "url": "https://www.mext.go.jp/content/20250325-mxt_jogai01-100003157_1.pdf",
+     "status": "ok",
+     "chars": 32537,
+     "text_file": "inbox/texts/44b44f4e603b.txt"
+    },
+    {
+     "url": "https://www.urlk.co.jp/information_list/2026/information_20261220.html",
+     "status": "ok",
+     "chars": 2606,
+     "text_file": "inbox/texts/e620b0c8dfbb.txt"
+    },
+    {
+     "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/",
+     "status": "ok",
+     "chars": 1183,
+     "text_file": "inbox/texts/4e11626fb8f2.txt"
+    },
+    {
+     "url": "https://www.pref.yamaguchi.lg.jp/press/372657.html",
+     "status": "ok",
+     "chars": 1844,
+     "text_file": "inbox/texts/390f4a5155f9.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/nikkei-hr-careeredu-data-breach-202612/",
+   "title": "日経HR「キャリエデュ」「社会人基礎力診断」で個人情報漏洩を確認 氏名・住所・勤務先・在籍学校名などが流出",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/1077faa7f8de.txt",
+   "official": [
+    {
+     "url": "https://www.nikkeihr.co.jp/contact/form/",
+     "status": "thin",
+     "chars": 49,
+     "text_file": "inbox/texts/0182e0fc6892.txt"
+    },
+    {
+     "url": "https://www.nikkeihr.co.jp/news/2026/1215646.html",
+     "status": "ok",
+     "chars": 1387,
+     "text_file": "inbox/texts/381f5ea7deaa.txt"
+    },
+    {
+     "url": "https://www.nikkeihr.co.jp/",
+     "status": "ok",
+     "chars": 964,
+     "text_file": "inbox/texts/5d0a00cb97d7.txt"
+    },
+    {
+     "url": "https://www.ipa.go.jp/security/anshin/attention/2026/mgdayori20261026.html",
+     "status": "ok",
+     "chars": 3063,
+     "text_file": "inbox/texts/676fae481dbc.txt"
+    },
+    {
+     "url": "https://www.ipa.go.jp/security/anshin/attention/2025/mgdayori20250828.html",
+     "status": "ok",
+     "chars": 4632,
+     "text_file": "inbox/texts/2d7b91fcc83e.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/cultive-river-kifuru-online-data-breach-2919-2026/",
+   "title": "企業版ふるさと納税「river」「企ふるオンライン」にサイバー攻撃、2,919人の個人情報漏洩 74自治体の職員情報が流出、企業など1,473組織に影響",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/355f90d93d51.txt",
+   "official": [
+    {
+     "url": "https://cultive.co.jp/archives/13006",
+     "status": "ok",
+     "chars": 4943,
+     "text_file": "inbox/texts/7fc6013b4214.txt"
+    },
+    {
+     "url": "https://cultive.co.jp/archives/12937",
+     "status": "ok",
+     "chars": 4651,
+     "text_file": "inbox/texts/61e84902ecdf.txt"
+    },
+    {
+     "url": "https://cultive.co.jp/archives/12926",
+     "status": "ok",
+     "chars": 4613,
+     "text_file": "inbox/texts/ed625d3dfd12.txt"
+    },
+    {
+     "url": "https://cultive.co.jp/archives/12917",
+     "status": "ok",
+     "chars": 3123,
+     "text_file": "inbox/texts/15e29b2b0881.txt"
+    },
+    {
+     "url": "https://cpriver.jp/",
+     "status": "ok",
+     "chars": 6602,
+     "text_file": "inbox/texts/3a8b5d963026.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/obc-eventos-data-breach-10515-20261215/",
+   "title": "オービックビジネスコンサルタント（OBC）、奉行AIフォーラムなど4イベントで最大10,515件の個人情報漏洩の恐れ 「eventos」に不正アクセス",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/ec1091f3c12b.txt",
+   "official": [
+    {
+     "url": "https://corp.obc.co.jp/news/info261215",
+     "status": "ok",
+     "chars": 1693,
+     "text_file": "inbox/texts/d3011ca8cca8.txt"
+    },
+    {
+     "url": "https://www.ipa.go.jp/security/anshin/attention/2026/mgdayori20261026.html",
+     "status": "ok",
+     "chars": 3063,
+     "text_file": "inbox/texts/676fae481dbc.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://mastodon.social/@securityLab_jp",
+     "status": "thin",
+     "chars": 63,
+     "text_file": "inbox/texts/3bc62ca4b423.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/chiba-prefectural-university-health-sciences-iis-malware-2026/",
+   "title": "千葉県立保健医療大学、WindowsのIISへの攻撃で卒業生と保護者の個人情報漏洩の恐れ NemesIIS（CVE-2026-142748）との関連は不明",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/180e197b5002.txt",
+   "official": [
+    {
+     "url": "https://www.pref.chiba.lg.jp/hoidai/sotsugyose/system-sotsugyose-information.html",
+     "status": "ok",
+     "chars": 1405,
+     "text_file": "inbox/texts/3f37727d6d77.txt"
+    },
+    {
+     "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+     "status": "ok",
+     "chars": 1244,
+     "text_file": "inbox/texts/15f252ad828f.txt"
+    },
+    {
+     "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+     "status": "ok",
+     "chars": 6451,
+     "text_file": "inbox/texts/1158ef341269.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    },
+    {
+     "url": "https://www.linkedin.com/company/107134396",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/aena-ec-app-forged-credentials-final-report-20261211/",
+   "title": "アエナのECアプリへのサイバー攻撃、偽造された認証情報による不正ログインが判明 認証方式を刷新、最大81万7,215人の情報漏洩の恐れで最終報告",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/098abe7338fc.txt",
+   "official": [
+    {
+     "url": "https://www.aena.co.jp/contact/",
+     "status": "error:http404",
+     "chars": 0
+    },
+    {
+     "url": "https://www.aena.co.jp/news/detail/8169/",
+     "status": "ok",
+     "chars": 2362,
+     "text_file": "inbox/texts/997cc0ae19bf.txt"
+    },
+    {
+     "url": "https://www.aena.co.jp/news/detail/7826/",
+     "status": "ok",
+     "chars": 2002,
+     "text_file": "inbox/texts/79c33d006ed2.txt"
+    },
+    {
+     "url": "https://www.aena.co.jp/news/detail/7879/",
+     "status": "ok",
+     "chars": 542,
+     "text_file": "inbox/texts/c4b912e6c6ef.txt"
+    },
+    {
+     "url": "https://www.aena.co.jp/news/detail/7854/",
+     "status": "ok",
+     "chars": 348,
+     "text_file": "inbox/texts/1418c7c1bb3c.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/colopl-josys-credential-theft-employee-information-146-20261215/",
+   "title": "コロプラにサイバー攻撃、ジョーシス（Josys）から窃取された認証情報を悪用し業務端末で不正プログラムを実行 従業員の氏名など146件が流出",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/850b953133cb.txt",
+   "official": [
+    {
+     "url": "https://i.colopl.co.jp/news/other/2026121502.php",
+     "status": "ok",
+     "chars": 692,
+     "text_file": "inbox/texts/dec4042a968e.txt"
+    },
+    {
+     "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+     "status": "ok",
+     "chars": 2097,
+     "text_file": "inbox/texts/cbd7f88b0537.txt"
+    },
+    {
+     "url": "https://www.josys.com/jp/news/notice-system-maintenance-20261205",
+     "status": "ok",
+     "chars": 1089,
+     "text_file": "inbox/texts/00350bb173f1.txt"
+    },
+    {
+     "url": "https://www.josys.com/jp/news/news-20261208-service-resumption",
+     "status": "ok",
+     "chars": 1301,
+     "text_file": "inbox/texts/58758d90a073.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/ties-personal-data-analytics-service-misconfiguration-202612/",
+   "title": "じげんグループの転職エージェント「タイズ」で個人情報を誤送信、メールアドレス3万9,051件と氏名など1,609件 広告運用事業者が閲覧可能に",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/85e9d101dc6f.txt",
+   "official": [
+    {
+     "url": "https://www.ee-ties.com/news/435984/",
+     "status": "ok",
+     "chars": 4429,
+     "text_file": "inbox/texts/953719295a5f.txt"
+    },
+    {
+     "url": "https://www.ee-ties.com/news/435173/",
+     "status": "ok",
+     "chars": 3846,
+     "text_file": "inbox/texts/832b3efccf86.txt"
+    },
+    {
+     "url": "https://community.owasp.org/vulnerabilities/Information_exposure_through_query_strings_in_url",
+     "status": "ok",
+     "chars": 3080,
+     "text_file": "inbox/texts/3ea45fb26599.txt"
+    },
+    {
+     "url": "https://zigexn.co.jp/about/group/",
+     "status": "ok",
+     "chars": 6467,
+     "text_file": "inbox/texts/8eafdf6d270f.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/mitsubishi-motors-finance-chatplus-data-breach-27082-2026/",
+   "title": "三菱自動車ファイナンス、ChatPlusへのサイバー攻撃で最大2万7,082件の個人情報漏洩の恐れ 運転免許証や住民票、戸籍謄本などの画像も対象",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/3f6fba355425.txt",
+   "official": [
+    {
+     "url": "https://www.mmc-dia-finance.com/news/pdf/news_261215.pdf",
+     "status": "ok",
+     "chars": 2270,
+     "text_file": "inbox/texts/d1fb2d559acf.txt"
+    },
+    {
+     "url": "https://www.mmc-dia-finance.com/news/pdf/news_261127.pdf",
+     "status": "ok",
+     "chars": 229,
+     "text_file": "inbox/texts/cbc325a23e6c.txt"
+    },
+    {
+     "url": "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261215/index.html",
+     "status": "ok",
+     "chars": 1155,
+     "text_file": "inbox/texts/002c3af8544c.txt"
+    },
+    {
+     "url": "https://www.chatplus.jp/news/news20261117/",
+     "status": "ok",
+     "chars": 1318,
+     "text_file": "inbox/texts/7e0b8df8109c.txt"
+    },
+    {
+     "url": "https://www.chatplus.jp/news/news20261208/",
+     "status": "ok",
+     "chars": 2617,
+     "text_file": "inbox/texts/ba77e4dd6508.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/jfc-credential-stuffing-13-accounts-20261215/",
+   "title": "日本政策金融公庫にリスト型サイバー攻撃、13アカウントに不正ログイン 融資金額や契約証書、本人確認資料が閲覧された恐れ",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/316e55809595.txt",
+   "official": [
+    {
+     "url": "https://www.jfc.go.jp/n/info/info_bn/news261215b.html",
+     "status": "ok",
+     "chars": 1451,
+     "text_file": "inbox/texts/671f2d885f2e.txt"
+    },
+    {
+     "url": "https://www.ipa.go.jp/security/bec/bec_measures.html",
+     "status": "ok",
+     "chars": 897,
+     "text_file": "inbox/texts/d4f62023940f.txt"
+    },
+    {
+     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html",
+     "status": "ok",
+     "chars": 16073,
+     "text_file": "inbox/texts/31364b82b8da.txt"
+    },
+    {
+     "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+     "status": "ok",
+     "chars": 256222,
+     "text_file": "inbox/texts/ccdd5ba23b7c.txt"
+    },
+    {
+     "url": "https://www.jfc.go.jp/n/finance/direct/index.html",
+     "status": "ok",
+     "chars": 843,
+     "text_file": "inbox/texts/b5d6739076ec.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/token-corporation-ransomware-semiannual-report-deadline-extension-2026/",
+   "title": "東建コーポレーション、ランサムウェア被害で半期報告書の提出期限延長を申請へ 2027年1月29日まで、決算・期中レビューに遅れ",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/2b6c6a2e8a1a.txt",
+   "official": [
+    {
+     "url": "https://www.token.co.jp/ir/pdf/20261215_info.pdf",
+     "status": "ok",
+     "chars": 777,
+     "text_file": "inbox/texts/5c78559004bc.txt"
+    },
+    {
+     "url": "https://www.token.co.jp/ir/pdf/quarterly27tanshin_2r.pdf",
+     "status": "ok",
+     "chars": 1271,
+     "text_file": "inbox/texts/35a4ad03009a.txt"
+    },
+    {
+     "url": "https://www.fsa.go.jp/news/r5/sonota/20240327-2/06.pdf",
+     "status": "ok",
+     "chars": 6981,
+     "text_file": "inbox/texts/31f00c3e8502.txt"
+    },
+    {
+     "url": "https://faq.jpx.co.jp/disclo/tse/web/knowledge7701.html",
+     "status": "ok",
+     "chars": 839,
+     "text_file": "inbox/texts/d9449d42d080.txt"
+    },
+    {
+     "url": "https://www.linkedin.com/in/%E6%8B%93-%E6%B2%B3%E9%87%8E-3598aa1ba/",
+     "status": "robots",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://rocket-boys.co.jp/security-measures-lab/trendmicro-nemesiis-partner-portal-data-breach-20261215/",
+   "title": "トレンドマイクロにサイバー攻撃、NemesIIS（CVE-2026-142748）の悪用で代理店向けサイトの個人情報・パスワードが漏洩 5万台超の資産に防御策を講じるも被害",
+   "source": "セキュリティ対策Lab 情報漏えい(2)",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/eea9179536af.txt",
+   "official": [
+    {
+     "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+     "status": "ok",
+     "chars": 1244,
+     "text_file": "inbox/texts/15f252ad828f.txt"
+    },
+    {
+     "url": "https://www.d-info.co.jp/news/1715",
+     "status": "ok",
+     "chars": 644,
+     "text_file": "inbox/texts/5205778934e0.txt"
+    },
+    {
+     "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202612/0021140037.shtml",
+     "status": "ok",
+     "chars": 3898,
+     "text_file": "inbox/texts/29cb601cdc8d.txt"
+    },
+    {
+     "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+     "status": "ok",
+     "chars": 6451,
+     "text_file": "inbox/texts/1158ef341269.txt"
+    },
+    {
+     "url": "https://aqlife.co.jp/post20261213-2/",
+     "status": "ok",
+     "chars": 3285,
+     "text_file": "inbox/texts/604f414cf482.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57071.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.16 Wed 8:10 レコード通販ショップ「FreestyleOnline」に不正アクセス、ブログやメールマガジン配信用プログラムの脆弱性を悪用 有限会社パーフェクトピッチは12月1日、同社が運営するレコード通販ショップ「FreestyleOnline」への不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/fab9a69a7213.txt",
+   "official": [
+    {
+     "url": "https://freestyleonline.net/blog_article.php?ITEM_ID=348",
+     "status": "ok",
+     "chars": 3466,
+     "text_file": "inbox/texts/969a11c7adda.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4219,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57070.html",
+   "title": "TheRegister テクノエッジ編集部ピックアップ 2026.12.16 Wed 8:10 タワーレコード オンラインに不正アクセス、会員情報約1,100万件が流出 タワーレコードオンラインが不正アクセスを受け、約1100万件の会員情報が流出。ログイン情報と個人情報の大半、クレジットカード情報は含まれない。現在調査中でサービス停止、再開時期は未定。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/19797d1926e0.txt",
+   "official": [
+    {
+     "url": "https://tower.jp/information",
+     "status": "error:http403",
+     "chars": 0
+    },
+    {
+     "url": "https://www.techno-edge.net/",
+     "status": "ok",
+     "chars": 10167,
+     "text_file": "inbox/texts/bd9485cea106.txt"
+    },
+    {
+     "url": "https://www.techno-edge.net/article/2026/11/20/5787.html",
+     "status": "ok",
+     "chars": 5180,
+     "text_file": "inbox/texts/fe16853bcbd1.txt"
+    },
+    {
+     "url": "https://www.techno-edge.net/article/2026/11/20/5784.html",
+     "status": "ok",
+     "chars": 5445,
+     "text_file": "inbox/texts/05a1e38f43ba.txt"
+    },
+    {
+     "url": "https://www.techno-edge.net/article/2026/11/20/5781.html",
+     "status": "ok",
+     "chars": 7474,
+     "text_file": "inbox/texts/f455b8870a4e.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57068.html",
+   "title": "調査・ホワイトペーパー ScanNetSecurity 2026.12.16 Wed 8:10 漏えい公表55件の最多侵入口はWeb脆弱性だが企業の懸念では6位 ～ MM総研調査 株式会社MM総研は11月26日(木)、「企業における情報セキュリティ商材の導入状況とニーズ調査」の結果を発表した。調査は8月から9月に、従業員 20 人以上の国内企業でセキュリティ商材の選定・導入に関わる 1,000 人を対象に Web アンケートで実施した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/658a2d1d5ff9.txt",
+   "official": [
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4219,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57067.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.16 Wed 8:05 NTTデータ「ローンデジタルプラットフォーム」に不正アクセス、京都銀行顧客の本人確認書類画像データが漏えい 株式会社京都銀行は12月2日、同行が利用する株式会社NTTデータ提供のWEBシステム「ローンデジタルプラットフォーム」への不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/4fdfe197567c.txt",
+   "official": [
+    {
+     "url": "https://www.kyotobank.co.jp/news/2026/1202_01.pdf",
+     "status": "ok",
+     "chars": 1710,
+     "text_file": "inbox/texts/cd3f529b06b7.txt"
+    },
+    {
+     "url": "https://www.nttdata.com/global/ja/news/release/2026/120200/",
+     "status": "ok",
+     "chars": 1928,
+     "text_file": "inbox/texts/017c774f19c2.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4219,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57066.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.16 Wed 8:05 安楽亭が運用するシステムに不正アクセス、約56万件の個人情報が漏えい 株式会社安楽亭は12月2日、同社が運用するシステムへの不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/46108811c1eb.txt",
+   "official": [
+    {
+     "url": "https://www.anrakutei.co.jp/ir/2026/20261202_01.pdf",
+     "status": "error:http403",
+     "chars": 0
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4219,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57065.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.16 Wed 8:05 ミズノ・ミズノスポーツサービス運営施設で利用している「BIZ MANAGER」に不正アクセス、合計80施設の会員情報漏えいの可能性 ミズノ株式会社は12月2日、11月27日に公表した同社およびミズノスポーツサービス株式会社が運営するスポーツ施設で利用している施設運営管理システム「BIZ MANAGER」への不正アクセスについて、第二報を発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/02ac09edab1a.txt",
+   "official": [
+    {
+     "url": "https://corp.mizuno.com/jp/news/20261202",
+     "status": "ok",
+     "chars": 2066,
+     "text_file": "inbox/texts/90f798ff2ae0.txt"
+    },
+    {
+     "url": "https://corp.mizuno.com/jp/news/20261127",
+     "status": "ok",
+     "chars": 1329,
+     "text_file": "inbox/texts/7c4e39b153b4.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4219,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57064.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.16 Wed 8:05 ECサイト「ビールの縁側」に不正アクセス、決済未完了分含む14名のカード情報漏えい 原田産業株式会社は12月1日、8月18日に公表した同社運営のECサイト「ビールの縁側」への不正アクセスについて、調査結果を発表した。文字の選択やコピーができないPDFファイルで公開している。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-16",
+   "article_text_file": "inbox/texts/19b556c88fe1.txt",
+   "official": [
+    {
+     "url": "https://www.haradacorp.co.jp/admin/temp/%E3%80%8E%E3%83%93%E3%83%BC%E3%83%AB%E3%81%AE%E7%B8%81%E5%81%B4%E3%80%8F%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E5%A0%B1%E5%91%8A%EF%BC%88%E6%9C%80%E7%B5%82%E5%A0%B1%EF%BC%89.pdf",
+     "status": "thin",
+     "chars": 3,
+     "text_file": "inbox/texts/73d9ea60472d.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4219,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
   }
  ],
- "generated": "2026-12-15 23:41 JST",
+ "generated": "2026-12-16 17:58 JST",
  "last_report": {
   "sources_ok": 9,
   "sources_failed": [],
   "robots_refused": {
-   "https://ssl4.eir-parts.net": {
+   "https://help.jalan.net": {
     "status": 200,
-    "text": "User-agent: *\nDisallow: /\n"
+    "text": "\nUser-agent: Googlebot # Google\nDisallow: /s/ask\n\nUser-agent: MSNBot    # MSN\nDisallow: /s/ask\nCrawl-delay: 0.2\n\nUser-agent: Slurp     # Yahoo! \nDisallow: /s/ask\nCrawl-delay: 0.2\n\nUser-agent: TEOMA     # Ask.com\nDisallow: /s/ask\n\nUser-agent: bingbot   # Bing\nDisallow: /s/ask\n\nUser-agent: *\nDisallow: /\n\nSitemap: https://help.jalan.net/CMN_Sitemap\nSitemap: https://help.jalan.net/ajp/CMN_Sitemap\nSitemap: https://help.jalan.net/jr/CMN_Sitemap\nSitemap: https://help.jalan.net/activity/CMN_Sitemap\nSitemap: https://help.jalan.net/jjp/CMN_Sitemap\nSitemap: https://help.jalan.net/kaigai/CMN_Sitemap\nSitemap: https://help.jalan.net/kankou/CMN_Sitemap\nSitemap: https://help.jalan.net/jln/CMN_Sitemap\nSitemap: https://help.jalan.net/bus/CMN_Sitemap\nSitemap: https://help.jalan.net/rentacar/CMN_Sitemap"
    },
    "https://www.linkedin.com": {
     "status": 200,
     "text": "# Notice: The use of robots or other automated means to access LinkedIn without\n# the express permission of LinkedIn is strictly prohibited.\n# See https://www.linkedin.com/legal/user-agreement.\n# LinkedIn may, in its discretion, permit certain automated access to certain LinkedIn pages,\n# for the limited purpose of including content in approved publicly available search engines.\n# If you would like to apply for permission to crawl LinkedIn, please email whitelist-crawl@linkedin.com.\n# Any and all permitted crawling of LinkedIn is subject to LinkedIn's Crawling Terms and Conditions.\n# See http://www.linkedin.com/legal/crawling-terms.\n\nUser-agent: __usage_ai-training\nDisallow: /\n\nUser-agent: LinkedInBot\nAllow: /\n\nUser-agent: Googlebot\nDisallow: /addContacts*\nDisallow: /addressBookExport*\nDisallow: /ambry\nDisallow: /analytics/\nDisallow: /answers*\nDisallow: /authwall\nDisallow: /badges/profile/create\nDisallow: /cap/\nDisallow: /chat/\nDisallow: /checkpoint/\nDisallow: /companyDir*\nDisallow: /connections*\nDisallow: /csp/\nDisallow: /e/\nDisallow: /edurec*\nDisallow: /embed/feed/update/\nDisallow: /endorsements\nDisallow: /feed/update/\nDisallow: /find/\nDisallow: /fizzy/admin\nDisallow: /groups/\nDisallow: /groupAnswers*\nDisallow: /groupSharingMsg*\nDisallow: /inviteFromProfile*\nDisallow: /inviteMany*\nDisallow: /jobs?runSearch*\nDisallow: /jobs/view/externalApply/\nDisallow: /jobs-guest/\nDisallow: /api/jobPostings/jobs*\nDisallow: /jsearch*\nDisallow: /job-apply/\nDisallow: /learning*?auth=true\nDisa"
    },
-   "https://www.release.tdnet.info": {
+   "https://www.threads.com": {
     "status": 200,
-    "text": "User-agent: *\nDisallow: /\n"
+    "text": "# Notice: Collection of data on Threads through automated means is\n# prohibited unless you have express written permission from Threads\n# and may only be conducted for the limited purpose contained in said\n# permission.\n# All authorized user-agents listed on this page must comply with Meta’s\n# Automated Data Collection Terms available at:\n# https://www.facebook.com/legal/automated_data_collection_terms\nUser-agent: __usage_ai-training\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: uptimerobot\nDisallow: /\n\nUser-agent: viberbot\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: Yeti\nDisallow: /\n\nUser-agent: Applebot\nDisallow: /accounts/\nDisallow: /activity/\nDisallow: /ajax/\nDisallow: /client_error/\nDisallow: /deck/\nDisallow: /intent/\nDisallow: /logging/\nDisallow: /onboarding/\nDisallow: /publicapi/\nDisallow: /qp/batch_fetch_web/\nDisallow: /query/\nDisallow: /settings/\n\nUser-agent: Bingbot\nDisallow: /*/c/\nDisallow: /*/comments/\nDisallow: /*/liked_by/\nDisallow: /*/p/\nDisallow: /accounts/\nDisallow: /activity/\nDisallow: /ajax/\nDisallow: /client_error/\nDisallow: /deck/\nDisallow: /intent/\nDisallow: /logging/\nDisallow: /onboarding/\nDisallow: /publicapi/\nD"
    }
   }
  }
