@@ -9364,42 +9364,6 @@
    }
   },
   {
-   "id": "towerrecords-online-2611",
-   "co": "タワーレコード株式会社（タワーレコード オンライン）",
-   "date": "2026-11-21",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中（報道ではログイン情報約1,021万件など）",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "who": [
-    "unk"
-   ],
-   "sum": "報道によると、通販サイトへの不正アクセスでログイン情報や会員情報が漏えいした可能性がある。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "お知らせ（本文未確認）",
-     "https://tower.jp/information"
-    ]
-   ],
-   "src": [
-    [
-     "ScanNetSecurity",
-     "https://scan.netsecurity.ne.jp/article/2026/12/16/57070.html"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "公式ページが403で取得できず。自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。 date は報道による。"
-  },
-  {
    "id": "densan-miyazaki-2612",
    "co": "株式会社デンサン（宮崎市）",
    "date": "2026-12-14",
@@ -9433,42 +9397,6 @@
    ],
    "ind": "通信・IT",
    "pendingReason": "公式発表のURLを特定できていない。公式文面を manual/ に貼れば反映できる。"
-  },
-  {
-   "id": "libero-rakunavi-2612",
-   "co": "株式会社リベロ（社宅ラクっとNAVI）",
-   "date": "2026-12-14",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 4558,
-   "label": "4,558名（報道）",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "who": [
-    "unk"
-   ],
-   "sum": "報道によると、不正アクセスで4,558名の個人情報の漏えいが確認された。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "適時開示（本文未確認）（2026/12/14）",
-     "https://ssl4.eir-parts.net/doc/9245/tdnet/2929317/00.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/livero-syataku-rakutto-navi-data-breach-4558-2026/"
-    ]
-   ],
-   "ind": "建設・不動産",
-   "pendingReason": "自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。"
   },
   {
    "id": "inet-ss-system-2612",
