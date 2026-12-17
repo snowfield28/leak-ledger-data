@@ -9496,46 +9496,6 @@
    "pendingReason": "公式発表のURLを特定できていない。公式文面を manual/ に貼れば反映できる。"
   },
   {
-   "id": "recruit-jalan-kankou-2612",
-   "co": "株式会社リクルート（じゃらん観光ガイド）",
-   "date": "2026-12-15",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 357,
-   "label": "最大357人（報道）",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "who": [
-    "cust"
-   ],
-   "sum": "報道によると、不正アクセスで旅行記を作成した会員の情報が漏えいした可能性がある。",
-   "status": "ongoing",
-   "statusText": "公式発表の本文を確認できていない。",
-   "resp": "公表資料で要確認",
-   "official": [
-    [
-     "お知らせ（本文未確認）（2026/12/15）",
-     "https://recruit-help.jp/jln/s/article/100004266"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/recruit-jalan-kanko-guide-travel-journal-357-2026/"
-    ],
-    [
-     "トラベル Watch系（traicy）",
-     "https://www.traicy.com/posts/20261215396676/"
-    ]
-   ],
-   "ind": "生活サービス・レジャー",
-   "pendingReason": "自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "shunan-ifilter-2612",
    "co": "山口県周南市（「i-FILTER@Cloud」／提供元 デジタルアーツ）",
    "date": "2026-12-15",

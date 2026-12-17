@@ -88085,6 +88085,60 @@
    ],
    "ind": "建設・不動産",
    "verified": "2026-12-17"
+  },
+  {
+   "id": "recruit-jalan-kankou-2612",
+   "co": "株式会社リクルート（じゃらん観光ガイド「旅行記」）",
+   "date": "2026-12-15",
+   "announced": "2026-12-15",
+   "occurred": "2026-12-14",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 357,
+   "label": "最大357名",
+   "st": "p",
+   "items": [
+    "id"
+   ],
+   "itemsText": "ニックネーム、年代、性別、ハッシュ化されたID、旅行記に入力した内容（全部または一部）",
+   "notIncl": "氏名、住所、電話番号、メールアドレス、クレジットカード情報、ログインパスワード",
+   "who": [
+    "cust"
+   ],
+   "sum": "じゃらんnetの関連システムが不正アクセスを受け、「じゃらん観光ガイド」で旅行記を作成したことのある会員の情報の一部が漏えいした可能性がある。",
+   "status": "ongoing",
+   "statusText": "2026年12月15日公表。二次被害は確認されていない。",
+   "resp": "旅行記の記録・計画機能を停止し、不正アクセスの経路を遮断。対象者へメールなどで連絡。個人情報保護委員会への報告などを行う。監視と点検を強化。",
+   "contact": {
+    "forms": [
+     [
+      "お問い合わせ窓口",
+      "https://help.jalan.net/jln/s/ask?otoiawase"
+     ]
+    ],
+    "note": "受付9:00〜18:00（年中無休）。事業者は担当営業へ",
+    "src": "https://recruit-help.jp/jln/s/article/100004266"
+   },
+   "official": [
+    [
+     "不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（2026/12/15）",
+     "https://recruit-help.jp/jln/s/article/100004266"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/recruit-jalan-kanko-guide-travel-journal-357-2026/"
+    ],
+    [
+     "traicy",
+     "https://www.traicy.com/posts/20261215396676/"
+    ]
+   ],
+   "ind": "生活サービス・レジャー",
+   "verified": "2026-12-17"
   }
  ],
  "statusLabels": {
@@ -88117,7 +88171,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 364,
+ "pendingCount": 363,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",
