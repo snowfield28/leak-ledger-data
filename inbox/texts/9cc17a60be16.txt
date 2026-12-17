@@ -1,0 +1,332 @@
+URL: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf
+
+NIST Special Publication 800-218 
+Secure Software Development 
+Framework (SSDF) Version 1.1: 
+Recommendations for Mitigating  
+the Risk of Software Vulnerabilities 
+ 
+Murugiah Souppaya 
+Karen Scarfone 
+Donna Dodson 
+ 
+  
+ 
+ 
+This publication is available free of charge from: 
+https://doi.org/10.6028/NIST.SP.800-218 
+ 
+ 
+ 
+  
+NIST Special Publication 800-218 
+Secure Software Development 
+Framework (SSDF) Version 1.1: 
+Recommendations for Mitigating  
+the Risk of Software Vulnerabilities 
+Murugiah Souppaya 
+Computer Security Division 
+Information Technology Laboratory 
+ 
+Karen Scarfone 
+Scarfone Cybersecurity 
+Clifton, VA 
+ 
+Donna Dodson* 
+* Former NIST employee; all work for this publication was done while at NIST. 
+ 
+ 
+This publication is available free of charge from: 
+https://doi.org/10.6028/NIST.SP.800-218 
+ 
+ 
+February 2022 
+ 
+ 
+ 
+ 
+U.S. Department of Commerce 
+Gina M. Raimondo, Secretary 
+ 
+National Institute of Standards and Technology  
+James K. Olthoff, Performing the Non-Exclusive Functions and Duties of the Under Secretary of Commerce 
+for Standards and Technology & Director, National Institute of Standards and Technology 
+  
+Authority 
+This publication has been developed by NIST in accordance with its statutory responsibilities under the 
+Federal Information Security Modernization Act (FISMA) of 2014, 44 U.S.C. § 3551 et seq., Public Law 
+(P.L.) 113-283. NIST is responsible for developing information security standards and guidelines, including 
+minimum requirements for federal information systems, but such standards and guidelines shall not apply 
+to national security systems without the express approval of appropriate federal officials exercising policy 
+authority over such systems. This guideline is consistent with the requirements of the Office of Management 
+and Budget (OMB) Circular A-130. 
+Nothing in this publication should be taken to contradict the standards and guidelines made mandatory and 
+binding on federal agencies by the Secretary of Commerce under statutory authority. Nor should these 
+guidelines be interpreted as altering or superseding the existing authorities of the Secretary of Commerce, 
+Director of the OMB, or any other federal official.  This publication may be used by nongovernmental 
+organizations on a voluntary basis and is not subject to copyright in the United States. Attribution would, 
+however, be appreciated by NIST. 
+National Institute of Standards and Technology Special Publication 800-218 
+Natl. Inst. Stand. Technol. Spec. Publ. 800-218, 36 pages (February 2022) 
+CODEN: NSPUE2 
+This publication is available free of charge from: 
+https://doi.org/10.6028/NIST.SP.800-218 
+Certain commercial entities, equipment, or materials may be identified in this document in order to describe an 
+experimental procedure or concept adequately. Such identification is not intended to imply recommendation or 
+endorsement by NIST, nor is it intended to imply that the entities, materials, or equipment are necessarily the best 
+available for the purpose.  
+There may be references in this publication to other publications currently under development by NIST in accordance 
+with its assigned statutory responsibilities. The information in this publication, including concepts and methodologies, 
+may be used by federal agencies even before the completion of such companion publications. Thus, until each 
+publication is completed, current requirements, guidelines, and procedures, where they exist, remain operative. For 
+planning and transition purposes, federal agencies may wish to closely follow the development of these new 
+publications by NIST.   
+Organizations are encouraged to review all draft publications during public comment periods and provide feedback to 
+NIST. Many NIST cybersecurity publications, other than the ones noted above, are available at 
+https://csrc.nist.gov/publications. 
+Submit comments on this publication to: ssdf@nist.gov 
+National Institute of Standards and Technology 
+Attn: Computer Security Division, Information Technology Laboratory 
+100 Bureau Drive (Mail Stop 8930) Gaithersburg, MD 20899-8930 
+ All comments are subject to release under the Freedom of Information Act (FOIA).  
+NIST SP 800-218  SSDF VERSION 1.1 
+    
+ 
+ii 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-218 
+ 
+Reports on Computer Systems Technology 
+The Information Technology Laboratory (ITL) at the National Institute of Standards and 
+Technology (NIST) promotes the U.S. economy and public welfare by providing technical 
+leadership for the Nation’s measurement and standards infrastructure. ITL develops tests, test 
+methods, reference data, proof of concept implementations, and technical analyses to advance 
+the development and productive use of information technology. ITL’s responsibilities include the 
+development of management, administrative, technical, and physical standards and guidelines for 
+the cost-effective security and privacy of other than national security-related information in 
+federal information systems. The Special Publication 800-series reports on ITL’s research, 
+guidelines, and outreach efforts in information system security, and its collaborative activities 
+with industry, government, and academic organizations. 
+Abstract 
+Few software development life cycle (SDLC) models explicitly address software security in 
+detail, so secure software development practices usually need to be added to each SDLC model 
+to ensure that the software being developed is well-secured. This document recommends the 
+Secure Software Development Framework (SSDF) – a core set of high-level secure software 
+development practices that can be integrated into each SDLC implementation. Following such 
+practices should help software producers reduce the number of vulnerabilities in released 
+software, reduce the potential impact of the exploitation of undetected or unaddressed 
+vulnerabilities, and address the root causes of vulnerabilities to prevent future recurrences. 
+Because the framework provides a common vocabulary for secure software development, 
+software acquirers can also use it to foster communications with suppliers in acquisition 
+processes and other management activities. 
+ Keywords 
+secure software development; Secure Software Development Framework (SSDF); secure 
+software development practices; software acquisition; software development; software 
+development life cycle (SDLC); software security. 
+Trademark Information 
+All registered trademarks or trademarks belong to their respective organizations. 
+  
+NIST SP 800-218  SSDF VERSION 1.1 
+    
+ 
+iii 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-218 
+ 
+Acknowledgments 
+The authors thank all of the organizations and individuals who provided input for this update to 
+the SSDF. In response to Section 4 of Executive Order (EO) 14028 on “Improving the Nation’s 
+Cybersecurity,” NIST held a June 2021 workshop and received over 150 position papers, many 
+of which suggested secure software development practices, tasks, examples of implementations, 
+and references for consideration for this SSDF update. The authors appreciate all of those 
+suggestions, as well as the input from those who spoke at or attended the workshop and shared 
+their thoughts during or after the workshop. 
+Additionally, the authors appreciate the public comments submitted by dozens of organizations 
+and individuals and wish to acknowledge the particularly helpful feedback from Amazon Web 
+Services, Apiiro, Blackberry, BSA | The Software Alliance, the Enterprise Cloud Coalition, the 
+General Services Administration (GSA), Google, IBM, Medical Imaging & Technology Alliance 
+(MITA), Microsoft, Oracle, the Software Assurance Forum for Excellence in Code (SAFECode), 
+Synopsis, the U.S. Navy, Xoomworks, and Robert Grupe. Representatives of Siemens Energy 
+and Synopsis contributed mappings to new references. 
+The authors thank all of their NIST colleagues for their support throughout the SSDF update, 
+especially Curt Barker, Paul Black, Jon Boyens, Jim Foti, Barbara Guttman, Mat Heyman, 
+Nicole Keller, Matt Scholl, Adam Sedgewick, Kevin Stine, and Isabel Van Wyk. 
+The authors also wish to thank all of the individuals and organizations who provided comments 
+on drafts of the original version of the SSDF, including the Administrative Offices of the U.S. 
+Courts, The Aerospace Corporation, BSA | The Software Alliance, Capitis Solutions, the 
+Consortium for Information & Software Quality (CISQ), HackerOne, Honeycomb Secure 
+Systems, iNovex, Ishpi Information Technologies, the Information Security and Privacy 
+Advisory Board (ISPAB), Juniper Networks, Microsoft, MITA, Naval Sea Systems Command 
+(NAVSEA), NIST, Northrop Grumman, the Office of the Undersecretary of Defense for 
+Research and Engineering, Red Hat, SAFECode, and the Software Engineering Institute (SEI). 
+Audience 
+There are two primary audiences for this document. The first is software producers (e.g., 
+commercial-off-the-shelf [COTS] product vendors, government-off-the-shelf [GOTS] software 
+developers, custom software developers, internal development teams) regardless of size, sector, 
+or level of maturity. The second is software acquirers – both federal agencies and other 
+organizations. Readers of this document are not expected to be experts in secure software 
+development in order to understand it, but such expertise is required to implement its 
+recommended practices. 
+Personnel within the following Workforce Categories and Specialty Areas from the National 
+Initiative for Cybersecurity Education (NICE) Cybersecurity Workforce Framework [SP800181] 
+are most likely to find this publication of interest: 
+NIST SP 800-218  SSDF VERSION 1.1 
+    
+ 
+iv 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-218 
+ 
+• Securely Provision (SP): Risk Management (RSK), Software Development (DEV), 
+Systems Requirements Planning (SRP), Test and Evaluation (TST), Systems 
+Development (SYS) 
+• Operate and Maintain (OM): Systems Analysis (ANA) 
+• Oversee and Govern (OV): Training, Education, and Awareness (TEA); Cybersecurity 
+Management (MGT); Executive Cyber Leadership (EXL); Program/Project Management 
+(PMA) and Acquisition 
+• Protect and Defend (PR): Incident Response (CIR), Vulnerability Assessment and 
+Management (VAM) 
+• Analyze (AN): Threat Analysis (TWA), Exploitation Analysis (EXP) 
+ 
+Note to Readers 
+We encourage you to provide feedback on the SSDF at any time, especially as you implement 
+the SSDF within your own organization and software development efforts. Having inputs from a 
+variety of software producers will be particularly helpful to us in refining and revising the SSDF. 
+The publication will be updated periodically to reflect your inputs and feedback. 
+If you are from a standards-developing organization or another organization that has produced a 
+set of secure practices and you would like to map your secure software development standard or 
+guidance to the SSDF, please contact us at ssdf@nist.gov. We would like to introduce you to the 
+National Online Informative References Program (OLIR) so that you can submit your mapping 
+there to augment the existing set of informative references. 
+ 
+  
+NIST SP 800-218  SSDF VERSION 1.1 
+    
+ 
+v 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-218 
+ 
+Patent Disclosure Notice 
+NOTICE: The Information Technology Laboratory (ITL) has requested that holders of patent claims 
+whose use may be required for compliance with the guidance or requirements of this publication 
+disclose such patent claims to ITL. However, holders of patents are not obligated to respond to ITL 
+calls for patents and ITL has not undertaken a patent search in order to identify which, if any, 
+patents may apply to this publication. 
+As of the date of publication and following call(s) for the identification of patent claims whose use 
+may be required for compliance with the guidance or requirements of this publication, no such 
+patent claims have been identified to ITL.  
+No representation is made or implied by ITL that licenses are not required to avoid patent 
+infringement in the use of this publication. 
+  
+NIST SP 800-218  SSDF VERSION 1.1 
+    
+ 
+vi 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-218 
+ 
+Executive Summary 
+This document describes a set of fundamental, sound practices for secure software development 
+called the Secure Software Development Framework (SSDF). Organizations should integrate the 
+SSDF throughout their existing software development practices, express their secure software 
+development requirements to third-party suppliers using SSDF conventions, and acquire 
+software that meets the practices described in the SSDF. Using the SSDF helps organizations to 
+meet the following secure software development recommendations: 
+• Organizations should ensure that their people, processes, and technology are prepared to 
+perform secure software development. 
+• Organizations should protect all components of their software from tampering and 
+unauthorized access. 
+• Organizations should produce well-secured software with minimal security 
+vulnerabilities in its releases. 
+• Organizations should identify residual vulnerabilities in their software releases and 
+respond appropriately to address those vulnerabilities and prevent similar ones from 
+occurring in the future. 
+The SSDF does not prescribe how to implement each practice. The focus is on the outcomes of 
+the practices rather than on the tools, techniques, and mechanisms to do so. This means that the 
+SSDF can be used by organizations in any sector or community, regardless of size or 
+cybersecurity sophistication. It can also be used for any type of software development, regardless 
+of technology, platform, programming language, or operating environment.  
+The SSDF defines only a high-level subset of what organizations may need to do, so 
+organizations should consult the references and other resources for additional information on 
+implementing the practices. Not all practices are applicable to all use cases; organizations should 
+adopt a risk-based approach to determine what practices are relevant, appropriate, and effective 
+to mitigate the threats to their software development practices. 
+Organizations can communicate how they are addressing the clauses from Section 4 of the 
+President’s Executive Order (EO) on “Improving the Nation’s Cybersecurity (14028)” by 
+referencing the SSDF practices and tasks described in Appendix A. 
+  
+NIST SP 800-218  SSDF VERSION 1.1 
+    
+ 
+vii 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-218 
+ 
+Table of Contents 
+Executive Summary ..................................................................................................... vi 
+1 Introduction ............................................................................................................ 1 
+2 The Secure Software Development Framework .................................................. 4 
+References ................................................................................................................... 20 
+ The SSDF and Executive Order 14028 .............................................. 24 
+ Acronyms ............................................................................................ 25 
+ Change Log ......................................................................................... 27 
+ 
+List of Tables 
+Table 1: The Secure Software Development Framework (SSDF) Version 1.1 ................ 5 
+Table 2: SSDF Practices Corresponding to EO 14028 Clauses .................................... 24 
+ 
+NIST SP 800-218  SSDF VERSION 1.1 
+    
+ 
+1 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-218 
+ 
+1 Introduction 
+A software development life cycle (SDLC)1 is a formal or informal methodology for designing, 
+creating, and maintaining software (including code built into hardware). There are many models 
+for SDLCs, including waterfall, spiral, agile, and – in particular – agile combined with software 
+development and IT operations (DevOps) practices. Few SDLC models explicitly address 
+software security in detail, so secure software development practices usually need to be added to 
+and integrated into each SDLC model. Regardless of which SDLC model is used, secure 
+software development practices should be integrated throughout it for three reasons: to reduce 
+the number of vulnerabilities in released software, to reduce the potential impact of the 
+exploitation of undetected or unaddressed vulnerabilities, and to address the root causes of 
+vulnerabilities to prevent recurrences. Vulnerabilities include not just bugs caused by coding 
+flaws, but also weaknesses caused by security configuration settings, incorrect trust assumptions, 
+and outdated risk analysis. [IR7864] 
+Most aspects of security can be addressed multiple times within an SDLC, but in general, the 
+earlier in the SDLC that security is addressed, the less effort and cost is ultimately required to 
+achieve the same level of security. This principle, known as shifting left, is critically important 
+regardless of the SDLC model. Shifting left minimizes any technical debt that would require 
+remediating early security flaws late in development or after the software is in production. 
+Shifting left can also result in software with stronger security and resiliency. 
+There are many existing documents on secure software development practices, including those 
+listed in the References section. This document does not introduce new practices or define new 
+terminology. Instead, it describes a set of high-level practices based on established standards, 
+guidance, and secure software development practice documents. These practices, collectively 
+called the Secure Software Development Framework (SSDF), are intended to help the target 
+audiences achieve secure software development objectives. Many of the practices directly 
+involve the software itself, while others indirectly involve it (e.g., securing the development 
+environment). 
+Future work may expand on this publication and potentially cover topics such as how the SSDF 
+may apply to and vary for particular software development methodologies and associated 
+practices like DevOps, how an organization can transition from their current software 
+development practices to also incorporating the SSDF practices, and how the SSDF could be 
+applied in the context of open-source software. Future work will likely take the form of use cases 
+so that the insights will be more readily applicable to specific types of development 
+environments, and it will likely include collaboration with the open-source community and other 
+groups and organizations. 
+This document identifies secure software development practices but does not prescribe how to 
+implement them. The focus is on the outcomes of the practices to be implemented rather than on 
+ 
+1  Note that SDLC is also widely used for “system development life cycle.” All usage of “SDLC” in this document is 
+referencing software, not systems. 
+NIST SP 800-218  SSDF VERSION 1.1 
+    
+ 
+2 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-218 
+ 
+the tools, techniques, and mechanisms used to do so. Advantages of specifying the practices at a 
+high level include the following: 
+• Can be used by organizations in any sector or community, regardless of size or 
+cybersecurity sophistication 
+• Can be applied to software developed to support information technology (IT), industrial 
+control systems (ICS), cyber-physical systems (CPS), or the Internet of Things (IoT) 
+• Can be integrated into any existing software development workflow and automated 
+toolchain; should not negatively affect organizations that alrea

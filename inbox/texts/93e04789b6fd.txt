@@ -1,0 +1,139 @@
+URL: https://help.openai.com/en/articles/8304786-keeping-your-openai-account-secure
+
+Keeping your OpenAI account secure | OpenAI Help Center
+Keeping your OpenAI account secure
+Protect your account, review security activity, and respond to suspected unauthorized access.
+Updated: 3 days ago
+Overview
+Use this guide to protect your OpenAI account, review security activity, and manage active sessions. If you use the OpenAI API, follow the API key guidance to protect your keys and monitor usage.
+If you think your account or API key has been compromised, go to 
+Respond to a suspected compromise
+ for the steps to secure access and report unauthorized activity.
+Keep your account secure
+Start with your sign-in credentials and security settings. These steps can help reduce the risk of unauthorized account access.
+Use strong, unique sign-in credentials
+If you use a password, use a unique password that you do not reuse on other sites. We recommend using a password manager to generate and store passwords.
+Change your password right away if you think it was exposed, reused, or shared.
+Enable multi-factor authentication (MFA)
+Enable multi-factor authentication (MFA) to add another verification step during sign-in. For more information, see: 
+Enabling or disabling multi-factor authentication (MFA)
+.
+Even if someone gets your password, they would still need the second factor to access your account.
+Enabling MFA does not cancel existing logins. If you suspect unauthorized access, change your password if you use one and log out of all sessions before enabling MFA.
+If you want hardware-backed account protection and do not already have a security key, eligible OpenAI users can learn about the OpenAI + Yubico YubiKey bundle. To learn more, see: 
+OpenAI + Yubico YubiKey bundle
+.
+Use Advanced Account Security
+For eligible consumer ChatGPT accounts, Advanced Account Security adds stronger sign-in requirements and stricter account safeguards. For more information, see: 
+Advanced Account Security
+. It is not available for ChatGPT Enterprise users, enterprise-managed accounts, or accounts associated with an enterprise-managed domain.
+Be cautious with emails and links
+Be cautious with emails that ask for credentials or direct users to web pages that require account details.
+Always double-check the email address and URL to make sure they are from a trusted source.
+Review account activity and manage sessions
+Security history shows past security events. Use 
+Active sessions
+ to review and manage current sessions.
+Review your security history
+Security history shows recent security events for your OpenAI account. Examples include sign-ins, sign-outs, password changes, and changes to multi-factor authentication (MFA), passkeys, and other security settings.
+To open your security history on the web:
+In ChatGPT, go to 
+Settings
+.
+Select 
+Security and login
+.
+Select 
+Security history
+.
+Review the event type and time alongside the location and device details. Some details may be approximate or unavailable.
+If you see activity you didn’t perform or authorize, follow the steps in 
+Respond to a suspected compromise
+.
+Log out of all sessions
+You can log out of all active sessions across devices. To review and manage individual sessions, see: 
+Managing active sessions in ChatGPT
+.
+In ChatGPT on the web:
+Go to 
+Settings
+.
+Select 
+Security and login
+.
+Select 
+Active sessions
+.
+Find 
+Log out of all sessions
+.
+Select 
+Log out all
+.
+In the confirmation modal, select 
+Log out of all devices
+.
+This logs you out of all active sessions across devices, including your current session. It may take up to 30 minutes for other ChatGPT sessions to be logged out.
+On Platform, go to 
+Your Profile > Security
+ and select 
+Log out of all devices
+.
+Protect your API keys
+If you use the OpenAI API, protect your API keys as well as your sign-in credentials. An exposed API key can allow unauthorized API usage through your account, which can result in charges or activity that violates our terms of service.
+Use environment variables
+Store your API key in environment variables within your development environment. This helps keep the key out of application code and reduces the risk of exposure.
+If you use GitHub Actions, use 
+GitHub secrets
+ to store your API key.
+Do not ship your API key
+Do not embed your API key directly in an application, such as a mobile app. This makes the key vulnerable to exposure and misuse.
+Be cautious with third-party products
+Use caution with third-party libraries, frameworks, and tools that request access to your API key. Even if a product seems reputable, there is still a risk of key exposure or misuse.
+Before using a third-party product that requires your API key, review the company and the product carefully. Check reviews, read the privacy policy, and look for any security concerns raised by the community.
+Review code before publishing
+Before pushing code to public repositories, review it to make sure no sensitive information, such as API keys, is exposed.
+Use automated scanning tools that can flag potential leaks. You can also review 
+GitHub's secret scanning tutorial
+ for more guidance.
+When OpenAI detects an API key on the public internet, or leaked inside an app in an app store, the API key is disabled immediately.
+Rotate your API keys
+Periodically change your API keys by deleting old keys and creating new ones through the 
+API key dashboard
+.
+Monitor API spending and usage
+Set multiple spend thresholds, such as 90% and 95%, against a monthly budget at the organization or project level to monitor monthly spend.
+Configure custom email recipients to integrate with mailing lists, incident management platforms, and messaging platforms. This can be configured in Platform settings.
+You can also enforce an organization or project hard limit to stop affected API requests when tracked spend reaches that amount. Enforcement is not instantaneous, so recorded spend may slightly exceed the limit. For more information, see: 
+Spend limits
+.
+Use separate API keys for each feature, team, product, or project to make usage easier to track. For more information, see: 
+tracking usage by API key
+.
+Respond to a suspected compromise
+Act quickly if you suspect unauthorized account access or an exposed API key. Follow the steps that match your situation.
+Secure your account after suspected unauthorized access
+If you use a password and think it was exposed, reused, or shared, change it right away.
+Log out of all sessions
+ using the instructions above.
+If you use the OpenAI API, delete your API keys and review your API usage for unexpected activity.
+Review your security history
+ for unfamiliar activity. Keep details that may help with account recovery.
+Report unauthorized activity
+.
+Revoke an exposed API key
+If you think an API key has been compromised:
+Delete the affected key through the 
+API key dashboard
+.
+Review your API usage for unexpected activity and keep the details.
+Report unauthorized activity
+.
+Report unauthorized activity
+To report activity you didn’t authorize, use the 
+unauthorized activity form
+ and select “
+Report fraudulent activity involving my account
+.” Describe the activity you don’t recognize. Never include your password, verification codes, or full API key. If you’ve already submitted the form for this activity, you don’t need to submit it again.
+Was this article helpful?
+Submit

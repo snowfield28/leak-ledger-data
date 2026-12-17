@@ -1,0 +1,7 @@
+URL: https://sweb.coralnet.or.jp/coralnet/ja/mail/
+
+CORALNET サポートWeb - メールアカウントログイン
+メールアカウントログイン
+メールアドレス
+パスワード
+ログイン状態を記憶する
