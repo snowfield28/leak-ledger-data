@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9526,6 +9526,149 @@
    ],
    "ind": "公共機関",
    "pendingReason": "公式発表のURLを特定できていない。公式文面を manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "festaria-blastmail-2610",
+   "co": "フェスタリア（festaria Online Shop／委託先 ブラストメール）",
+   "date": "2026-10-23",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": 141589,
+   "label": "141,589件（報道）",
+   "st": "c",
+   "items": [
+    "mail",
+    "id"
+   ],
+   "itemsText": "会員ID、メールアドレス（報道）",
+   "who": [
+    "cust"
+   ],
+   "sum": "メール配信サービス「ブラストメール」への不正アクセスで顧客の会員IDとメールアドレスが漏えいしたと、12月15日に最終報告が公表されたと報じられた。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を照合できていない。",
+   "official": [
+    [
+     "会員ID・メールアドレスの流出について 最終報告（2026/12/15、本文未読）",
+     "https://onlineshop.festaria.jp/news/202612151530"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/festaria-blastmail-data-breach-141589-202612/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（公式サイトが403。https://onlineshop.festaria.jp/news/202612151530 ）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "tabelog-dev-env-2612",
+   "co": "株式会社カカクコム（食べログの開発・検証環境）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 85000,
+   "label": "約8.5万件（報道）",
+   "st": "p",
+   "items": [
+    "name",
+    "mail"
+   ],
+   "itemsText": "氏名、メールアドレスなど（報道）",
+   "who": [
+    "unk"
+   ],
+   "sum": "食べログの開発・検証環境が不正アクセスを受け、個人情報を含むデータが取得・閲覧された可能性があると報じられた。報道により件数の示し方（約8.5万件／約129万5,000件）が異なる。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を照合できていない。",
+   "official": [
+    [
+     "当社サービスの開発・検証環境への不正アクセスによる情報漏えいに関するお詫びとお知らせ（2026/12/10、本文未読）",
+     "https://corporate.kakaku.com/news/20261210"
+    ]
+   ],
+   "src": [
+    [
+     "ScanNetSecurity",
+     "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "自動取得不可（https://corporate.kakaku.com/news/20261210 は本文がJavaScript描画で読めない）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "fujita-hu-academic-system-2612",
+   "co": "藤田医科大学（学務情報システム）",
+   "date": "2026-12-17",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "約2万件（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "cust"
+   ],
+   "sum": "学務情報システムへの不正アクセスで個人情報が漏えいしたおそれがあると大学が12月17日に公表した。報道は在学生・受験生・卒業生の約2万件と伝える。6月の藤田医科大学病院の事案とは別。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を照合できていない。",
+   "official": [
+    [
+     "不正アクセス被害による情報漏えいに関するお詫びとご報告（2026/12/17、添付PDF未読）",
+     "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/fujita-medical-university-cyberattack-student-data-breach-20000-20261216/"
+    ]
+   ],
+   "ind": "大学・学校",
+   "pendingReason": "大学の公式ページ本文で漏えいのおそれは確認したが、件数・項目が載る添付PDF（https://www.fujita-hu.ac.jp/admission/vsfo8q000002m79q.pdf）を取得できず照合できていない。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "inuyama-education-file-2612",
+   "co": "愛知県犬山市（教育支援センターの文書ファイル紛失）",
+   "date": "2026-12-01",
+   "cause": "loss",
+   "types": [
+    "紛失・盗難"
+   ],
+   "n": 109,
+   "label": "児童生徒91名・保護者18名（報道）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "cust"
+   ],
+   "sum": "市教育部の職員が教育支援センター利用者の個人情報が載った文書ファイル1冊を紛失し、12月1日に戒告処分が公表されたと報じられた。",
+   "status": "ongoing",
+   "statusText": "公式発表の本文を照合できていない。",
+   "official": [
+    [
+     "職員の懲戒処分について（2026/12/1、添付PDF未読）",
+     "https://www.city.inuyama.aichi.jp/shisei/syokuin/1000635/1003715.html"
+    ]
+   ],
+   "src": [
+    [
+     "ScanNetSecurity",
+     "https://scan.netsecurity.ne.jp/article/2026/12/17/57077.html"
+    ]
+   ],
+   "ind": "公共機関",
+   "pendingReason": "自動取得不可（https://www.city.inuyama.aichi.jp/shisei/syokuin/1000635/1003715.html の添付PDFを取得できない）。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }

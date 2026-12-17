@@ -1008,16 +1008,6 @@
    "checked": "2026-12-08"
   },
   {
-   "id": "goldwin-ec-2612",
-   "co": "株式会社ゴールドウイン（自社ECシステム）",
-   "date": "2026-12-07",
-   "reason": "公式発表は不正アクセスとサービス停止を知らせ、情報漏えいの有無は調査中とするのみで、漏えいやその可能性は公表していない。続報待ち。",
-   "official": [
-    "https://about.goldwin.co.jp/news/page-41146"
-   ],
-   "checked": "2026-12-09"
-  },
-  {
    "id": "macromill-myresearch-2612",
    "co": "株式会社マクロミル（法人向け「マクロミル Myリサーチページ」）",
    "date": "2026-12-03",
@@ -1228,6 +1218,36 @@
     "https://www.city.hiratsuka.kanagawa.jp/sangyo/page33_00078.html"
    ],
    "checked": "2026-12-17"
+  },
+  {
+   "id": "jimga-statistics-2612",
+   "co": "一般社団法人日本産業・医療ガス協会（統計データ報告システム）",
+   "date": "2026-12-15",
+   "reason": "公式発表は、データベースへの不正接続や不正ログイン・改ざんは認められず、個人を特定する氏名・住所・連絡先等は保管していないと説明。漏えいやその可能性は公表していない。",
+   "official": [
+    "https://www.jimga.or.jp/news/detail.php?id=1792"
+   ],
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "osaka-pref-disaster-system-2612",
+   "co": "大阪府（防災情報システム）",
+   "date": "2026-12-14",
+   "reason": "公式発表に、現時点でメールアドレス等の個人情報の流出は確認されていないと明記（不正アクセスによる情報更新・防災メールの一部停止）。",
+   "official": [
+    "https://www.pref.osaka.lg.jp/hodo/fumin/o020090/prs_51168.html"
+   ],
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "nippon-rad-atabo5-2612",
+   "co": "日本ラッド株式会社（クラウドサービス「アタボー5」）",
+   "date": "2026-12-16",
+   "reason": "公式発表は2社の環境へのランサムウェア侵入とデータの利用不能を公表し、情報漏えいは調査中とするのみで、個人情報の漏えいやその可能性には触れていない。続報待ち。",
+   "official": [
+    "https://www.nippon-rad.co.jp/ir/release/data/20261216.pdf"
+   ],
+   "checked": "2026-12-18"
   }
  ]
 }
