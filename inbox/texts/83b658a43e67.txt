@@ -1,0 +1,63 @@
+URL: https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html
+
+Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構
+グローバルナビゲーションへジャンプ
+コンテンツへジャンプ
+フッターへジャンプ
+情報セキュリティ
+トップページ
+情報セキュリティ
+重要なセキュリティ情報
+2026年度
+Microsoft 製品の脆弱性対策について(2026年12月)
+Microsoft 製品の脆弱性対策について(2026年12月)
+公開日：2026年12月9日
+最終更新日：2026年12月11日
+注釈：
+追記すべき情報がある場合には、その都度このページを更新する予定です。
+概要
+2026年12月9日（日本時間）に Microsoft 製品に関するセキュリティ更新プログラムが公表されています。
+これらの脆弱性を悪用された場合、アプリケーションプログラムが異常終了する、攻撃者によってパソコンを制御される、といった様々な被害が発生するおそれがあります。
+---2026年12月9日更新---
+Microsoft 社で悪用の事実を確認済みと公表した、「CVE-2026-139934 - Azure API Management における権限昇格の脆弱性」、「CVE-2026-145693 - Microsoft Exchange Server のなりすましの脆弱性」について、本脆弱性に対する修正プログラムは12月のセキュリティ更新プログラム（月例）に含まれていません。
+---2026年12月10日更新---
+この内 CVE-2026-142748 の脆弱性については、2026年12月10日（現地時間）に、米国サイバーセキュリティ・インフラストラクチャセキュリティ庁（CISA：Cybersecurity and Infrastructure Security Agency）のKEVカタログ（Known Exploited Vulnerabilities Catalog）に悪用が確認された脆弱性として掲載されました。
+今後、被害が拡大するおそれがあるため、速やかにセキュリティ更新プログラムを適用してください。
+---2026年12月11日更新---
+2026年12月11日（日本時間）、Microsoft社で悪用の事実を確認済みと公表した、 CVE-2026-105519の脆弱性について、定例外のセキュリティ更新プログラムが公開されました。この脆弱性が悪用された場合、アプリケーションプログラムが異常終了したり、攻撃者にパソコンを制御されたりするなど、さまざまな被害が発生するおそれがあります。
+今後、被害が拡大する可能性があるため、速やかにセキュリティ更新プログラムを適用してください。
+対策
+脆弱性の解消 - セキュリティ更新プログラムの適用
+セキュリティ更新は通常自動で行われます。Windows Update を通じて、セキュリティ更新プログラムや重要な更新が自動的にダウンロードされインストールされます。
+また、更新管理を行っている組織は Microsoft 社のセキュリティ更新プログラムの情報を参照の上、早期に更新の展開をしてください。
+Windows Update からセキュリティ更新プログラムを確認いただけます。また、セキュリティ更新プログラムの適用は再起動が必要になることがあります。
+Windows Update の利用方法については以下のサイトを参照してください。
+Windows Update:よくあるご質問
+参考情報
+Microsoft
+Microsoft Blog Japan Security Team
+2026 年 12 月のセキュリティ更新プログラム
+CVE-2026-139934 - Azure API Management における権限昇格の脆弱性 
+CVE-2026-145693 - Microsoft Exchange Server のなりすましの脆弱性
+CVE-2026-142748 - .NET Framework のリモートでコードが実行される脆弱性
+CVE-2026-105519 - Microsoft Internet Information Services リモートでコードが実行される脆弱性
+CISA Known Exploited Vulnerabilities Catalog
+CVE-2026-139934 - Microsoft Azure API Management Incorrect Authorization Vulnerability
+CVE-2026-145693 - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability
+CVE-2026-142748 - Microsoft .NET Framework Code Injection Vulnerability
+CVE-2026-105519- Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
+お問い合わせ先
+IPA セキュリティセンター
+E-mail
+注釈
+個別のシステムおよび環境に関するご質問を頂いても回答ができない場合があります。
+詳しくは製品ベンダなどにお問合せください。
+更新履歴
+2026年12月9日
+掲載
+2026年12月9日
+12月の月例セキュリティ更新プログラムにCVE-2026-139934、CVE-2026-145693の修正が含まれていないため、概要から当該CVE番号に関する記載を削除
+2026年12月10日
+CISA Known Exploited Vulnerabilities Catalog に CVE-2026-142748 が掲載されたことに伴い、概要を更新
+2026年12月11日
+CVE-2026-105519 に関する定例外のセキュリティ更新プログラムが公開されたことに伴い、概要を更新
