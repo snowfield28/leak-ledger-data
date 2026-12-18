@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -6541,40 +6541,6 @@
    "announced": "2026-10-23"
   },
   {
-   "id": "greenmonster-fxnavi-2610",
-   "co": "グリーンモンスター株式会社（FXデモトレードアプリ「FXなび」）",
-   "date": "2026-10-23",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "約619万件のユーザー情報等（個人情報に該当しないデータを含む）",
-   "st": "p",
-   "items": [
-    "mail"
-   ],
-   "itemsText": "メールアドレス66,003件、性別・年代・職業分類、XのID、ニックネーム、初回アンケート回答、ログイン用認証情報、引き継ぎコードなど（報道）",
-   "notIncl": "氏名・住所・電話番号・生年月日・カード情報・銀行口座情報・マイナンバーは登録項目に含まれない（報道）",
-   "who": [
-    "cust"
-   ],
-   "sum": "報道によると、APIの機能の問題で2026年4月27日〜30日にユーザー情報等が継続的に取得されていた可能性が判明し、個人情報を含む約619万件が第三者に取得されたおそれがあると10月23日に公表。",
-   "status": "ongoing",
-   "statusText": "10月23日の第一報（報道）。",
-   "resp": "",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/greenmonster_fxnavi_cyberattack_personal_data_leak_risk_2026102/"
-    ]
-   ],
-   "ind": "通信・IT",
-   "pendingReason": "公式の適時開示（https://www.nikkei.com/nkd/disclosure/tdnr/20261023555394/）は有料会員限定で本文が読めない。inboxの同社サイトはアプリ紹介ページで本件の発表ではない。manual/ に公式文面を貼れば反映できる。",
-   "announced": "2026-10-23"
-  },
-  {
    "id": "treasure-factory-2610",
    "co": "株式会社トレジャー・ファクトリー（出張買取・トレファク引越の案件管理システム）",
    "date": "2026-10-23",
@@ -9669,6 +9635,258 @@
    ],
    "ind": "公共機関",
    "pendingReason": "自動取得不可（https://www.city.inuyama.aichi.jp/shisei/syokuin/1000635/1003715.html の添付PDFを取得できない）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "hamamatsu-iwata-miraijuku-2612",
+   "co": "浜松いわた信用金庫（会員組織「未来塾」の会員専用サイト）",
+   "date": "2026-12-16",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 1536,
+   "label": "最大1,536名（報道）",
+   "st": "c",
+   "items": [
+    "name",
+    "mail",
+    "work"
+   ],
+   "itemsText": "会員氏名、顔写真、社名・業種・会社住所・電話・FAX、メールアドレス、取引店舗、役職（報道）",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、未来塾の会員専用サイトが2026年12月13日に不正アクセスを受け、会員情報の一部が漏えいし、最大1,536名分に漏えいのおそれがある。",
+   "status": "ongoing",
+   "statusText": "12月16日公表（報道）。",
+   "resp": "",
+   "official": [
+    [
+     "お知らせ（PDF）",
+     "https://hamamatsu-iwata.jp/notice/docs/20261216.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/hamamatsu-iwata-shinkin-miraijuku-data-breach-1536-2026/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "自動取得不可（公式PDFが error:PdfStreamError で取得できず、検索でも別経路なし）。manual/ に公式文面を貼れば反映できる。公式: https://hamamatsu-iwata.jp/notice/docs/20261216.pdf"
+  },
+  {
+   "id": "nakatomi-shop-2612",
+   "co": "株式会社ナカトミ（直販ECサイト「ナカトミショップ」）",
+   "date": "2026-08-25",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 7628,
+   "label": "最大7,628件（報道。カード情報70件、会員情報4,051件、受注情報3,507件）",
+   "st": "p",
+   "items": [
+    "card",
+    "name",
+    "addr",
+    "tel",
+    "mail"
+   ],
+   "itemsText": "カード名義・番号・有効期限・セキュリティコード（70件）、会員ID・氏名・電話・住所・メール・ポイント等（4,051件）、受注情報（3,507件）（報道）",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、決済画面の改ざんによるWebスキミングで、2026年6月17日〜8月17日のカード情報70件などが漏えいした可能性がある。12月14日に第2報を公表。",
+   "status": "ongoing",
+   "statusText": "12月14日の第2報（報道）。",
+   "resp": "",
+   "official": [
+    [
+     "第2報（2026/12/14）",
+     "https://www.nakatomi-sangyo.com/info/20261214.pdf"
+    ],
+    [
+     "第一報（2026/8/25）",
+     "https://nakatomi-sangyo.com/info/20260826.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nakatomi-shop-web-skimming-data-breach-7628/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（公式PDFが error:SSLError、検索でも別経路なし）。manual/ に公式文面を貼れば反映できる。公式: https://www.nakatomi-sangyo.com/info/20261214.pdf"
+  },
+  {
+   "id": "azstaff-web-2612",
+   "co": "株式会社アズスタッフ（運営する複数のWebサイト）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "birth",
+    "id"
+   ],
+   "itemsText": "問い合わせ者・応募者・スタッフ従業員の氏名、住所、生年月日、保有免許、ポータルのログイン名と不可逆変換済みパスワード等（報道）",
+   "notIncl": "クレジットカード番号・銀行口座情報は対象外（報道）",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "報道によると、2026年12月8日にWebサイト管理画面へ不正ログインされ不正プログラムが設置された。同一サーバー上の複数サイトに影響し、応募者・スタッフ等の個人情報が漏えいした可能性がある。件数は公表されていない。",
+   "status": "ongoing",
+   "statusText": "報道ベース。",
+   "resp": "",
+   "official": [
+    [
+     "お知らせ",
+     "https://www.azstaff.co.jp/news/5032/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/azstaff-multiple-websites-unauthorized-access-data-breach-risk-202612/"
+    ]
+   ],
+   "ind": "人材・教育・業務支援",
+   "pendingReason": "自動取得不可（公式が error:http403、検索でも別経路なし）。公表日は未確認（date は報道の収集日）。manual/ に公式文面を貼れば反映できる。公式: https://www.azstaff.co.jp/news/5032/"
+  },
+  {
+   "id": "financie-oshikatsu-2612",
+   "co": "株式会社フィナンシェ（推し活プラス／FiNANCiE連携）",
+   "date": "2026-12-16",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 3723,
+   "label": "3,723件",
+   "st": "c",
+   "items": [
+    "mail",
+    "id"
+   ],
+   "itemsText": "メールアドレス、推し活プラスとFiNANCiEの会員ID、Slug、表示名（各3,723件）。ポイント付与額など（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、12月10日に推し活プラスの管理画面の認証・権限制御の不備を突かれ、会員情報が持ち出された。公式発表の本文は取得できず未照合。",
+   "status": "ongoing",
+   "statusText": "報道ベース（12月16日公表）。公式本文未確認。",
+   "resp": "報道によると管理画面を緊急停止、個人情報保護委員会へ報告、警察へ相談。",
+   "ind": "通信・IT",
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/financie-oshikatsu-plus-data-breach-3723-2026/"
+    ]
+   ],
+   "official": [
+    [
+     "フィナンシェ お知らせ",
+     "https://www.corp.financie.jp/posts/KcGQABpK"
+    ]
+   ],
+   "pendingReason": "自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。公式ページはthin（本文10文字）、サポート記事は403、WebFetchでも本文なし。"
+  },
+  {
+   "id": "sada-construction-ransomware-2612",
+   "co": "佐田建設株式会社（旧業務システムのサーバー）",
+   "date": "2026-12-16",
+   "announced": "2026-12-16",
+   "cause": "cyber",
+   "types": [
+    "ランサムウェア",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "旧業務システムを運用するサーバーが外部から不正アクセスを受け、ランサムウェア被害が発生した。情報漏えいの有無と影響範囲は調査中。",
+   "status": "ongoing",
+   "statusText": "2026年12月16日の第一報。漏えいの有無と影響範囲を調査中。",
+   "resp": "被害サーバーを隔離・保全し、感染経路の特定とセキュリティ強化を実施。必要なシステムの復旧を進めている。新たな事実が判明すれば改めて公表する。",
+   "contact": {
+    "note": "公式発表に窓口の記載なし",
+    "src": "https://www.sata.co.jp/ir/ir-news/6592"
+   },
+   "official": [
+    [
+     "当社旧業務システムへの不正アクセスに関するお知らせとお詫び（2026/12/16）",
+     "https://www.sata.co.jp/ir/ir-news/6592"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/sada-construction-legacy-system-ransomware-attack-20261216/"
+    ]
+   ],
+   "ind": "建設・不動産",
+   "pendingReason": "公式発表は情報漏えいの有無・影響範囲を調査中とするのみで、個人情報への言及がない。続報待ち。"
+  },
+  {
+   "id": "mizushima-gas-2612",
+   "co": "水島ガス株式会社（Web検針票サービス「EGG-NAVI」／提供元 AQライフ）",
+   "date": "2026-12-16",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 1968,
+   "label": "1,968件",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "id"
+   ],
+   "itemsText": "氏名、住所、電話番号、メールアドレス、ログインID、パスワード（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "プロパンガス利用者の情報が、AQライフ提供のWeb検針票サービス「EGG-NAVI」への不正アクセスにより流出したと12月16日に発表（報道ベース）。",
+   "status": "ongoing",
+   "statusText": "報道ベース。水島ガス自身の発表本文は未確認。",
+   "resp": "Web検針票サービスは停止中。対象者へは準備が整い次第個別連絡の予定（報道ベース）。",
+   "official": [
+    [
+     "水島ガス お知らせ（2026/12/16・本文未取得）",
+     "https://www.mizushima-gas.co.jp/data/5510/press_dtl/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/mizushima-gas-egg-navi-data-breach-1968-20261216/"
+    ]
+   ],
+   "ind": "エネルギー",
+   "pendingReason": "自動取得不可（水島ガス公式サイトは ConnectTimeout で取得できず、別経路でも本文を確認できなかった）。manual/ に公式文面を貼れば反映できる。AQライフ側の発表（aqlife.co.jp）は提供元自身の発表で、水島ガスの件数1,968件は確認できないため照合不可。"
   }
  ]
 }

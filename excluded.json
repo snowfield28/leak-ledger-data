@@ -1248,6 +1248,67 @@
     "https://www.nippon-rad.co.jp/ir/release/data/20261216.pdf"
    ],
    "checked": "2026-12-18"
+  },
+  {
+   "id": "sapporo-group-web-2612",
+   "co": "サッポロビール（グループの一部Webサイト：サッポロビール・ブルーシール等4サイト）",
+   "date": "2026-12-17",
+   "reason": "12月17日の公式発表は関連サーバーへの不正アクセスの可能性とサイト停止の継続を伝えるのみで、個人情報の漏えい・漏えいの可能性に触れていない。",
+   "official": [
+    "https://www.sapporobreweries.com/notice/detail/20261217000020.html"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "rissho-ntt-cert-2612",
+   "co": "立正大学（NTT西日本「証明書発行サービス」の停止）",
+   "date": "2026-12-15",
+   "reason": "公式発表はサービス停止中と窓口・郵送での発行案内のみで、漏えいに触れていない。",
+   "official": [
+    "https://www.ris.ac.jp/news/2026_certificate-issuance.html"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "omu-ntt-cert-2612",
+   "co": "大阪公立大学（NTT西日本「証明書発行サービス」・卒業生向け）",
+   "date": "2026-12-14",
+   "reason": "公式発表はNTT西日本の不正アクセス発表の紹介と影響確認中との記載のみで、本学情報の漏えい・可能性に触れていない。サービスは10月2日からシステム障害で停止中。",
+   "official": [
+    "https://www.omu.ac.jp/news/12316"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "pmda-reporting-2612",
+   "co": "独立行政法人医薬品医療機器総合機構（PMDA）安全対策システム（副作用等報告受付）",
+   "date": "2026-12-17",
+   "reason": "12月10日の不正アクセスで副作用等報告の受付システムを停止したが、12月17日の公式発表で「患者・医薬関係者・企業の皆様に関する情報の漏えいは確認できなかった」と明記。再開済みのため対象外。",
+   "official": [
+    "https://www.pmda.go.jp/about-pmda/news-release/0109.pdf",
+    "https://www.pmda.go.jp/about-pmda/news-release/0108.pdf"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "suken-japan-webserver-2612",
+   "co": "公益財団法人日本数学検定協会（団体専用マイページ等のWebサーバ）",
+   "date": "2026-12-16",
+   "reason": "公式発表では、攻撃を受けたWebサーバには個人情報が格納されておらず、個人情報を読み取った形跡は確認されていない。漏えいは確認されていないため対象外。",
+   "official": [
+    "https://www.su-gaku.net/information/20261216-23442/"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "ompu-mail-2612",
+   "co": "学校法人大阪医科薬科大学（教職員・学生のメールアカウント）",
+   "date": "2026-12-16",
+   "reason": "公式発表では、メールアカウント9件が不正利用され不審メールが送信されたが、メール内容や個人情報の漏えいは確認されていない。",
+   "official": [
+    "https://www.omp.ac.jp/snk2vl000000664f.html"
+   ],
+   "checked": "2026-12-19"
   }
  ]
 }
