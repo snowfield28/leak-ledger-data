@@ -1,0 +1,190 @@
+URL: https://oag.ca.gov/system/files/2026.12.14%20SGUS%20OMEGA%20Customer%20Notice%20Letter%20Data%20Breach.pdf
+
+Page 1 of 8 
+ 
+The Swatch Group (U.S.) Inc. 
+800 Waterford Way, Suite 1000, Miami, Florida 33126 
+ 
+Notice of Data Breach 
+ 
+«First_Name» «Last_Name» 
+«EMail_Address» 
+December 14, 2026 
+ 
+Dear Sir/Madam, 
+ 
+We would like to inform you of a data security incident which affected the OMEGA online store between 
+27th and 29th November 2026.  
+ 
+WHAT HAPPENED. 
+ 
+During these dates, unauthorized third parties exploited a vulnerability in a module connecting the store to 
+payment providers and gained access to certain customer data. 
+ 
+WHAT INFORMATION WAS INVOLVED.   
+ 
+The affected information may include first and last names, email addresses, telephone numbers and 
+purchase amounts relating to online orders placed via the OMEGA online store between 2017 and 2021. 
+No payment card details, bank account information or passwords were compromised. 
+ 
+WHAT WE ARE DOING. 
+The vulnerability originated from a third-party software component. Upon discovery, the online store was 
+immediately shut down, the vulnerability was remediated, and measures were implemented to prevent 
+further unauthorized access. 
+Based on our investigation, the main risk arising from this incident is the potential use of the affected 
+information for phishing attempts. We therefore recommend that you remain vigilant when receiving 
+unsolicited emails, refrain from clicking on suspicious links, and never disclose personal or payment 
+information to unverified senders. 
+WHAT YOU CAN DO.   
+ 
+Consistent with certain laws, we are providing you with the following information about steps that a 
+consumer can take to protect against potential misuse of personal information. 
+ 
+You should always remain vigilant for incidents of fraud and identity theft, including by regularly 
+reviewing your account statements and monitoring free credit reports.  If you discover any suspicious or 
+unusual activity on your accounts or suspect identity theft or fraud, be sure to report it immediately to 
+your financial institutions.  In addition, we recommend that you change your password for any online 
+account for which you use the same password that was used for MyOmega at the time of the incident. 
+ 
+Additionally, you may contact the Federal Trade Commission (“FTC”) or law enforcement, including 
+your state Attorney General, to report incidents of identity theft or to learn about steps you can take to 
+protect yourself from identity theft.  To learn more, you can go to the FTC’s website at 
+ 
+ 
+ Page 2 of 8 
+ 
+The Swatch Group (U.S.) Inc. 
+800 Waterford Way, Suite 1000, Miami, Florida 33126 
+www.ftc.gov/idtheft, or call the FTC at (877) IDTHEFT (438-4338) or write to Federal Trade 
+Commission, Consumer Response Center, 600 Pennsylvania Avenue, NW, Washington, DC 20580. 
+ 
+You may also periodically obtain credit reports from the nationwide credit reporting agencies.  If you 
+discover information on your credit report arising from a fraudulent transaction, you should request that 
+the credit reporting agency delete that information from your credit report file.  In addition, under the Fair 
+Credit Reporting Act, you are entitled to one free copy of your credit report every 12 months from each of 
+the three nationwide credit reporting agencies.  You may obtain a free copy of your credit report by going 
+to www.AnnualCreditReport.com or by calling (877) 322-8228.  You may contact the nationwide credit 
+reporting agencies at: 
+ 
+Equifax    Experian   TransUnion 
+(888) 378-4329   (888) 397-3742   (800) 680-7289 
+P.O. Box 740241  P.O. Box 9701   Fraud Victim Assistance Division 
+Atlanta, GA 30374-0241 Allen, TX 75013  P.O. Box 2000 
+Equifax.com/personal/  Experian.com/help  Chester, PA  19022 
+credit-report-services      TransUnion.com/credit-help 
+ 
+In addition, you may obtain additional information from the FTC and the credit reporting agencies about 
+fraud alerts and security freezes. You can add a fraud alert to your credit report file to help protect your 
+credit information.  A fraud alert can make it more difficult for someone to get credit in your name 
+because it tells creditors to follow certain procedures to protect you, but it also may delay your ability to 
+obtain credit.  You may place a fraud alert in your file by calling any of the nationwide credit reporting 
+agencies listed above.  As soon as that agency processes your fraud alert, it will notify the other two 
+agencies, which then must also place fraud alerts in your file.  In addition, you can contact the nationwide 
+credit reporting agencies regarding how you may place a security freeze to restrict access to your credit 
+report. 
+ 
+FOR MORE INFORMATION. 
+ 
+Should you have any questions, please contact us at Privacy.US@swatchgroup.com. 
+ 
+Sincerely, 
+  
+  
+By: ____________________________   
+Grégoire L. Sierro 
+OMEGA Brand President   
+  
+By: _____________________    
+Hajra Patel 
+Senior Vice President and CFO 
+ 
+ 
+
+ 
+ 
+ Page 3 of 8 
+ 
+The Swatch Group (U.S.) Inc. 
+800 Waterford Way, Suite 1000, Miami, Florida 33126 
+IF YOU ARE A MARYLAND RESIDENT:  You may obtain information about avoiding identity theft from 
+the FTC or the Maryland Attorney General’s Office.  These offices can be reached at: 
+ 
+Federal Trade Commission  Office of the Attorney General 
+Consumer Response Center  Consumer Protection Division 
+600 Pennsylvania Avenue, NW  200 St. Paul Place 
+Washington, DC 20580   Baltimore, MD 21202 
+(877) IDTHEFT (438-4338)  (888) 743-0023 
+http://www.ftc.gov/idtheft/ https://oag.maryland.gov/our-office/Pages/consumer-
+protection-division.aspx 
+ 
+IF YOU ARE A NEW YORK RESIDENT:  You may obtain information about security breach response 
+and identity theft prevention and protection from the FTC or from the following New York state agencies: 
+ 
+Federal Trade Commission  New York Attorney General New York Department of State 
+Consumer Response Center  Consumer Frauds &  Division of Consumer Protection 
+600 Pennsylvania Avenue, NW  Protection Bureau  99 Washington Avenue 
+Washington, DC 20580   120 Broadway, 3rd Floor Suite 650 
+(877) IDTHEFT (438-4338)  New York, NY 10271  Albany, New York 12231 
+www.consumer.gov/idtheft  (800) 771-7755   (800) 697-1220 
+     www.ag.ny.gov   www.dos.ny.gov 
+ 
+IF YOU ARE A NORTH CAROLINA RESIDENT:  You may obtain information about preventing identity 
+theft from the FTC or the North Carolina Attorney General’s Office.  These offices can be reached at: 
+ 
+Federal Trade Commission  North Carolina Department of Justice 
+Consumer Response Center  Attorney General Josh Stein 
+600 Pennsylvania Avenue, NW  9001 Mail Service Center 
+Washington, DC 20580   Raleigh, NC 27699-9001 
+(877) IDTHEFT (438-4338)  (877) 566-7226 
+www.consumer.gov/idtheft  http://www.ncdoj.gov 
+ 
+ 
+IF YOU ARE A MASSACHUSETTS RESIDENT: Under Massachusetts law, you have the right to 
+obtain a police report in regard to this incident.  If you are the victim of identity theft, you also have the 
+right to file a police report and obtain a copy of it. 
+ 
+You also have a right to place a security freeze on your credit report.  A security freeze prohibits a credit 
+reporting agency from releasing any information from a consumer’s credit report without written 
+authorization.  However, please be aware that placing a security freeze on your credit report may delay, 
+interfere with, or prevent the timely approval of any requests you make for new loans, mortgages, 
+employment, housing or other services. 
+ 
+There is no charge to place, lift or remove a security freeze.  To place a security freeze on your credit 
+report, you must send a written request to each of the three credit reporting agencies listed above. 
+ 
+In order to request a security freeze, you will need to provide the following information: 
+ 
+ 
+ Page 4 of 8 
+ 
+The Swatch Group (U.S.) Inc. 
+800 Waterford Way, Suite 1000, Miami, Florida 33126 
+ 
+(1) Your full name (including middle initial as well as Jr., Sr., II, III, etc.); 
+(2) Social Security number; 
+(3) Date of birth; 
+(4) Your prior addresses if you have moved in the past several years; 
+(5) Proof of current address (e.g., a current utility bill or telephone bill); 
+(6) A legible photocopy of a government issued identification card (e.g., state driver’s license or 
+ID card or military identification);. 
+ 
+The credit reporting agencies have three (3) business days after receiving your request to place a security 
+freeze on your credit report if a request is made by mail, and one (1) day after making a request by phone 
+or online.  The credit reporting agencies must also send written confirmation to you within five (5) 
+business days and provide you with a unique personal identification number (PIN) or password, or both 
+that can be used by you to authorize the removal or lifting of the security freeze. 
+ 
+To lift the security freeze in order to allow a specific entity access to your credit report, you must send a 
+request to the credit reporting agencies by mail, telephone, or online and include proper identification 
+(name, address, and Social Security number) and the PIN number or password provided to you when you 
+placed the security freeze, as well as the identities of the entity you would like to receive your credit 
+report or the specific period of time you want the credit report available.  The credit reporting agencies 
+have three (3) business days after receiving your request to lift the security freeze for the identified entity 
+or for the specified period of time if requested by mail, and one (1) hour to lift the freeze after a request 
+by phone or online. 
+ 
+To remove the security freeze, you must send a request to each of the three credit reporting agencies by 
+mail, telephone, or online and include proper identification (name, address, and Social Security number) 
+and the PIN number or password provided to you when you placed the security freeze.  The credit 
+reporting agencies have three (3) business days after receiving your request to remove the security freeze 
+if requested by mail, and one (1) hour to remove the freeze after a request by phone or online.

@@ -1,0 +1,45 @@
+URL: https://redis.io/docs/latest/develop/use-cases/
+
+Redis use cases | Docs
+{"categories":["docs","develop","stack","oss","rs","rc"],"description":"Learn how to implement common use cases with Redis","duplicateOf":"head:data-ai-metadata","location":"body","title":"Redis use cases","tableOfContents":{"sections":[{"id":"available-use-cases","title":"Available use cases"}]},"codeExamples":[]}
+ Redis use cases
+Learn how to implement common use cases with Redis
+This section provides practical examples and reference implementations for common Redis use cases.
+ Available use cases
+Rate limiting
+ - Implement token bucket rate limiting with Redis
+Session storage
+ - Store web sessions in Redis with TTL-based expiration
+Time series dashboard
+ - Build a rolling sensor graph demo with Redis time series data
+Leaderboards
+ - Build a ranked leaderboard with sorted sets and user metadata
+Cache-aside
+ - Cache database reads in Redis with TTL-bounded staleness
+Job queue
+ - Run a reliable background job queue with at-least-once delivery and visibility-timeout reclaim
+Prefetch cache
+ - Pre-load reference data into Redis so every read is a cache hit, kept current by a CDC sync worker
+Pub/sub messaging
+ - Broadcast real-time events to many consumers with channel and pattern subscriptions
+Streaming
+ - Process ordered event streams with consumer groups, replay, and configurable retention
+Recommendation engine
+ - Serve personalized recommendations under tight latency budgets by combining vector similarity with structured filters in a single Redis call
+Feature store
+ - Serve pre-computed ML features on the request path with mixed batch-and-streaming freshness using per-field TTL
+Semantic cache
+ - Reuse LLM responses for semantically similar queries to cut token costs and skip multi-second model calls on near-duplicate prompts
+Memory layer
+ - Give AI agents persistent memory that spans sessions and tasks — working memory per thread, long-term semantic recall, and a time-ordered event log on one Redis instance
+Matchmaking
+ - Allocate waiting players to game sessions by skill and wait time, with atomic claims, automatic cleanup, and a skill range that widens as players wait
+RATE THIS PAGE
+★
+★
+★
+★
+★
+ Back to top ↑
+ Submit
+On this page
