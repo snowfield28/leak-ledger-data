@@ -1309,6 +1309,46 @@
     "https://www.omp.ac.jp/snk2vl000000664f.html"
    ],
    "checked": "2026-12-19"
+  },
+  {
+   "id": "mhlw-kaigo-info-system-2612",
+   "co": "厚生労働省（介護サービス情報公表システム・電子請求受付システム）",
+   "date": "2026-12-18",
+   "reason": "公式発表は第三者による不正アクセス（384のID）と口座・メール変更申請の無効化を述べるが、個人情報の漏えいには触れていない。",
+   "official": [
+    "https://www.mhlw.go.jp/stf/newpage_78152.html"
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "toyama-one-wallet-2612",
+   "co": "富山県（地域通貨・ポイントアプリ「TOYAMA ONE Wallet」）",
+   "date": "2026-12-17",
+   "reason": "富山県の公式発表で、アプリへの不正アクセスは確認されておらず、個人情報等の漏洩はないとされている（基盤提供事業者の予防的停止）。",
+   "official": [
+    "https://www.pref.toyama.jp/140521/puresu_kinkyumente.html"
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "gaitame-fx-2612-01",
+   "co": "株式会社外為どっとコム（FX取引システム 12月1〜2日）",
+   "date": "2026-12-02",
+   "reason": "公式発表で、個人情報・口座情報の漏えいは確認されていないとされている。",
+   "official": [
+    "https://www.gaitame.com/info/news/2026/12/02_004173.html"
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "videoresearch-vrcip-2612",
+   "co": "株式会社ビデオリサーチ（契約社向けデータ提供システム「VR-CIP」）",
+   "date": "2026-12-17",
+   "reason": "公式発表で、調査協力者の個人情報の漏えいは確認されていないとされている（情報漏えいの有無は調査中）。続報で漏えいが出れば再確認。",
+   "official": [
+    "https://www.videor.co.jp/press/images/press_20261217.pdf"
+   ],
+   "checked": "2026-12-20"
   }
  ]
 }

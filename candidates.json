@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -4245,16 +4245,43 @@
   },
   {
    "id": "sodick-2605",
-   "co": "ソディック",
+   "co": "株式会社ソディック（サーバー／「ソディックサプライWeb注文システム」）",
    "cause": "cyber",
-   "sum": "サーバへの不正アクセスがあったとされる事案（個人情報への影響は未確認）。",
+   "sum": "2026年5月15日にサーバーへの不正アクセスを検知、12月11日にはサプライWeb注文システムでも不正アクセスを検知しサービスを停止。個人情報の漏えい（可能性）は公式発表に記載がない。",
    "src": [
     [
      "ScanNetSecurity",
      "https://scan.netsecurity.ne.jp/article/2026/05/28/55372.html"
+    ],
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/sodick-supply-web-order-system-cyberattack-20261218/"
     ]
    ],
-   "pendingReason": "Web検索の上限（200回）に達し、記事・公式発表とも開けなかった（ツールの制約で検索結果に出ていないURLは取得不可）。初回公表日が2026年5月かどうかも未確認。"
+   "pendingReason": "公式本文（2回分）を読んだが、個人情報の漏えい・漏えいの可能性の記載はなく『情報漏えいの有無を含め調査中』とするのみ。続報待ち。",
+   "date": "2026-05-21",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "status": "ongoing",
+   "statusText": "公式発表（2026/5/21・2026/12/18）は情報漏えいの有無を調査中とする。",
+   "resp": "サーバーの切り離し、アカウント無効化。Web注文は停止しFAX・電話で受注。",
+   "official": [
+    [
+     "当社サーバーへの不正アクセスに関するお知らせ（2026/5/21）",
+     "https://www.sodick.co.jp/pdf/260521151114_20260521_husei.pdf"
+    ],
+    [
+     "「ソディックサプライWeb注文システム」への不正アクセスに関するお知らせ（2026/12/18）",
+     "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261218/20261218599492.pdf"
+    ]
+   ],
+   "ind": "製造"
   },
   {
    "id": "aoyama-zaisan-2605",
@@ -8829,33 +8856,6 @@
    "pendingReason": "公式発表は個人情報漏えいの有無を調査中とするのみ。12/4のプレスリリースは本文未確認。続報待ち。"
   },
   {
-   "id": "kanken-unauthorized-2612",
-   "co": "公益財団法人日本漢字能力検定協会",
-   "date": "2026-12-01",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "sum": "不正アクセスを受けて一部ページを停止。",
-   "status": "ongoing",
-   "statusText": "続報待ち。",
-   "resp": "",
-   "official": [
-    [
-     "不正アクセスに伴う一部ページ停止のお知らせ（第1報）（2026/12/1）",
-     "https://www.kanken.or.jp/kanken/topics/2026/120115862.html"
-    ]
-   ],
-   "src": [],
-   "ind": "団体",
-   "pendingReason": "公式の第1報は個人情報への影響を確認中とするのみ。続報待ち。"
-  },
-  {
    "id": "chunichi-oshietenavi-2612",
    "co": "中日新聞社（「中日教えてナビ」）",
    "date": "2026-12-04",
@@ -9887,6 +9887,198 @@
    ],
    "ind": "エネルギー",
    "pendingReason": "自動取得不可（水島ガス公式サイトは ConnectTimeout で取得できず、別経路でも本文を確認できなかった）。manual/ に公式文面を貼れば反映できる。AQライフ側の発表（aqlife.co.jp）は提供元自身の発表で、水島ガスの件数1,968件は確認できないため照合不可。"
+  },
+  {
+   "id": "gaitame-login-2612",
+   "co": "株式会社外為どっとコム（マイページ・らくらくFX積立・外貨ネクストバイナリー・CFDネクスト）",
+   "date": "2026-12-15",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "sum": "ログインID・パスワードを使った不正アクセス（不正ログイン）を検知し、12月15日未明にサービスを約2時間一時停止、対象口座をロックした。資産被害は確認されていない。",
+   "status": "ongoing",
+   "statusText": "対象口座のお客様の情報への影響を調査中。",
+   "resp": "対象口座のアカウントロック、不正ログイン対策の強化、12月19日からパスキー認証を導入。対象のお客様へ個別連絡予定。",
+   "official": [
+    [
+     "当社サービス一時停止に関するご報告とお詫び（2026/12/15）",
+     "https://www.gaitame.com/info/news/2026/12/15_004188.html"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/gaitame-com-account-unauthorized-login-four-services-2026/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "公式本文は『対象口座におけるお客様の情報への影響を調査中』とするのみで、個人情報の漏えい（可能性）の明記がない。続報待ち。"
+  },
+  {
+   "id": "jcm-mshonin-2612",
+   "co": "株式会社JCM（メール配信サービス「メール商人」／運営 イー・エム・ズィー）",
+   "date": "2026-12-11",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 16656,
+   "label": "メールアドレス16,656件",
+   "st": "c",
+   "items": [
+    "mail",
+    "name",
+    "work",
+    "tel"
+   ],
+   "itemsText": "メールアドレス16,656件、氏名14,499件、会社名761件、電話番号105件（項目別の件数。報道ベース）",
+   "who": [
+    "unk"
+   ],
+   "sum": "解約済みのメール配信サービス「メール商人」に残っていた登録情報が、同サービスへの不正アクセスで漏えいしたとJCMが12月11日に公表したとされる（報道ベース）。",
+   "status": "ongoing",
+   "statusText": "報道ベース。JCM自身の発表本文は未確認。",
+   "resp": "報道ベース。運営会社による調査・再発防止、JCMによる関係機関への報告。",
+   "official": [
+    [
+     "メール商人 第3報（2026/11/18）",
+     "https://mshonin.com/report_20261118/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/jcm-mailshonin-data-breach-16656-terminated-service-20261211/"
+    ]
+   ],
+   "ind": "運輸・交通",
+   "pendingReason": "JCM自身の公式発表の本文が見つからず（検索に出ず、inboxにも含まれない）、件数・項目を公式で確認できない。公式URLが分かれば manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "konami-style-2612",
+   "co": "株式会社コナミデジタルエンタテインメント（コナミスタイル）",
+   "date": "2026-12-17",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 2240000,
+   "label": "最大約224万件（報道ベース）",
+   "st": "p",
+   "items": [
+    "name",
+    "birth",
+    "tel",
+    "addr",
+    "mail",
+    "deal",
+    "id"
+   ],
+   "itemsText": "顧客登録情報（氏名、生年月日、電話番号、住所、メールアドレス、購入履歴、ログインID）最大約224万件、配送関連情報（氏名・電話番号・住所）延べ約600万件（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "コナミスタイルが2026年12月16日に不正アクセスを受け、顧客登録情報と配送情報が漏えいした可能性があると12月17日に発表したとされる（報道ベース）。",
+   "status": "ongoing",
+   "statusText": "報道ベース。公式本文は未確認。",
+   "resp": "報道ベース。外部アクセスの遮断、サービス停止、個人情報保護委員会へ12月17日に報告。",
+   "official": [
+    [
+     "コナミ お知らせ（2026/12/17・本文未取得）",
+     "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/konamistyle-cyberattack-data-breach-2240000-6000000-20261217/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（http403）。manual/ に公式文面を貼れば反映できる。公式URL: https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+  },
+  {
+   "id": "janpara-2612",
+   "co": "株式会社じゃんぱら（通販サイト）",
+   "date": "2026-12-17",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 3861,
+   "label": "3,861伝票（報道ベース）",
+   "st": "p",
+   "items": [
+    "name",
+    "deal"
+   ],
+   "itemsText": "納品書兼領収書・見積書の記載（氏名、購入商品、金額、購入日、支払い方法、購入店舗、会員用登録番号）3,861伝票ほか（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "注文状況確認ページで本来参照できない他の顧客の納品書・見積書が表示される不備を悪用された可能性があり、3,861伝票の個人情報が漏えいした恐れがあると12月17日に発表したとされる（報道ベース）。11月24日の別の不正アクセスとは別事案。",
+   "status": "ongoing",
+   "statusText": "報道ベース。公式本文は未確認。",
+   "resp": "報道ベース。ECサイトのアクセス制御の見直し。",
+   "official": [
+    [
+     "じゃんぱら お知らせPDF（2026/12/17・本文取得エラー）",
+     "https://about.janpara.co.jp/wp-content/uploads/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/janpara-ec-order-document-data-breach-risk-3861-20261217/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "公式PDFの取得エラー（PdfStreamError）。manual/ に公式文面を貼れば反映できる。公式URLは inbox.json の該当 item（じゃんぱら）に記録。"
+  },
+  {
+   "id": "jreast-ekinet-jreid-2612",
+   "co": "東日本旅客鉄道株式会社（えきねっと／JRE ID）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 13336,
+   "label": "13,336人（報道ベース）",
+   "st": "c",
+   "items": [
+    "mail"
+   ],
+   "itemsText": "JRE IDとして登録されたメールアドレスまたは利用者設定の任意の文字列（報道ベース）",
+   "notIncl": "氏名、住所、電話番号、クレジットカード情報、えきねっとユーザーID、パスワード（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "えきねっとへの不正アクセスで、一部利用者のJRE IDが第三者に漏えいしたと12月18日に発表したとされる（報道ベース）。12月17日15時55分に検知。",
+   "status": "ongoing",
+   "statusText": "報道ベース。公式本文は未確認。",
+   "resp": "報道ベース。12月18日3時30分からJRE IDによるログインを停止。",
+   "official": [
+    [
+     "JR東日本 プレスリリース（2026/12/18・本文未取得）",
+     "https://www.jreast.co.jp/press/"
+    ]
+   ],
+   "src": [
+    [
+     "INTERNET Watch",
+     "https://internet.watch.impress.co.jp/docs/news/2166125.html"
+    ]
+   ],
+   "ind": "運輸・交通",
+   "pendingReason": "JR東日本の公式プレスリリースの本文を取得できていない（報道ベース）。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }
