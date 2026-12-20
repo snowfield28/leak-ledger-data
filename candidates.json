@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -10079,6 +10079,81 @@
    ],
    "ind": "運輸・交通",
    "pendingReason": "JR東日本の公式プレスリリースの本文を取得できていない（報道ベース）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "nojima-mobile-2612",
+   "co": "株式会社ノジマ（ノジマモバイル会員・社内システム）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 18480000,
+   "label": "最大約1,848万件（報道ベース）",
+   "st": "c",
+   "items": [
+    "mail",
+    "birth",
+    "addr"
+   ],
+   "itemsText": "会員のメールアドレス、生年月日、性別、郵便番号・町名、ポイントカード番号、従業員398人分（報道ベース）",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "ノジマの社内システムへの不正アクセスで、モバイル会員情報と従業員情報が流出したと12月18日に発表されたとされる（第三者の解説記事ベース）。",
+   "status": "ongoing",
+   "statusText": "公式本文未確認",
+   "resp": "報道ベース。アクセス遮断、個人情報保護委員会への報告予定。",
+   "official": [
+    [
+     "ノジマ お知らせ（2026/12/18・本文未取得）",
+     "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "PRSOL:CC",
+     "https://www.prsol.cc/2026/12/19/nojima-internal-system-breach-1848m-analysis/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "公式PDFをWebFetchで開けず（取得不可）。件数・項目は第三者解説記事のみで未照合。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "kabaya-foods-2612",
+   "co": "カバヤ食品株式会社（サーバーへの不正アクセス）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "unk"
+   ],
+   "sum": "自社運営サーバーへの外部からの不正アクセスを2026年12月17日に確認し、受注・出荷等に影響。個人情報・機密情報の漏えい有無は調査中とされる（第三者解説記事ベース）。",
+   "status": "ongoing",
+   "statusText": "公式本文未確認",
+   "resp": "報道ベース。基幹システム等を遮断、外部専門家と調査。",
+   "official": [
+    [
+     "カバヤ食品 お知らせ（2026/12/18・本文未取得）",
+     "https://www.kabaya.co.jp/news/sgrampttng.html"
+    ]
+   ],
+   "src": [
+    [
+     "@SOHO",
+     "https://atsoho.com/blog/kabaya-foods-unauthorized-access"
+    ]
+   ],
+   "ind": "製造",
+   "pendingReason": "公式発表をWebFetchで開けず（取得不可）。漏えいの有無・可能性の記載を公式本文で未確認。manual/ に公式文面を貼れば反映できる。"
   }
  ]
 }
