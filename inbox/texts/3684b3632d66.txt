@@ -1,0 +1,87 @@
+URL: https://github.com/vercel/next.js/releases/tag/v16.5.3
+
+Release v16.5.3 · vercel/next.js · GitHub
+Skip to content
+You signed in with another tab or window. 
+Reload
+ to refresh your session.
+You signed out in another tab or window. 
+Reload
+ to refresh your session.
+You switched accounts on another tab or window. 
+Reload
+ to refresh your session.
+Dismiss alert
+v16.5.3
+Latest
+Latest
+Compare
+ Choose a tag to compare
+Sorry, something went wrong.
+ Filter
+Loading
+Sorry, something went wrong.
+ Uh oh!
+There was an error while loading. 
+Please reload this page
+.
+No results found
+View all tags
+sokra
+ released this
+ 17 Dec 14:03
+ ·
+ 487 commits
+ to canary
+ since this release
+ v16.5.3
+975316f
+ This commit was created on GitHub.com and signed with GitHub’s 
+verified signature
+.
+GPG key ID: 
+B5690EEEBB952194
+Verified
+Learn about vigilant mode
+.
+Note
+This release is backporting bug fixes. It does 
+not
+ include all pending features/changes on canary.
+Core Changes
+[lts-active] Make @next/mcp public again and re-enable its deploy tests (
+#103456
+)
+Documentation Changes
+[lts-active] Docs: Turbopack migration guide for webpack config (
+#103422
+)
+Misc Changes
+[lts-active] Run repeated-query-matchers duplicate-value cases in deploy mode (
+#103415
+)
+Credits
+Huge thanks to 
+@sokra
+, 
+@andrewimm
+, and 
+@jamiboym
+ for helping!
+Contributors
+ andrewimm, sokra, and jamiboym
+Assets
+2
+Loading
+ Uh oh!
+There was an error while loading. 
+Please reload this page
+.
+🎉
+3
+ykzts, dev-garcia, and aoiou reacted with hooray emoji
+All reactions
+🎉
+3 reactions
+3 people reacted
+ You can’t perform that action at this time.

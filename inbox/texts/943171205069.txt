@@ -1,0 +1,95 @@
+URL: https://www.huntress.com/blog/insider-threat-claims
+
+These Recent Insider Threat Allegations | Huntress
+Home
+Blog
+These Recent Insider Threat Allegations
+Published:
+June 29, 2026
+These Recent Insider Threat Allegations
+By:
+Kyle Hanslovan
+Summarize with AI
+Summarize
+ChatGPT
+Claude
+Perplexity
+Google AI
+Over the last week, there's been a lot of swirl from a former employee alleging an insider threat within Huntress: passionate posts, public thoughts, and even some conspiracy theory. As the CEO of a company I also co-founded, I've had a front row seat to a volatile situation mixing emotional connections, nuances of ethics, partial truths, US and UK employment law, and active investigations, all while maintaining empathy for all folks involved. Needless to say, this isn't simple and the court of public opinion hasn't made it easy.
+I think folks understand that I can't share every detail of what occurred (as much as I'd personally love to). Although the full picture supports the actions Huntress has taken, I am not willing to sacrifice teammate privacy, law enforcement efficacy, or our integrity for the sake of reckless transparency. With that said, I'm looking to thread a needle to give as much clarity as I can through the lens of what actually happened—and just as importantly, what did not.
+What Did Not Happen
+We've conducted multiple investigations and we have found no evidence of illegal conduct or an insider threat, and consulted law enforcement who reached the same conclusion. When concerns were raised, we audited our systems thoroughly and found no evidence that: unauthorized access occurred, partner or customer data was disclosed, nor that source code or operational data was exposed. There was no "insider caught by the FBI". Based on the totality of the information we have gathered, we concluded that our partners and customers were not at risk then, and we have no reason to believe they are now. 
+What Happened (and can be shared)
+Huntress permits threat researchers to occasionally engage with threat actors when it's beneficial for proactive R&D and/or to support active investigations. We are aware of separate, questionable, long-term threat actor communications from both our current teammate and a now-former employee. In one particular exchange, our current teammate disclosed to a threat actor that law enforcement had reached out to them about the threat actor. While this disclosure was not illegal, it reflected poor judgment.
+That said, when this concern was first reported by our former employee, the Huntress team took the matter seriously and conducted an immediate, thorough, and caring investigation—reviewing systems and communications, interviewing relevant teammates, and consulting with law enforcement. I was consistently briefed on this matter and the delicate/restrictive circumstances they were forced to navigate. As a result of the investigation, my team implemented more robust policies for our researchers, coached teammates on engaging with threat actors, and took appropriate administrative actions.
+When our former employee resurfaced their concerns last week and later emailed additional communications, my team and I revisited all available information and re-examined the matter in painful detail. While we haven't found evidence of illegal conduct, insider activity, or additional disclosures, we are continuing our investigation. Due to the privacy rights of our teammates, we will not comment further on the investigation.
+Conclusion
+Again, I can't share every angle of this matter, but I can confidently share this: our investigation continues to follow the evidence rather than a former employee's predetermined outcome. On that note, our focus remains on our mission: protecting ALL businesses while wrecking adversaries in the process.
+Summarize with AI
+Summarize
+ChatGPT
+Claude
+Perplexity
+Google AI
+See Huntress in action
+Our platform combines a suite of powerful managed detection and response tools for endpoints and Microsoft 365 identities, science-backed security awareness training, and the expertise of our 24/7 Security Operations Center (SOC).
+Book a Demo
+Get more Huntress in your Google results
+Add us as a favorite so our research shows up more often in Top Stories, AI Mode, and Discover.
+Add to favorites
+Categories
+Inside Huntress
+Share
+You Might Also Like
+“Service Agreement” Email Kickstarts Rogue RMM Tiflux Triple Threat
+We dug into a recent malspam campaign that involved an installer for a commercially sold remote monitoring and management (RMM) tool called Tiflux.
+Learn More
+Employee Spotlight: Ben Bernstein, Manager of Cybersecurity Advisors
+Meet Ben Bernstein, cybersecurity advisor and security badass, in this employee spotlight. See how he makes a difference every day.
+Learn More
+What comes next: Huntress hits an inflection point
+CEO Kyle Hanslovan outlines how Huntress is evolving its research-led strategy, adopting AI with human oversight, and expanding its partner network to protect businesses against rapid, automated cyberattacks.
+Learn More
+Your Profile Is a Dossier. Here's Who's Reading It.
+Your social media profiles are an attacker's dossier. Learn how attackers use public data to build attack playbooks and what you can do to give them less to work with.
+Learn More
+Employee Spotlight: Andrea Colon, Restoring Peace of Mind in a Paranoid Digital World
+An interview with Huntress Account Executive Andrea Colon about the emotional toll of a cyber breach on small businesses and the company's mission to restore peace of mind.
+Learn More
+Building a Culture of BElonging the Huntress Way
+Huntress Chief People Officer Todd Riesterer discusses how we curate a culture of BElonging, built on pillars of humaneness, equity, and diversity.
+Learn More
+The Fix for ClickFix: How Huntress Detects and Responds to a ClickFix Attack
+ClickFix attacks leave no file to scan or block, which is why most endpoint tools miss it. See how Huntress Attack Disruption kills the chain in under a second.
+Learn More
+The Tale of Two INC Ransom Notes
+Huntress analysts reconstructed a three-week INC ransomware attack from endpoint data, uncovering a 17-day lull despite missing process telemetry.
+Learn More
+You might also like
+Read more about Employee Spotlight: Ben Bernstein, Manager, Cybersecurity Advisors
+Blog Post
+Employee Spotlight: Ben Bernstein, Manager, Cybersecurity Advisors
+Meet Ben Bernstein, cybersecurity advisor and security badass, in this employee spotlight. See how he makes a difference every day.
+Read the Blog
+Read more about Cloudy with a Chance of Misinformation: Debunking Microsoft 365 & Identity Myths
+Blog Post
+Cloudy with a Chance of Misinformation: Debunking Microsoft 365 & Identity Myths
+Some vendors are telling customers that MFA is enough and identity data is minimal. Neither is accurate. Huntress clears the air on the most common Microsoft 365 and identity security myths.
+Read the Blog
+Read more about Fighting AI Slop in Production Codebases: How Huntress Improved Fable 5.1’s API Recall
+Blog Post
+Fighting AI Slop in Production Codebases: How Huntress Improved Fable 5.1’s API Recall
+Three changes to the Huntress coding harnesses doubled Claude Fable 5.1’s API recall evaluation accuracy rate.
+Read the Blog
+Sign Up for Huntress Updates
+Get insider access to Huntress tradecraft, killer events, and more.
+Business Email*
+Submit
+By submitting this form, you accept our
+Terms of Service
+&
+Privacy Policy
+Privacy
+ • 
+Terms
+Keep me in the loop

@@ -1,0 +1,371 @@
+URL: https://tweakers.net/nieuws/255772/booking-punt-com-waarschuwt-voor-datalek-met-identiteitsbewijzen-bij-leverancier.html
+
+Booking.com waarschuwt voor datalek met identiteitsbewijzen bij leverancier - Tweakers
+Zoeken sluiten
+ Tracker
+ Actieve topics
+Booking.com waarschuwt sommige gebruikers voor een datalek bij een externe leverancier. Daarbij heeft een onbevoegde partij 'mogelijk' toegang gekregen tot kopieën van identiteitsbewijzen.
+Een Booking.com-woordvoerder bevestigt het datalek 
+tegenover NU.nl
+. "Een onbevoegde derde partij heeft mogelijk toegang gekregen tot bepaalde gegevens die personen aan deze dienstverlener hebben verstrekt", meldt het platform.
+Daaronder vallen ook 'persoonsgegevens in de vorm van identiteitsdocumenten', zoals paspoorten en ID-kaarten. Het lek omvat, naast de ID-bewijzen, ook afbeeldingen die gebruikers indienden tijdens het verificatieproces en de uitkomst daarvan.
+Booking.com meldt niet wanneer het datalek plaatsvond. Het bedrijf benadrukt dat het gaat om een datalek bij een extern bedrijf en dat zijn eigen systemen niet getroffen zijn. De leverancier in kwestie levert diensten voor online leeftijdsverificatie.
+Het is onduidelijk hoeveel klanten precies zijn getroffen door het lek. Het bedrijf stelt gebruikers inmiddels per e-mail op de hoogte, melden zij 
+op sociale media
+. In diezelfde e-mail waarschuwt Booking.com voor phishing en fraude.
+Het is niet duidelijk bij welk bedrijf het datalek plaatsvond. Eerder deze maand 
+meldde ook Saxo Bank een datalek
+ waarbij 'een beperkt aantal' identiteitsbewijzen waren gestolen. Dat ging toen om een lek bij het verificatiebedrijf AU10TIX, dat de identiteit van klanten verifieert. Of dit om hetzelfde datalek gaat, bevestigt Booking.com niet. Het boekingsplatform staat wel aangemerkt als klant op de website van AU10TIX.
+Bron: Sarayut Thaneerat/Moment/Getty Images
+Vorig
+ nieuwsartikel
+Volgend
+ nieuwsartikel
+Door
+Daan van Monsjou
+ Nieuwsredacteur
+Feedback
+ • 17-12-2026 19:17
+123
+ • submitter: 
+Anonymoussaurus
+ 17-12-2026 • 19:17
+123
+ Submitter: 
+Anonymoussaurus
+Lees meer
+ Frans OM: hackers stalen niet 100 miljoen euro, maar 220 miljoen euro bij bank
+ Nieuws van 20 december 2026
+ Bpost kan door cyberaanval geen nieuwe verzendlabels voor webwinkels maken
+ Nieuws van 20 december 2026
+ Pepper waarschuwt voor datalek waarbij gehashte wachtwoorden zijn gestolen
+ Nieuws van 19 december 2026
+ 'Vermoedelijke statelijke actor' steelt onderzoeksgegevens van TU Delft
+ Nieuws van 18 december 2026
+ ID-bedrijf lekt identiteitsbewijzen van klanten van Saxo Bank
+ Nieuws van 12 december 2026
+ DigiCert maakte intern systeem per ongeluk openbaar, data van klanten lekt uit
+ Nieuws van 6 november 2026
+ Revolut laat paspoortkopieën uitlekken na nepverzoeken via overheidsmailadres
+ Nieuws van 14 september 2026
+ Paspoortkopieën en handtekeningen lekken mogelijk uit na hack bij autobedrijf
+ Nieuws van 6 augustus 2026
+ Odido staat nog steeds achter besluit om ShinyHunters niet te betalen
+ Nieuws van 12 mei 2026
+ Stichting begint massaclaim tegen Odido vanwege datalek
+ Nieuws van 20 april 2026
+ Booking.com waarschuwt voor datalek, boekingsgegevens klanten ingezien
+ Nieuws van 13 april 2026
+ Gestolen gegevens van alle 6,5 miljoen Odido-klanten staan nu online
+ Nieuws van 1 maart 2026
+ 'Odido bewaarde gestolen gegevens veel langer dan beloofd, onderzoekt waarom'
+ Nieuws van 17 februari 2026
+ Odido waarschuwt voor datalek: miljoenen klantgegevens gestolen bij cyberaanval
+ Nieuws van 12 februari 2026
+Meer producten en artikelen
+ Beveiliging en antivirus
+ Privacy
+ Booking.com
+ Datalek
+ Hack
+ Identiteitsbewijs
+ Paspoort
+Reacties 
+(123)
+Moderatie-faq
+123
+123
+55
+12
+0
+60
+Wijzig sortering
+Sorteer op:
+Kwaliteit - beste threads eerst
+Kwaliteit - slechtste threads eerst
+Tijd - oudste threads eerst
+Tijd - nieuwste threads eerst
+Weergave:
+Geneste lay-out
+Platte lay-out
+LXXI
+17 december 2026 19:27
+ Gezien Booking.com volgens de site van AU10TIX zelf (zie onderaan hun homepagina) gebruik van ze maakt lijkt het mij dat 1 en 1 wel opgeteld kunnen worden (nadat Saxo het wel aangeeft). Wel weer een lekker mailtje van Booking.com, standaard gezwets en vooral wijzen naar een ander die ze zelf hebben ingehuurd. Wordt eens tijd dat bedrijven die gegevens lekken hard worden aangepakt.
+Wat is er nog veilig... helemaal niets. Pen en papier, maar dan zul je gaan zien dat de pen gaat lekken. 
+ [Reactie gewijzigd door LXXI op 17 december 2026 19:27]
+Reageer
+Nas T
+@LXXI
+ • 
+17 december 2026 20:04
+Wat is er nog veilig... helemaal niets.
+Dat is wel een beetje de kern van de zaak.
+Waarom zou je nog iets opslaan, als het niet veilig is?
+Ik ging laatst boulderen (ongezekerd laag klimmen op een klimwand), waarbij ik de volgende gegevens moest geven:
+Naam
+Emailadres
+Telefoonnummer
+Geboortedatum
+En naast dat moest ik aangeven of ik oud genoeg was. En precies DAT is het probleem: de datahonger is compleet doorgeslagen. Al die informatie is niet nodig.
+Haal ik iets op bij een pakketpunt: waarom is mijn adres dan nodig? Als ik nog niet betaald heb, is dat wel handig voor een aanmaning, maar als ik betaald heb? Wil je me reclame sturen?
+Waarom vinden we dat toch maar normaal?
+Reageer
+Powerblast
+@Nas T
+ • 
+18 december 2026 09:39
+ Ik zie persoonlijk meer een oplossing in dat persoonsgegevens centraal door de overheid beheerd worden en dat je enkel een token of iets dergelijks afgeeft als je je wil identificeren bij een bedrijf, webshop, instantie.
+In principe hebben ze die gegevens niet nodig lijkt mij tot er daadwerkelijk iets gebeurd en ze je moeten aanspreken voor de verzekering. Tot dan hebben ze eigenlijk genoeg met een token die daadwerkelijk verifieert dat jij het bent. De naam/ID komt pas in to play als er wat gebeurd. De rest zou gewoon bij de overheid moeten blijven, zij zijn beheerder hiervan en er zou zou weinig mogelijk hun moeten verlaten.
+Dus ik denk eerder in de richting van een centraal beheerd en zwaar beveiligd systeem dat enkel tokens uitgeeft en bevestigd dat jij Pietje bent. Wil een bedrijf wat meer omdat ze bijvoorbeeld een pakketje moeten leveren, dan moeten ze zich registeren en moet de overheid en jij dat eerst goedkeuren. Dat zou ook ineens het probleem oplossen dat bedrijven teveel gegevens bijhouden, want dan kan de instantie eerst checken of ze die gegevens wel mogen krijgen op een wettelijke basis.
+Ook een overheidsinstantie is niet gevrijwaard van hacks natuurlijk maar kan je denk ik wel veel eenvoudiger éénmalig erg goed beveiligen en controleren. Nu zit het bij bedrijf A, B en C en je weet eigenlijk niet hoe die hun beveiliging ingeregeld hebben. Laat staan dat je als jan modaal weet of ze die gegevens eigenlijk wel mogen vragen.
+Maar goed, een mens mag dromen 
+. Dit komt er natuurlijk nooit omdat het gewoon veel eenvoudiger en goedkoper is om overal maar een datadump van je persoonsgegevens te moeten geven. De meeste mensen weten zelfs niet eens wat ze wel of niet mogen afgeven of waar ze een risico mee lopen.
+ [Reactie gewijzigd door Powerblast op 18 december 2026 09:41]
+Reageer
+bzuidgeest
+Hack
+Beveiliging en antivirus
+Privacy
+@Powerblast
+ • 
+18 december 2026 11:01
+ Wat je omschrijft is hoe de EU zijn digitale leeftijd check gaat werken. Zero knowledge proof. Je kan bij de overheid een token krijgen dat je 18+ bent (dus niet eens je geboortedatum). En een derde partij zoals een alcoholverkoper. Kan je dan het token geven om te bewijzen dat je 18+ bent. De verkoper kan verifieren dat het token geldig is zonder de overheid dus de overheid weet nooit waar je het gebruikt, maar de hele keten is geregeld zonder dat er data lekt. 
+Mensen lopen altijd over de EU te zeiken, maar het is de enige grote landen groep die eerst een veilig 18+ systeem bouwen voor online en daarna restricties gaan invoeren. En die kijkt naar hoe de privacy in takt kan blijven (na wat publieke aanmoediging)
+ [Reactie gewijzigd door bzuidgeest op 18 december 2026 11:02]
+Reageer
+William_H
+@bzuidgeest
+ • 
+18 december 2026 21:50
+ Ah, dus gewoon het systeem van Yivi en iDIN...
+Reageer
+bzuidgeest
+Hack
+Beveiliging en antivirus
+Privacy
+@William_H
+ • 
+19 december 2026 12:12
+ Yivi ken ik niet maar iDIN is niet zero knowledge, de bank weet waar je aanmeld, dat is in het nieuwe eu systeem niet nodig.
+Reageer
+jaenster
+@Nas T
+ • 
+17 december 2026 20:12
+ Dit is verplicht omdat ze anders niet verzekerd zijn voor als je valt. Overigens ben je dat ook niet als je opeens Nas Valsenaam blijkt te heten. So be warned
+Reageer
+Gover
+@jaenster
+ • 
+17 december 2026 20:57
+ Het verzekeringsverhaal klopt maar half. Je zorgverzekering betaalt je gebroken enkel gewoon, wat je ook bij de balie hebt ingevuld. De aansprakelijkheidsverzekering van de hal keert uit als de hal aansprakelijk is, niet als je naam foutloos gespeld is. Waar het ze eigenlijk om gaat is je handtekening onder "op eigen risico". Ook die is tegenover consumenten minder waard dan veel hallen denken: zo'n beding wordt vermoed onredelijk bezwarend te zijn (art. 6:237 sub f BW, de grijze lijst).
+Reageer
+R4gnax
+Datalek
+Hack
+Beveiliging en antivirus
+Privacy
+@Gover
+ • 
+18 december 2026 08:12
+ Zo'n beding is voor consumenten niet alleen onredelijk bezwarend, je kunt als bedrijf vziw je niet ontdoen van aansprakelijkheid voor letselschade in koopovereenkomsten naar consumenten, noch voor goederen noch voor diensten.
+En dat is sinds 8 of 9 Dec jl. middels het ingaan van de in nationale wetgeving omgezette EU productaansprakelijkheidsrichtlijn uitgebreid naar ook andere vormen van schade, en omvat tegenwoordig ook schade die voortvloeit uit bijv. slechte beveiliging van software.
+ [Reactie gewijzigd door R4gnax op 18 december 2026 08:15]
+Reageer
+bzuidgeest
+Hack
+Beveiliging en antivirus
+Privacy
+@R4gnax
+ • 
+18 december 2026 10:58
+je kunt als bedrijf vziw je niet ontdoen van aansprakelijkheid voor letselschade
+Als dat veroorzaakt word door je eigen nalatigheid hoort daar denk ik bij. Als iemand besluit een salto van de klimwand te maken (moedwillig, tegen de regels) en land op zijn hoofd dan ben je als bedrijf daar niet aansprakelijk voor denk ik toch?
+Reageer
+R4gnax
+Datalek
+Hack
+Beveiliging en antivirus
+Privacy
+@bzuidgeest
+ • 
+18 december 2026 20:12
+ Uiteraard. Er moet wel een causaal verband zijn. Als jij als bezoeker moedwillig alle voorschriften negeert, dan is zo'n klimhal natuurlijk niet aansprakelijk.
+:: vul Amerikaanse anecdote in over Superman Halloween-kostuum met een ingewoven neklabel met het opschrift: "Warning- does not grant actual power of flight." ::
+Reageer
+bzuidgeest
+Hack
+Beveiliging en antivirus
+Privacy
+@R4gnax
+ • 
+19 december 2026 12:13
+ Amerika is gestoord. Maar ook hier zou je zo iemand uit je klimhal weigeren als onveilig
+Reageer
+drdelta
+@Gover
+ • 
+18 december 2026 11:22
+De aansprakelijkheidsverzekering van de hal keert uit als de hal aansprakelijk is
+Een klimhal is overigens niet per definitie aansprakelijk als je gewond raakt, pas als dat het gevolg is van bijvoorbeeld onveilig handelen vanuit de klimhal.
+Zo is er in 2017 een persoon 12 meter naar beneden gevallen, die beide benen en voeten gebroken heeft, waarbij een rechter geoordeeld heeft dat dit niet de schuld was van de klimhal: 
+https://www.hijink.com/aansprakelijkheid-klimhal-val-van-klimmuur/
+ / 
+https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2023:171
+Vond het wel interessant om door te lezen.
+Reageer
+supersnathan94
+Datalek
+Hack
+@jaenster
+ • 
+17 december 2026 23:26
+ Dat is helemaal niet verplicht. Naam en handtekening is voldoende. Wat moeten ze met email en tlnr? Je bellen dat je gevallen bent? 
+als er echt iets is, dan gaat mijn verzekering bellen met hun. De hal heeft daar geen gegevens voor nodig.
+Reageer
+Nas T
+@jaenster
+ • 
+18 december 2026 07:24
+ Een legitimatiecheck zou dus afdoende zijn aan de balie? Zelfs een naam hoeft niet vastgelegd te worden, want bij calimiteiten is het legitimatiebewijs aanwezig ...
+Ik snap dat er redenen kúnnen zijn, maar wat ik (online) zie is dat een reden genoeg is als antwoord. Oh, reden, "dan zal het wel goed zijn".
+Nee, we moeten verder nadenken: wat is het absoluut noodzakelijke wat je aan gegevens nodig hebt? En hoe lang heb je dat absoluut minimaal (en daarmee maximaal) nodig?
+Het is 
+prima
+ helaas noodzakelijk dat gegevens opgeslagen worden, maar doe het dus minimaal. Naast dat je als commerciële instantie geen recht zou moeten hebben op commerciële uitbuiting (dat is een perverse prikkel), zijn die gegevens alleen maar voer voor criminelen en buitenlandse (en binnenlandse) veiligheidsdiensten. 
+Onze
+ gegevens, niet van iemand anders.
+Reageer
+Tozz
+@Nas T
+ • 
+18 december 2026 09:23
+ Die gegevens noteren en opslaan is nog 1 ding.. Maar langer dan zeg een week heb je die gegevens niet nodig, en dan moet het verwijderd worden. En daar gaat het IMHO vaak mis.
+Bedrijven waar ik al 10 jaar niets gekocht heb die mij ineens een mail sturen over een datalek. Dan denk ik 'Hoezo had je mijn gegevens uberhaupt nog?'.
+Reageer
+gron74
+@Nas T
+ • 
+18 december 2026 12:17
+ Bij hoeveel webwinkels kun je zonder account kopen? Bijna geen. Waarom kan ikniet zonder account kopen, dan worden mijn gegevens tijdelijk opgeslagen en na aflevering zijn de gegevens weg. Voor garantie is het niet nodig, bonnetje is genoeg. Amazon houdt jaren aan inkopen bij, waarom?
+Reageer
+theredspecial
+@Nas T
+ • 
+18 december 2026 12:55
+ Dan zou je kunnen beargumenteren dat geboortejaar voldoende is.
+Reageer
+Nas T
+@theredspecial
+ • 
+18 december 2026 14:00
+ En zelfs dat niet: alleen maar een "ja" op de vraag of iemand oud genoeg is, is al afdoende.
+Reageer
+theredspecial
+@Nas T
+ • 
+18 december 2026 21:49
+ In dit geval wel. Bij junior sport hangt leeftijd en klasse wel eens samen, dus is jaar wel handig. Het punt is vooral dat bedrijven zich beter moeten gaan afvragen wat echt nodig is.
+Reageer
+Nas T
+@theredspecial
+ • 
+19 december 2026 11:14
+ Dan is dat nodig bij competitie, niet bij sport ter ontspanning. En zelfs daar kan een klasse-indeling (zonder geboortejaar) afdoende zijn, als bij de competitie vastgesteld wordt of de klasse-indeling geldig is.
+Er zijn manieren om minder gegevens op te slaan. En dat is mijn boodschap: wat is er minimaal (en daarmee maximaal) nodig, wat is absoluut noodzakelijk.
+Reageer
+pjottum
+@LXXI
+ • 
+17 december 2026 21:36
+ Maar als klant van Booking doe ik zaken met hen en niemand anders. Dus elke aansprakelijkheid ligt toch echt bij hun, ik heb niet gekozen voor OoopsID.
+Reageer
+Roberto4646
+@LXXI
+ • 
+17 december 2026 23:12
+ "Wordt eens tijd dat bedrijven die gegevens lekken hard worden aangepakt."
+Stoere taal. Enig idee wat er op dit moment speelt m.b.t. IT security? Het is gebleken dat wij menselijke zoogdieren heel erg extreem slecht zijn in het maken van software. En daar krijgen wij ook de rekening van.
+Lekker hé, iemand anders altijd de schuld geven...
+Reageer
+joho
+@Roberto4646
+ • 
+17 december 2026 23:31
+ Gewoon een wettelijke minimum vergoeding, voor elke gebruiker, voor elk dataveld een. Passend bij de gevoeligheid van elk veld. Email €5, telefoon 10, BSN 20, en geaardheid/religie/medisch of ongerechtvaardigd 100.
+Dan heeft het ook een prijs, dat maakt dat de weegschaal in de ogen van een bedrijf wat meer naar veiligheid leunt.
+Reageer
+Ablaze
+@joho
+ • 
+18 december 2026 06:25
+ Dat is niet genoeg, je moet het ook behandelen als een strafbaar feit. Anders faciliteer je alleen maar handel in gegevens. Dat wil zeggen, jij krijgt een tientje en ondertussen wordt jouw telefoonnummer aan allerlei call centers en scammers doorverkocht.
+Reageer
+rp87
+@Ablaze
+ • 
+18 december 2026 09:50
+ Hier wil ik toch even op inhaken.
+Ik ben het ermee eens dat bedrijven moeten zorgen voor een goede (IT) beveiliging. Maar sommige bedrijven hebben de data ook daadwerkelijk nodig.
+In geval van een hack moet daarnaar gekeken worden. Was de opgeslagen data echt nodig en was de beveiliging op orde.
+Als iets niet op orde was dan ben ik zeker eens met de boete/vergoeding. En dan mag dat van mij nog stukken hoger zijn. Maar als het wel op order was dan vind ik niet dat het de ondernemer kwalijk genomen moet worden.
+Je kan je huis nog zo goed beveiligen, inbraak kan je niet voorkomen.
+Maar als je de voordeur niet op slot doet, dan mag je van mij op je onzorgvuldigheid afgerekend worden.
+Reageer
+Ablaze
+@rp87
+ • 
+18 december 2026 13:17
+ Dat is zo, maar in de praktijk is het toch vaak een strafbaar feit. Want er is altijd wel iets dat niet klopt. Als voorbeeld: bij dit soort grote hacks blijkt keer op keer dat de gegevens te lang worden bewaard. Dat soort termijnen overschrijden betekent dat je je niet houdt aan de wet.
+Reageer
+rp87
+@Ablaze
+ • 
+18 december 2026 13:44
+ Precies en dat is hetgeen wat aangepakt moet worden. 
+Diefstal kan altijd plaatsvinden, hoe goed de systemen ook voor elkaar zijn. Maar hetgeen fout gaat kan/moet bestraft worden.
+Reageer
+avlt
+@joho
+ • 
+18 december 2026 10:20
+ Prima idee.
+Nu leunt de weegschaal de verkeerde kant op; je zou zelfs als bedrijf kunnen redeneren: waarom investeren in veiligheid? Die centjes hou ik liever in eigen zak. Als het fout gaat is een melding en een excuusmailtje voldoende. Het zijn toch maar de gegevens van anderen, die ik trouwens ook voor veel geld kan verkopen aan allerlei databoeren.
+Voor boetes van AP of ACM hoeven Booking en co echt niet te vrezen.
+Reageer
+Mathijs Kok
+@joho
+ • 
+18 december 2026 12:11
+Gewoon een wettelijke minimum vergoeding, voor elke gebruiker,
+Ook in het geval van de vier ernstige zero-day-kwetsbaarheden die gisteren aan het licht kwamen? Hoeveel tijd krijgt een IT-beheerder om een beveiligingspatch te installeren zodra die beschikbaar is? Wordt dat ook om 04:32 uur ’s nachts verwacht? En wie bepaalt uiteindelijk wat een adequaat beveiligingsniveau is?
+Het is makkelijk om te roepen dat Barbertje moet hangen, maar een juridisch kader opstellen dat rekening houdt met de technische realiteit en bij de eerste rechtszaak overeind blijft, is aanzienlijk ingewikkelder. Tweakers doen daar meestal nogal makkelijk.
+Reageer
+fazertje
+@Roberto4646
+ • 
+18 december 2026 04:14
+ Je zorgt dat he systemen up to date zijn , pas dan ga je online.
+Na de weken/maanden van hacks zou dat niet meer dan normaal zijn. Ik zelf houd mijn systemen ook up to date, elke dag weer even kijken voor nieuwe patchs, waarom, twee maanden terug 3 van mijn sites gehackt. Er stond niets op, maar waren wel overgenomen, voor mij voelde dat als en huis inbraak.
+Daar na meteen offline, repareren en weer online en elke dag ff controleren , de controle loopt automatisch, het bijwerken doe ik zelf.
+Dus bij twijfel, offline. Dan kost het je maar geld, en zo niet een boete bij misbruik
+Reageer
+bytemaster460
+@fazertje
+ • 
+18 december 2026 08:51
+ Punt is dat het niet alleen een kwestie is van systemen up to date houden. Ook in up to date systemen zitten kwetsbaarheden die nu via AI worden uitgebuit. Daarnaast moeten de medewerkers zich aan steeds strakkere gedragsregels houden want in veel gevallen wordt een lek ook veroorzaakt door iemand die niet oplet.
+Reageer
+Powerblast
+@fazertje
+ • 
+18 december 2026 09:50
+ Zelfs met direct updaten loop je tegenwoordig al risico. Supply chain attacks zijn ook niet meer weg te denken en glippen er geregeld gewoon door. De laatste nieuwe versies zijn hier dan weer gevoelig voor. Meerdere package registries hebben tegenwoordig een soort van min publish age ingebouwde zodat je updates even kan delayen.
+Een instant update uitvoeren durf ik persoonlijk ook al niet meer, of het moet van Microsoft komen voor Windows. Ik wacht, zeker als het geen kritieke security fixes bevat, een paar dagen. Security fixes zijn een ander verhaal en daar is het dan weer kiezen tussen the lesser of two evils vrees ik...
+Reageer
+Mathijs Kok
+@fazertje
+ • 
+18 december 2026 12:19
+Ik zelf houd mijn systemen ook up to date, elke dag weer even kijken voor nieuwe patchs,
+Maar voor een systeembeheerder is beveiliging geen dagelijkse taak, het is een continu proces. Op Tweakers wordt al snel geroepen om zware sancties, maar hoe kan een klein of middelgroot bedrijf het zich veroorloven om 24/7 gekwalificeerde systeembeheerders beschikbaar te hebben om direct op zero-day-kwetsbaarheden te reageren? Tegen

@@ -1,0 +1,51 @@
+URL: https://nltimes.nl/2026/12/17/bookingcom-customers-passport-details-may-exposed-data-breach
+
+Booking.com customers' passport and ID details may have been exposed in data breach | NL Times
+ Skip to main content
+The Amsterdam headquarters of travel platform Booking.com. July 2023
+ - Credit: 
+NL Times
+ /
+NL Times
+ - License: 
+All Rights Reserved
+Crime
+Business
+Tech
+Booking.com
+hacking
+hackers
+French President Emmanuel Macron
+Narendra Modi
+Prince Harry
+Meghan Markle
+» More tags
+« Less tags
+Booking.com customers' passport and ID details may have been exposed in data breach
+ Thursday, 17 December 2026 - 18:11
+Booking.com has warned that sensitive customer information, including copies of identity documents, may have been exposed in a data breach involving an external company that provides identity verification services.
+“An unauthorized third party may have accessed information people provided to the service provider, including personal details contained in identity documents such as ID cards and passports,” a Booking.com spokesperson said.
+Booking.com said its own systems and platforms were not affected by the breach and that the external provider had taken steps to improve security. The company did not name the provider.
+The company has not revealed how many customers may have been affected or which countries they are from.
+Last week, ethical hacker and cybersecurity researcher Eaton Zveare revealed issues with the protection of sensitive visa and passport data in the immigration and border protection systems of several countries.
+Zveare claims to have passport information and visa applications belonging to millions of people, including Prince Harry, Meghan Markle and Bill Gates. He also displays visa applications bearing the names of French President Emmanuel Macron and Indian Prime Minister Narendra Modi.
+He said AI allowed him to finish the project in just one day, a task that would previously have taken months.
+Reporting by ANP
+More like this
+Albert Heijn parent company hit by major ransomware attack, hackers steal data
+Booking.com was under tightened supervision for a year due to several data leaks
+Feyenoord's struggles continue with heavy home defeat to FC Twente
+Chemical manufacturer Chemours discharged 15 more types of PFAS than allowed: Greenpeace
+Follow us:
+Recent Stories
+Feyenoord's struggles continue with heavy home defeat to FC Twente
+Chemical manufacturer Chemours discharged 15 more types of PFAS than allowed: Greenpeace
+Train services between Coevorden and Germany resume Monday after rail sabotage
+Netherlands faces mild 7-10°C week of cloud, rain, with little chance of white Christmas
+Two Gorinchem council members arrested in electoral fraud investigation
+Top Stories
+Video: Two underage boys injured in Den Bosch stabbing; Man, 69, arrested
+Escaped German inmate caught in Bonn after reports he might head to the Netherlands
+Dutch suspect accused of organizing deadly Overasselt attack arrested in Morocco
+Dutch officials, businesses call Boskalis relocation bad sign for investment climate
+Netherlands aims to attract skilled foreign workers for key shortage sectors such AI
