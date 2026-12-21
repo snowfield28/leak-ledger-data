@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -10081,46 +10081,6 @@
    "pendingReason": "JR東日本の公式プレスリリースの本文を取得できていない（報道ベース）。manual/ に公式文面を貼れば反映できる。"
   },
   {
-   "id": "nojima-mobile-2612",
-   "co": "株式会社ノジマ（ノジマモバイル会員・社内システム）",
-   "date": "2026-12-18",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 18480000,
-   "label": "最大約1,848万件（報道ベース）",
-   "st": "c",
-   "items": [
-    "mail",
-    "birth",
-    "addr"
-   ],
-   "itemsText": "会員のメールアドレス、生年月日、性別、郵便番号・町名、ポイントカード番号、従業員398人分（報道ベース）",
-   "who": [
-    "cust",
-    "staff"
-   ],
-   "sum": "ノジマの社内システムへの不正アクセスで、モバイル会員情報と従業員情報が流出したと12月18日に発表されたとされる（第三者の解説記事ベース）。",
-   "status": "ongoing",
-   "statusText": "公式本文未確認",
-   "resp": "報道ベース。アクセス遮断、個人情報保護委員会への報告予定。",
-   "official": [
-    [
-     "ノジマ お知らせ（2026/12/18・本文未取得）",
-     "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
-    ]
-   ],
-   "src": [
-    [
-     "PRSOL:CC",
-     "https://www.prsol.cc/2026/12/19/nojima-internal-system-breach-1848m-analysis/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "公式PDFをWebFetchで開けず（取得不可）。件数・項目は第三者解説記事のみで未照合。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "kabaya-foods-2612",
    "co": "カバヤ食品株式会社（サーバーへの不正アクセス）",
    "date": "2026-12-18",
@@ -10138,11 +10098,11 @@
    ],
    "sum": "自社運営サーバーへの外部からの不正アクセスを2026年12月17日に確認し、受注・出荷等に影響。個人情報・機密情報の漏えい有無は調査中とされる（第三者解説記事ベース）。",
    "status": "ongoing",
-   "statusText": "公式本文未確認",
+   "statusText": "2026年12月18日公表。流出有無は調査中。",
    "resp": "報道ベース。基幹システム等を遮断、外部専門家と調査。",
    "official": [
     [
-     "カバヤ食品 お知らせ（2026/12/18・本文未取得）",
+     "不正アクセスによるシステム障害発生のお知らせ（2026/12/18）",
      "https://www.kabaya.co.jp/news/sgrampttng.html"
     ]
    ],
@@ -10153,7 +10113,111 @@
     ]
    ],
    "ind": "製造",
-   "pendingReason": "公式発表をWebFetchで開けず（取得不可）。漏えいの有無・可能性の記載を公式本文で未確認。manual/ に公式文面を貼れば反映できる。"
+   "pendingReason": "公式発表（2026/12/18）を読んだが、不正アクセスとシステム停止のみで、個人情報・機密情報の流出有無は調査中とあり、漏えいまたはその可能性の明記がない。続報待ち。"
+  },
+  {
+   "id": "zipair-chat-2612",
+   "co": "株式会社ZIPAIR Tokyo（ジップエア／外部チャット）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 97000,
+   "label": "約9万7,000件（報道ベース）",
+   "st": "c",
+   "items": [
+    "name",
+    "mail",
+    "deal"
+   ],
+   "itemsText": "氏名、メールアドレス、予約番号（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、外部チャットサービスへのサイバー攻撃で顧客情報が流出した。",
+   "status": "ongoing",
+   "statusText": "公式本文未確認",
+   "resp": "報道ベース。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/zipair-external-chat-data-breach-97000/"
+    ]
+   ],
+   "ind": "運輸・交通",
+   "pendingReason": "公式発表（zipair.net）が自動取得不可（http403）、WebFetchも不可。件数・内容は報道のみで未照合。自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "tasaki-online-2612",
+   "co": "株式会社TASAKI（オンラインストア・会員情報）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 16903,
+   "label": "16,903件（報道ベース）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、公式サイトへのサイバー攻撃で会員情報が漏洩または漏洩のおそれがある。",
+   "status": "ongoing",
+   "statusText": "公式本文未確認",
+   "resp": "報道ベース。",
+   "official": [
+    [
+     "TASAKI セキュリティインシデント（本文未取得）",
+     "https://www.tasaki.co.jp/security-incident-202612"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/tasaki-online-store-data-breach-16903-20261218/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "公式発表（tasaki.co.jp）がhttp503で取得不可、WebFetchも不可。件数・内容は報道のみで未照合。自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "nihon-joho-create-kurasapo-2612",
+   "co": "日本情報クリエイト株式会社（くらさぽコネクト）",
+   "date": "2026-12-19",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "who": [
+    "unk"
+   ],
+   "sum": "不動産管理サービス「くらさぽコネクト」への外部からの不正アクセスを確認し、サービスを一時停止。個人情報を含む情報漏えいの詳細・影響範囲を調査中。",
+   "status": "ongoing",
+   "statusText": "2026年12月19日公表。調査中。",
+   "resp": "サービスの一時停止。",
+   "official": [
+    [
+     "【重要・緊急】くらさぽコネクトへの不正アクセスに伴うサービス一時停止のお知らせ（2026/12/19）",
+     "https://support.n-create.co.jp/information/info_20261219.php"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nihon-joho-create-kurasapo-connect-cyberattack-20261219/"
+    ]
+   ],
+   "ind": "建設・不動産",
+   "pendingReason": "公式発表（2026/12/19）は「個人情報を含む情報漏えいの詳細および影響範囲を調査中」とのみで、漏えいまたはその可能性の明記がない。続報待ち。"
   }
  ]
 }
