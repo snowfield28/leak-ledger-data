@@ -1,0 +1,89 @@
+URL: https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
+
+Deloitte data breach exposed info of nearly 390,000 employees
+Home
+News
+Security
+Deloitte data breach exposed info of nearly 390,000 employees
+Deloitte data breach exposed info of nearly 390,000 employees
+ By 
+Sergiu Gatlan
+December 18, 2026
+05:20 AM
+1
+Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.
+The company 
+sent breach notification letters
+ to affected employees on Friday, saying that it detected the breach on September 21 and that the stolen data has not been misused or leaked online.
+"On September 21, 2026, we identified an incident occurring that day in which an unauthorized third party gained access to certain internal data relating to personnel payroll records," the accounting and consulting giant said.
+"Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts. Deloitte also notified law enforcement officials."
+In a 
+filing
+ with the Office of the Texas Attorney General (first flagged by 
+BreachTally
+ on Tuesday), Deloitte said the breach affected 389,450 individuals, including 37,296 Texans.
+The exposed information includes affected employees' names, Social Security numbers, dates of birth, compensation information, and financial account and bank routing numbers, or corporate credit card numbers (without the expiration date or security code).
+When asked for more details regarding the attack, Managing Director Jonathan Gandal told BleepingComputer that the data breach affects only the internal personnel payroll records of Deloitte's US arm, that the incident has been reported to regulatory and law enforcement authorities, and that "no clients or client systems were affected."
+"Upon learning of the incident, we immediately investigated the incident, blocked further unauthorized activity, contained the incident, and notified law enforcement," Deloitte added. "We also took remediation steps designed to enhance our cybersecurity safeguards against future cyber threats."
+Deloitte has yet to attribute the security breach, and no extortion gang or ransomware operation has claimed the attack.
+Founded in 1845, Deloitte is now a multinational corporation with nearly 500,000 employees, providing audit, consulting, tax, and advisory services to over 9,000 US companies and almost 90% of the Fortune 500.
+3,000 AI builds later, ask us anything
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
+Related Articles:
+Deloitte discloses data breach affecting employee payroll info
+Australia Post discloses data breach affecting 5 million customers
+Port of Rotterdam Authority discloses data breach after cyberattack
+Fireworks AI discloses new breach after cloud provider hack
+Energy giant ENGIE discloses data breach affecting customers
+Breach
+Cyberattack
+Data Breach
+Deloitte
+Payroll
+Security Breach
+Sergiu Gatlan
+ Sergiu is a news reporter who has covered the latest cybersecurity and technology developments for over a decade. Email or Twitter DMs for tips.
+ Previous Article 
+Next Article 
+Comments
+Wh1t3Ryn0
+ - 4 days ago
+Such a garbage company - but they will tell you how to setup your Cyber Security (or anything) for a ton of money, yet, they have 0 idea how to run a succesful Cyber program. Ive worked with them on multiple times, and honestly outside their name i have no idea why they even get hired outside of paying to be on Gartner
+Post a Comment 
+Community Rules
+You need to login in order to post a comment
+Not a member yet? 
+Register Now
+You may also like:
+  Upcoming Webinar
+Popular Stories
+Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+Critical Keycloak flaw reportedly exploited to hijack accounts
+Konami breach impacts up to 2.24 million accounts dating back to 2003
+S
+ponsor Posts
+Overdue a password health-check? Audit your Active Directory for free
+Stop chasing container CVEs. See how to eliminate up to 99.9% without changing your code
+AI adoption is moving faster than teams can assess the risks. Check your chatbot before you trust it.
+Think a patch ended the NemesIIS risk? Learn what attackers may leave behind.
+Login
+Username
+Password
+Remember Me
+Sign in anonymously
+Not a member yet? 
+Register Now
+Reporter
+Help us understand the problem. What is going on with this comment?
+Spam
+Abusive or Harmful
+Inappropriate content
+Strong language
+Other
+Read our 
+posting guidelinese
+ to learn what content is prohibited.
+Submitting...
+SUBMIT

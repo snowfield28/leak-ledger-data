@@ -1,0 +1,162 @@
+URL: https://www.united-arrows.co.jp/news/16713
+
+外部委託先システム「オープンロジ」における個人情報漏えいに関するお詫びとご報告（海外向けECサイト：ユナイテッドアローズ グローバル オンライン・TABAYA United Arrows）＜12/15更新＞ | 株式会社ユナイテッドアローズ 企業サイト（UNITED ARROWS LTD.）
+About Us
+About Us
+Our Brands
+Our Brands
+31
+News
+News
+Recruit
+Recruit
+Contact
+Contact
+Sustainability
+Sustainability
+Investors
+Investors
+Online Store
+Online Store
+JA
+EN
+About Us
+私たちについて
+Corporate Philosophy
+経営理念
+Our Values
+行動規範
+Corporate Profile
+会社概要
+Sustainability
+UAのサステナビリティ
+About Us
+Corporate Philosophy
+Our Values
+Corporate Profile
+Sustainability
+お客様各位
+平素より格別のご高配を賜り厚く御礼申し上げます。
+この度、弊社が運営する海外向けECサイト「ユナイテッドアローズ グローバル オンライン」と「TABAYA United Arrows」の物流業務を委託している「オープンロジ」（株式会社オープンロジ、以下「委託先事業者」といいます。）において、外部の第三者による不正アクセスを受け、委託先事業者が管理する出荷データに含まれる商品のお届け先の個人情報などが外部に持ち出されたことが判明いたしました。
+なお、当社公式オンラインショップ「ユナイテッドアローズ オンライン」への影響はございません。
+お客様に対し、多大なるご迷惑とご心配をおかけすることとなりましたことを深くお詫び申しあげます。
+詳細につきましては、下記をご確認くださいますようお願い申しあげます。
+１．本件の概要及び対応状況
+2026年11月８日（日）から11月９日（月）にかけて、委託先事業者のシステムへの不正アクセスが発生し、委託先事業者が保有する出荷データの一部が外部に持ち出されました。
+＜委託先事業者のリリース＞
+株式会社オープンロジ
+【重要】当社システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ
+https://corp.openlogi.com/news/notice-20261111/
+２.漏えい等が発生した情報
+現時点で確認されている漏えいした個人情報には、2026年４月８日から11月８日までの出荷データに係る以下の情報が含まれています。
+【ユナイテッドアローズ グローバル オンラインをご利用のお客様】
+お届け先のメールアドレス（登録されている場合）
+【TABAYA United Arrows をご利用のお客様】
+お届け先の氏名
+お届け先の住所
+お届け先の電話番号
+お届け先のメールアドレス（登録されている場合）
+お届けする商品情報（商品名、数量等）
+また、委託先事業者において、お客様のクレジットカード番号情報は保有しておらず、漏えい対象に含まれておりません。
+３．二次被害につきまして
+委託先事業者において不正アクセスを遮断して以降、新たな不正アクセスは確認されておらず、2026年11月12日現在、漏えい情報の悪用や、本件に起因する具体的な二次被害は確認されておりません。
+４．個人情報保護委員会への報告
+2026年11月13日付で報告予定となります。
+５．今後の対応
+現在、委託先事業者において、外部の専門機関と連携し、原因究明と影響範囲の特定を進めております。
+弊社では、委託先事業者による調査結果および再発防止策の内容を確認し、委託先事業者における情報管理体制についての検証を進めてまいります。
+６．お客さまへのお願い
+対象のお客様におかれまして、不審な事象等が認められた場合は、弊社または委託先事業者までご連絡いただきますようお願いいたします。
+また、今回漏えいした情報が、配送業者等を装った不審なメール、SMS、電話などに悪用される可能性がございますので、以下について、十分にご注意くださいますようお願い申しあげます。
+身に覚えのない配送通知メールを開封されないようお願いいたします
+不審なURLにアクセスしないようお願いいたします
+個人情報や決済情報の入力をしないようお願いいたします
+７．お問い合わせ先
+本件に関するお問い合わせは、下記アドレスまでご連絡くださいますようお願い申しあげます。
+お問い合わせ先：
+privacy-support@united-arrows.co.jp
+2026年11月12日
+株式会社ユナイテッドアローズ
+＿＿＿＿＿＿＿
+Apology and Report Regarding Personal Information Leak in “OPENLOGI” Outsourced System (Overseas E-commerce Sites: United Arrows Global Online and TABAYA United Arrows)
+November 12, 2026           
+Important Notice to Our Customers
+To Our Customers:
+Please allow us to express our sincere gratitude for your continued support.
+It has come to light that “OPENLOGI” (OPENLOGI Inc.; hereinafter referred to as the “contracted service provider”), to which we outsource logistics operations for our “United Arrows Global Online” and “TABAYA United Arrows” overseas e-commerce sites, was subject to unauthorized access by an external third party. As a result, personal information of product recipients contained in the shipping data managed by the contracted service provider was compromised, and taken outside the system.
+Please note that this incident has not affected our “United Arrows Online” official online store.
+We sincerely apologize for the significant inconvenience and concern this has caused our customers.
+Please refer to the information below for further details.
+１．Overview of This Incident and Response Status
+Between Sunday, November 8 and Monday, November 9, 2026, an unauthorized access incident occurred in the system of the contracted service provider. This caused a portion of the shipping data held by the provider to be taken outside the system without authorization.
+<Press Release from Contracted Service Provider>
+OPENLOGI Inc.
+[Important] Apology and Notice Regarding Leak of Personal Information Due to Unauthorized Access to Our System
+https://corp.openlogi.com/news/notice-20261111/
+２．Information Subject to Leak, etc.
+The personal information confirmed to have been leaked at this time includes the following information related to shipping data from April 8 to November 8, 2026.
+[Customers Using United Arrows Global Online]
+Product recipient email addresses (if registered)
+[Customers Using TABAYA United Arrows]
+Product recipient names
+Product recipient addresses
+Product recipient phone numbers
+Product recipient email addresses (if registered)
+Information on products being delivered (product name, quantity, etc.)
+Please note that the contracted service provider does not retain customer credit card number information, which is not included in the scope of the leak.
+３．Secondary Damage
+Since the contracted service provider blocked the unauthorized access, no new instances of unauthorized access have been verified. As of November 12, 2026, there have been no confirmed cases of misuse of the leaked information or any specific secondary damage resulting from this incident.
+４．Report to Personal Information Protection Commission
+We plan to submit a report to the Commission on November 13, 2026.
+５．Future Actions
+Currently, the contracted service provider is collaborating with an external specialized organization to investigate the cause and determine the scope of the incident.
+We will review the results of this investigation and the details of the measures to prevent recurrence provided by the contracted service provider and proceed with verifying the provider’s information management system.
+6．Request to Customers
+Affected customers are asked to contact us or the contracted service provider if they notice any suspicious activity or similar occurrences.
+Additionally, as the leaked information may be misused in suspicious emails, text messages, phone calls, and so forth from individuals posing as delivery companies or similar entities, please exercise extreme caution regarding the following.
+Do not open delivery notification emails that you do not recognize.
+Do not click on suspicious URLs.
+Do not enter any personal or payment information.
+７．Contact Information
+Please contact us at the address below with any inquiries regarding this matter.
+Contact information: privacy-support@united-arrows.co.jp
+November 12, 2026
+UNITED ARROWS LTD.
+Back
+to List
+Back to Top
+English
+日本語
+JA
+EN
+About Us
+About Us
+私たちについて
+Corporate Philosophy
+経営理念
+Our Values
+行動規範
+Corporate Profile
+会社概要
+Sustainability
+UAのサステナビリティ
+About Us
+Corporate Philosophy
+Our Values
+Corporate Profile
+Sustainability
+Our Brands
+31
+News
+Recruit
+Contact
+Sustainability
+Investors
+Online Store
+Drag
+Close
+当サイトを最適な状態で閲覧していただくにはブラウザのJavaScriptを有効にしてご利用下さい。
+JavaScriptを無効のままご覧いただいた場合には一部機能がご利用頂けない場合や正しい情報を取得できない場合がございます。
+WebブラウザでJavaScriptを有効にする方法は
+こちら
+。

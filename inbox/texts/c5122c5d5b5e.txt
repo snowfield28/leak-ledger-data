@@ -1,0 +1,224 @@
+URL: https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215
+
+Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack | The Block
+ Skip to content 
+Latest Crypto News
+Best Crypto Loan Platforms in 2026: Top 5 Compared
+Dec 22, 2026, 3:20PM EST 
+ • 
+Sponsored
+CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could 'spark a liquidity crisis'
+Dec 22, 2026, 11:23AM EST 
+ • 
+Regulation
+Circle backs Variational with $300 million as Omni moves to Arc
+Dec 22, 2026, 10:07AM EST 
+ • 
+Business
+BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger
+Dec 22, 2026, 2:43AM EST 
+ • 
+Regulation
+See More Latest Crypto News
+Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack
+The attacker behind Friday's hack of Gala Games, which came four months after an earlier exploit hit the same project, may have been the same one behind the recent hack of Fusionist.
+By 
+Zack Abrams
+DeFi
+•
+December 19, 2026, 1:32PM EST
+Make us preferred
+Share
+Quick Take
+GALA fell 22% in eight minutes on Friday after a hacker exploited Gala Games’ bridges, minting 184.38 billion GALA on Solana and 3.5 billion on Ethereum, according to The Block’s review of onchain data.
+The hacker also withdrew about $2.5 million worth of other cryptocurrencies from the two bridges, including wrapped bitcoin, wrapped ether and the Official Trump memecoin.
+Security researcher Specter said onchain data may link the Gala Games hacker to last month’s $2 million attack on fellow blockchain gaming platform Fusionist.
+A hacker made off with an estimated $4.5 million in crypto on Friday after minting nearly 188 billion GALA tokens and withdrawing other cryptocurrencies from blockchain gaming platform Gala Games' Solana and Ethereum bridges, according to The Block's analysis of onchain data. Wallets linked to the attacker have since sent the proceeds to crypto mixer 
+Tornado Cash
+.
+The same attacker may have even been behind 
+last month's $2 million exploit
+ of rival gaming platform Fusionist's bridge as well, pseudonymous onchain researcher Specter 
+said Saturday on X
+.
+The nearly 188 billion GALA 
+(GALA)
+ minted across Ethereum and Solana would have been worth about $215 million at GALA's pre-exploit price. However, the hacker managed to sell 157 billion of those tokens on Solana for just $13,400, according to The Block's analysis of onchain data.
+GALA fell 22.4% on Binance, from $0.001143 just before 2 p.m. ET to a low of $0.000887 at 2:07 p.m., according to The Block's analysis of 
+the exchange's one-minute trading data
+. The token is currently down about 13% over the past 24 hours, per The Block's 
+GALA price
+ page. 
+GALA is the native token of Gala Games' GalaChain network. The firm publishes blockchain games and runs bridges which move GALA and other tokens between GalaChain and other blockchains, including Ethereum and Solana.
+Hacker nets $4.5 million
+In addition to minting GALA, the hacker withdrew about $2.5 million worth of other cryptocurrencies from the two bridges, including wrapped bitcoin, wrapped ether and the 
+Official Trump memecoin
+, according to The Block's analysis.
+On Solana, the hacker 
+withdrew 20 different assets
+ in just 34 seconds. Some of the proceeds 
+went to an Ethereum wallet
+ that had also 
+received newly minted GALA
+ in the attack. The same account that drained the Solana bridge paused it a few minutes later and deleted the bridge from Solana entirely at 3:14 p.m. ET.
+Altogether, the hacker made off with about 3,000 ETH, worth $4.5 million at 
+the time of the attack
+, according to The Block's calculations. Within three hours of the exploit, wallets linked to the hacker had 
+deposited
+ nearly all of those funds into crypto mixer Tornado Cash.
+The exploit marks Gala's second security incident in four months. In August, an attacker drained about 2 billion GALA from nine GalaChain wallets, according to the company's 
+post-mortem
+. In May 2024, someone 
+minted 5 billion GALA
+ through the token's contract, The Block reported at the time. That attacker later returned the ETH they had netted from selling the tokens, 
+Gala said
+. 
+Gala may have tried to prevent the attack
+Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it, according to The Block's analysis of the transactions.
+The bridge is managed by an owner key, and whoever is in possession of the key can pause it, restart it and change its settings. That key, which Gala has used since 2022, was used to pause the bridge at 1:50 p.m. ET on Friday. Yet, nine minutes later, the same key was used to restart the bridge and, in the same moment, push through the 31 withdrawals that minted the GALA and drained the other tokens from the bridge. At 2:06 p.m., it was used to pause the bridge again.
+The withdrawal transactions from the hacker carried valid approvals from the bridge's signing key but were numbered and labeled differently from genuine ones sent from GalaChain, a sign they were created outside Gala's normal system.
+Onchain data suggests both the Gala team and the hacker were in control of the same key, with Gala likely attempting to pause the bridge to prevent the exploit. Both pause transactions were sent with the same exact gas limit Gala used to pause the bridge in August and November, while the restart and the withdrawals used different settings. And while the bridge was paused, the attacker's main wallet, funded from Tornado Cash about an hour earlier, kept preparing, sending ETH to each of the 11 wallets that would receive the new GALA, pre-funding them so that they could spend the ETH as gas. 
+Specter told The Block in a direct message that they suspected the attacker had "compromised the deployer address," referring to the wallet that controlled the bridge. The Gala team likely "got to know they have been compromised" and tried to intervene, Specter theorized.
+A possible link to the Fusionist hack
+Specter's link to last month's Fusionist attack rests on a series of withdrawals from Tornado Cash.
+Specter 
+said they traced
+ a separate transfer of 150 million GALA from Ethereum to a wallet on Solana that subsequently sent 50 SOL to another address. That second address had received 10 SOL some 11 hours before the Gala exploit.
+Specter traced the earlier payment back to an Ethereum wallet that withdrew 130.2 ETH from Tornado Cash on Dec. 6, they said. They 
+identified 10 more addresses
+ that made withdrawals between Dec. 4 and Dec. 18 and either transacted with related wallets or followed similar patterns.
+Together, the withdrawals amounted to 
+about 90%
+ of the 1,154.9 ETH that Specter 
+estimated
+ went into Tornado Cash following the Nov. 22 Fusionist attack. The Block could not independently verify that the withdrawals came from the Fusionist proceeds or that the same person carried out both attacks.
+In the Fusionist exploit, an attacker minted quintillions of unbacked ACE 
+Fusionist 
+(ACE)
+ tokens on BNB Chain and sold them for about $2 million. Other traders then bought the tokens at a steep discount and exchanged them through the bridge for $3.7 million worth of ACE on Fusionist's own blockchain, 
+The Block previously reported
+.
+Specter 
+said they suspected
+ someone had obtained the private keys for the accounts that deployed the bridge contracts in both incidents. How the attacker gained access in either case remains unclear.
+Gala did not immediately respond to a request for comment from The Block.
+ASSETS MENTIONED IN THIS ARTICLE
+GALA
+-10.07%
+Fusionist
+ACE
++1.62%
+Related articles
+Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million
+Dec 20, 2026, 4:12PM EST
+DeFi
+House passes bill banning prediction market bets on war and death, sending it to Trump's desk
+Dec 21, 2026, 3:32PM EST
+Regulation
+Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits
+Dec 19, 2026, 4:46PM EST
+DeFi
+A $2 million exploit leads to a $3.7 million free-for-all as traders empty Fusionist's ACE bridge
+Nov 22, 2026, 6:16PM EST
+DeFi
+SPONSORED
+Best Crypto Loan Platforms in 2026: Top 5 Compared
+December 22, 2026, 3:20PM EST
+ RATINGS 
+Best crypto cards with token rewards in 2026
+Best prediction market platforms in 2026
+Best exchanges for trading crypto in 2026
+See more ratings
+Popular Crypto News
+ Crypto Features 
+Stanford's David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks
+Dec 09, 2026, 4:01AM EST
+ • 
+Ecosystems
+‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum
+Dec 04, 2026, 11:16AM EST
+ • 
+Ecosystems
+Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares
+Dec 03, 2026, 3:25PM EST
+ • 
+Ecosystems
+Stanford's David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks
+Dec 09, 2026, 4:01AM EST
+Ecosystems
+‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum
+Dec 04, 2026, 11:16AM EST
+Ecosystems
+Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares
+Dec 03, 2026, 3:25PM EST
+Ecosystems
+Stanford's David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks
+Dec 09, 2026, 4:01AM EST
+Ecosystems
+‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum
+Dec 04, 2026, 11:16AM EST
+Ecosystems
+Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares
+Dec 03, 2026, 3:25PM EST
+Ecosystems
+Read more crypto features
+ More Crypto News 
+Best Crypto Loan Platforms in 2026: Top 5 Compared
+Dec 22, 2026, 3:20PM EST
+ • 
+Sponsored
+CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could 'spark a liquidity crisis'
+Dec 22, 2026, 11:23AM EST
+ • 
+Regulation
+Circle backs Variational with $300 million as Omni moves to Arc
+Dec 22, 2026, 10:07AM EST
+ • 
+Business
+BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger
+Dec 22, 2026, 2:43AM EST
+ • 
+Regulation
+DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme
+Dec 21, 2026, 4:46PM EST
+ • 
+Regulation
+See more crypto news
+SPONSORED
+Best Crypto Loan Platforms in 2026: Top 5 Compared
+December 22, 2026, 3:20PM EST
+RELATED RESEARCH
+Pro research
+The Block Research
+One User, Many Licenses: How Super Apps Are Rethinking Identity
+The Block Research
+Oct 20, 2026, 12:16PM EDT
+ • 
+Deals
+Pro research
+The Block Research
+Research Unlock: The Coalescence of Blockchain, Gaming and AI
+The Block Research
+Jan 29, 2025, 12:49PM EST
+ • 
+Gaming
+Pro research
+The Block Research
+Research Unlock: Off The Grid is Taking Gaming by Storm
+The Block Research
+Dec 13, 2024, 10:56AM EST
+ • 
+Gaming
+see more research
+RELATED LEARN GUIDES
+NFTs and Gaming Explained
+December 2, 2026, 9:43AM EST
+Layer 2 Scaling Explained
+November 16, 2026, 9:56AM EST
+Crypto Regulation Explained
+December 10, 2026, 8:26AM EST
+see more in learn
+ Editorial standards and AI use 
+ The Block's news, research and explainers are reported, written and edited by our editorial team. We sometimes use AI tools for data analysis, summaries or AI overviews. An editor checks the facts, figures and quotes they produce against primary sources, and every piece is reviewed by an editor before it is published. Sponsored content and press releases are labeled as such and are not written by our editorial team. 
+ © 2026 The Block. All Rights Reserved. This content is provided for informational purposes only. It is not offered or intended to be used as legal, tax, investment, financial, or other advice. 
+ Privacy Policy
