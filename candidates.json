@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -10218,6 +10218,297 @@
    ],
    "ind": "建設・不動産",
    "pendingReason": "公式発表（2026/12/19）は「個人情報を含む情報漏えいの詳細および影響範囲を調査中」とのみで、漏えいまたはその可能性の明記がない。続報待ち。"
+  },
+  {
+   "id": "jre-mall-2612",
+   "co": "東日本旅客鉄道株式会社（JRE MALL／JRE ID）",
+   "date": "2026-12-21",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 150268,
+   "label": "会員最大150,268人・注文最大234,035件（報道ベース）",
+   "st": "p",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "deal",
+    "id"
+   ],
+   "itemsText": "会員のログインID、氏名、住所、電話番号、メールアドレス。注文の配送先氏名・住所、購入商品、購入日時。JRE ID 423件（報道ベース）",
+   "notIncl": "クレジットカード情報、ログインパスワード（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "JRE MALLが12月18日に不正アクセスを確認し、会員情報・注文情報が流出した可能性、およびJRE MALLを経由してJRE IDのユーザーID423件が取得されたと12月21日に公表されたとされる（報道ベース）。",
+   "status": "ongoing",
+   "statusText": "報道ベース。公式本文は未確認。",
+   "resp": "報道ベース。関連通信を遮断し一部サービスを停止、対象者へ個別連絡予定。",
+   "official": [
+    [
+     "JR東日本 JRE MALLにおける不正アクセスによるお客さま情報の漏えいについて（2026/12/21・本文未取得）",
+     "https://www.jreast.co.jp/press/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/jre-mall-cyberattack-150268-members-234035-orders-jre-id/"
+    ]
+   ],
+   "ind": "運輸・交通",
+   "pendingReason": "JR東日本の公式発表（2026/12/21）の個別URLが特定できず本文を取得できていない（WebFetch・検索でも不可。inboxのofficialはSNSリンクのみ）。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "suplinx-sanyo-yakuhin-nhn-2612",
+   "co": "三洋薬品HBC株式会社（サプリンクス／メール配信委託先 E-Grant・再委託先 NHNテコラス「MMDS」）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [
+    "name",
+    "mail"
+   ],
+   "itemsText": "会員番号、氏名、メールアドレス、購入商品の分類情報（報道ベース）",
+   "notIncl": "クレジットカード情報（報道ベース）",
+   "who": [
+    "cust"
+   ],
+   "sum": "サプリメント通販「サプリンクス」のメール配信に使う外部サービス（E-Grantの再委託先NHNテコラスのMMDS）への不正アクセスで、顧客情報が漏えいしたと12月18日に発表されたとされる（報道ベース）。件数は未公表。",
+   "status": "ongoing",
+   "statusText": "報道ベース。公式本文は未確認。",
+   "resp": "報道ベース。個人情報保護委員会へ報告済み、提供元と調査中。",
+   "official": [
+    [
+     "NHNテコラス 第4報（データセンター内の管理サーバー）（2026/12/18）",
+     "https://nhn-techorus.com/support/detail/2026_1218_1"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/suplinx-e-grant-nhn-techorus-mmds-data-breach-20261218/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "三洋薬品HBCの公式発表の本文を取得できていない（報道が示すURLは不明）。NHNテコラス側の公式（zendesk第4報）はhttp403、読めたNHN第4報は同社に触れていない。自動取得不可。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "tsunagunet-mcloud-2612",
+   "co": "株式会社つなぐネットコミュニケーションズ（マンション管理組合向けクラウド「Mcloud」）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 26,
+   "label": "26名（報道）",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "acct",
+    "deal"
+   ],
+   "itemsText": "氏名、マンション住所・書類送付先、取引銀行と口座番号の一部、施設サービス利用金額（報道による）",
+   "notIncl": "",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によれば、Mcloudへの不正アクセス（12月15日確認）で26名分の顧客情報が漏えいし、12月16日からサービスを停止中。e-mansionの件（tsunagunet-emansion-2612）とは別のサービスの事案。",
+   "status": "ongoing",
+   "statusText": "報道ベース。公式発表本文は未確認。",
+   "resp": "",
+   "official": [
+    [
+     "Mcloud サービスサイト（お知らせ本文は未確認）",
+     "https://www.m-cloud.jp/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/tsunagunet-mcloud-cyberattack-data-breach-26-20261218/"
+    ]
+   ],
+   "ind": "建設・不動産",
+   "pendingReason": "取得できた公式ページ（m-cloud.jp）に本件のお知らせ本文がなく、件数・項目を公式で確認できない。tsunagunet.com のお知らせ本文を manual/ に貼れば反映できる。"
+  },
+  {
+   "id": "tis-west-rabbitmail-2612",
+   "co": "TIS西日本株式会社（メール配信サービス「らびっとめーる」）",
+   "date": "2026-12-18",
+   "occurred": "2026-12-12",
+   "cause": "cyber",
+   "types": [
+    "ランサムウェア"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "サーバーでランサムウェア感染を検知し、12月12日からサービスを全面停止。サーバー内情報が外部へ漏えいした可能性を調査中で、現時点で漏えいの有無は確認できていない。",
+   "status": "ongoing",
+   "statusText": "2026年12月18日公表。再開時期未定。",
+   "resp": "サーバーをネットワークから隔離し、原因と影響範囲を調査。",
+   "contact": {
+    "mails": [
+     "scsymg-mng@tis-w.co.jp"
+    ],
+    "src": "https://tis-w.co.jp/info/rabbitmail-service-suspension/"
+   },
+   "official": [
+    [
+     "メール配信サービス「らびっとめーる」のサービス停止について（2026/12/18）",
+     "https://tis-w.co.jp/info/rabbitmail-service-suspension/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/tis-west-japan-rabbitmail-ransomware-service-suspension-20261218/"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "公式発表は漏えいの可能性を調査中とするのみで、個人情報の記載も漏えい有無の確認もない。続報で個人情報の漏えい（可能性）が示されれば追加。"
+  },
+  {
+   "id": "daiwa-fundwrap-online-2612",
+   "co": "大和証券株式会社（ダイワファンドラップオンライン）",
+   "date": "2026-12-21",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 243,
+   "label": "243口座",
+   "st": "c",
+   "items": [
+    "name",
+    "acct",
+    "deal"
+   ],
+   "itemsText": "報道によると、氏名、支店コード、証券口座番号、担当者名、契約の自動更新履歴、一部の申込区分・運用開始日・申込金額",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、12月18日に認証手続きを経ない不審なアクセスを確認してサービスを停止、21日に再開した。10月公表の委託先経由の事案（daiwa）とは別。",
+   "status": "ongoing",
+   "statusText": "報道では2026年12月21日公表。公式本文は未確認。",
+   "resp": "",
+   "official": [
+    [
+     "大和証券 TDnet開示（2026/12/21想定・本文未確認）",
+     "https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/daiwa-securities-fund-wrap-online-data-breach-243-accounts-20261221/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "自動取得不可（TDnetがrobots、WebFetchも不可）。manual/ に公式文面を貼れば反映できる。公式URL候補: https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf"
+  },
+  {
+   "id": "aoki-web-store-accounts-2612",
+   "co": "株式会社AOKI（AOKI・ORIHICA公式オンラインショップ／店舗用アカウント不正ログイン・管理システム不正アクセスの2件）",
+   "date": "2026-12-21",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "tel",
+    "mail",
+    "deal"
+   ],
+   "itemsText": "報道によると、(1)実店舗のウェブオーダー利用者の氏名・住所・連絡先・購入商品や金額・受取店舗、(2)AOKIと取引先の一部社員の氏名・メールアドレス・アカウント管理情報",
+   "who": [
+    "cust",
+    "staff"
+   ],
+   "sum": "報道によると、12月2日公表のアクル経由の事案とは別に、12月5日〜7日の店舗用アカウント不正ログインと12月6日〜7日の管理システム不正アクセスで漏えいを確認した。AOKIは12月9日に運用委託先から報告を受けたとされる。",
+   "status": "ongoing",
+   "statusText": "報道では2026年12月21日公表。公式本文は未確認。",
+   "resp": "",
+   "official": [
+    [
+     "AOKIホールディングス TDnet開示（本文未確認）",
+     "https://www.release.tdnet.info/inbs/140120261217598739.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/aoki-orihica-two-cyberattacks-store-account-admin-data-breach-20261221/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "pendingReason": "自動取得不可（TDnetがrobots、Yahoo掲載はHTTP403、AOKI自社PDFはSSLエラー、WebFetchも不可）。TDnet URLの日付表記（12/17）が報道の公表日（12/21）と食い違うため要確認。manual/ に公式文面を貼れば反映できる。"
+  },
+  {
+   "id": "asahi-shimbun-eventos-2612",
+   "co": "株式会社朝日新聞社（朝日地球会議ほか／委託先 bravesoft「eventos」）",
+   "date": "2026-12-18",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": 26413,
+   "label": "2万6,413人（最大2万6,547人）ほかReライフフェス2027で132人",
+   "st": "c",
+   "items": [
+    "name",
+    "mail",
+    "tel",
+    "addr",
+    "work"
+   ],
+   "itemsText": "報道によると、氏名、連絡先、職業、イベントの申込・参加・閲覧履歴、アンケート回答など（登録内容により異なる）",
+   "who": [
+    "cust"
+   ],
+   "sum": "報道によると、朝日新聞社が利用するイベント運営サービス「eventos」の管理画面への不正ログインにより、朝日地球会議関連の登録者情報が取得された。別イベント「Reライフフェス2027」でも132人分を確認したとされる。",
+   "status": "ongoing",
+   "statusText": "報道では2026年12月18日公表。朝日新聞社の公式本文は未確認。",
+   "resp": "",
+   "official": [
+    [
+     "eventos への不正アクセスに関する最新情報（bravesoft・提供元の発表で、朝日新聞社の件数は記載なし）",
+     "https://eventos.tokyo/incident/"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/asahi-shimbun-eventos-data-breach-26413-20261218/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "朝日新聞社自身の公式発表（2026/12/18）のURLが inbox になく、提供元bravesoftの発表には朝日の件数の記載がないため照合できない。manual/ に朝日新聞社の公式文面を貼れば反映できる。10月の別事案（asahi-shimbun-cuenote-2610）とは別。"
   }
  ]
 }

@@ -1339,6 +1339,16 @@
     "https://www.videor.co.jp/press/images/press_20261217.pdf"
    ],
    "checked": "2026-12-20"
+  },
+  {
+   "id": "jre-vts-mailmag-2612",
+   "co": "株式会社JR東日本びゅうツーリズム＆セールス（びゅうトラベルメールマガジン）",
+   "date": "2026-12-18",
+   "reason": "メール配信機能が不正操作され約95万件に不審メールが送信されたが、公式発表で登録情報はメールアドレスのみで、その漏えいは確認されていないとされている。",
+   "official": [
+    "https://www.jre-vts.com/mt/press_20261218.pdf"
+   ],
+   "checked": "2026-12-23"
   }
  ]
 }
