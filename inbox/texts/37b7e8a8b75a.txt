@@ -1,0 +1,3 @@
+URL: https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024
+
+Security Advisory
