@@ -1349,6 +1349,17 @@
     "https://www.jre-vts.com/mt/press_20261218.pdf"
    ],
    "checked": "2026-12-23"
+  },
+  {
+   "id": "rokin-loan-system-2612",
+   "co": "労働金庫連合会（ろうきんローン受付システム）",
+   "date": "2026-12-22",
+   "reason": "労働金庫連合会・近畿ろうきんの公式発表(2026/12/22)に、不正アクセスの痕跡は確認したが、お客さまの個人情報・取引情報の外部持ち出しや漏えいの事実は確認されていないと記載",
+   "official": [
+    "https://www.rokinren.com/upload/20261222_emergency.pdf",
+    "https://www.rokin.or.jp/release/important/2026/122230171/"
+   ],
+   "checked": "2026-12-24"
   }
  ]
 }

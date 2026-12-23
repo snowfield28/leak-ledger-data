@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -6671,9 +6671,9 @@
    "who": [
     "unk"
    ],
-   "sum": "「Value Card」のサーバーへの第三者の不正アクセスにより、管理情報の一部が外部へ流出したと公表。詳細は親会社ペイクラウドホールディングスの開示資料に記載とされる。モスフードサービス（モスカード）の委託先。",
+   "sum": "「Value Card」のサーバーへの第三者の不正アクセスにより、管理情報の一部が外部へ流出したと公表。詳細は親会社ペイクラウドホールディングスの開示資料に記載とされる。モスフードサービス（モスカード）の委託先。 12月18日の最終報（報道）では、Value Cardから「ID番号・PIN番号・残高情報」142万4,748件、利用企業向け専用サイトからコード情報47,976件が流出し、個人情報に該当するものはないと同社が説明したと報じられている。",
    "status": "ongoing",
-   "statusText": "10月23日公表。件数・項目は未確認。",
+   "statusText": "12月18日に最終報（報道）。公式本文は未確認。",
    "contact": {
     "note": "公式発表に窓口の記載なし",
     "src": "https://www.valuedesign.jp/news/info/20261023"
@@ -6682,6 +6682,10 @@
     [
      "当社提供システムへの不正アクセスに関するお知らせ（2026/10/23）",
      "https://www.valuedesign.jp/news/info/20261023"
+    ],
+    [
+     "ペイクラウドホールディングス 最終報（2026/12/18）",
+     "https://contents.xj-storage.jp/xcontents/AS71226/959e9389/9d35/4a76/ac21/8247f1cef180/140120261218599649.pdf"
     ]
    ],
    "src": [
@@ -6691,48 +6695,8 @@
     ]
    ],
    "ind": "通信・IT",
-   "pendingReason": "公式ページには件数・項目がなく、親会社ペイクラウドホールディングスの開示資料（URL未取得）を確認できていない。manual/ に開示資料の文面を貼れば反映できる"
-  },
-  {
-   "id": "cotta-2610",
-   "co": "株式会社cotta（製菓材料・ラッピング通販「cotta」）",
-   "date": "2026-10-26",
-   "announced": "2026-10-26",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "オンラインショップへの不正アクセスの可能性を確認し、10月26日にクレジットカード決済（Yahoo!ウォレット含む）と一部Web機能を一時停止した。個人情報・クレジットカード情報の流出の有無は調査中で、確定した事実はないとしている。",
-   "resp": "クレジットカード決済の一時停止、カードの利用明細確認の呼びかけ、外部専門機関による調査。",
-   "contact": {
-    "tels": [
-     {
-      "tel": "0570-007-523",
-      "hours": "平日9:00〜11:45・13:00〜17:00、土・祝9:00〜11:45・13:00〜15:00"
-     }
-    ],
-    "src": "https://www.cotta.jp/information/security-incident-2026-01.php"
-   },
-   "official": [
-    [
-     "クレジットカード決済の一時停止および不正アクセスの可能性に関するお知らせ（2026/10/26）",
-     "https://www.cotta.jp/information/security-incident-2026-01.php"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/cotta-card-payment-suspended-suspicious-access-20261026/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "公式発表は不正アクセスの可能性のみで、個人情報の漏えいの有無は調査中（漏えい未確認）。続報で漏えいの可能性・確認が公表されたら台帳へ"
+   "pendingReason": "最終報（2026/12/18、TDnet PDF）はrobots.txtで自動取得不可のため本文を読めていない。報道では流出情報に個人情報は該当しないとされ、公式本文で確認できれば対象外。manual/ に開示資料の文面を貼れば反映できる",
+   "last": "2026-12-18"
   },
   {
    "id": "sklg-2610",
@@ -9962,49 +9926,6 @@
    "pendingReason": "JCM自身の公式発表の本文が見つからず（検索に出ず、inboxにも含まれない）、件数・項目を公式で確認できない。公式URLが分かれば manual/ に公式文面を貼れば反映できる。"
   },
   {
-   "id": "konami-style-2612",
-   "co": "株式会社コナミデジタルエンタテインメント（コナミスタイル）",
-   "date": "2026-12-17",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": 2240000,
-   "label": "最大約224万件（報道ベース）",
-   "st": "p",
-   "items": [
-    "name",
-    "birth",
-    "tel",
-    "addr",
-    "mail",
-    "deal",
-    "id"
-   ],
-   "itemsText": "顧客登録情報（氏名、生年月日、電話番号、住所、メールアドレス、購入履歴、ログインID）最大約224万件、配送関連情報（氏名・電話番号・住所）延べ約600万件（報道ベース）",
-   "who": [
-    "cust"
-   ],
-   "sum": "コナミスタイルが2026年12月16日に不正アクセスを受け、顧客登録情報と配送情報が漏えいした可能性があると12月17日に発表したとされる（報道ベース）。",
-   "status": "ongoing",
-   "statusText": "報道ベース。公式本文は未確認。",
-   "resp": "報道ベース。外部アクセスの遮断、サービス停止、個人情報保護委員会へ12月17日に報告。",
-   "official": [
-    [
-     "コナミ お知らせ（2026/12/17・本文未取得）",
-     "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
-    ]
-   ],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/konamistyle-cyberattack-data-breach-2240000-6000000-20261217/"
-    ]
-   ],
-   "ind": "小売・EC",
-   "pendingReason": "自動取得不可（http403）。manual/ に公式文面を貼れば反映できる。公式URL: https://www.konami.com/games/corporate/ja/news/notice/20261217/"
-  },
-  {
    "id": "janpara-2612",
    "co": "株式会社じゃんぱら（通販サイト）",
    "date": "2026-12-17",
@@ -10509,6 +10430,227 @@
    ],
    "ind": "メディア・出版",
    "pendingReason": "朝日新聞社自身の公式発表（2026/12/18）のURLが inbox になく、提供元bravesoftの発表には朝日の件数の記載がないため照合できない。manual/ に朝日新聞社の公式文面を貼れば反映できる。10月の別事案（asahi-shimbun-cuenote-2610）とは別。"
+  },
+  {
+   "id": "toa-kensetsu-whi-2612",
+   "co": "東亜建設工業株式会社（委託先 WHI／サイダス「CTM2.0」導入検証データ）",
+   "date": "2026-12-21",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": null,
+   "label": "未公表",
+   "st": "c",
+   "items": [
+    "name"
+   ],
+   "itemsText": "氏名、社員番号、所属、役職、労働組合への加入区分（報道による。公式発表は未確認）",
+   "who": [
+    "staff"
+   ],
+   "sum": "人事システム導入の検証用データ（2025年5月7日時点の従業員等の人事情報がもと）が、委託先WHIグループのサイダスのクラウドストレージへの不正アクセスで漏えいしたと12月21日に発表したと報じられている。",
+   "status": "ongoing",
+   "statusText": "12月21日発表（報道）。件数は未公表。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/toa-construction-whi-cydas-employee-data-breach-20261221/"
+    ]
+   ],
+   "ind": "建設・不動産",
+   "pendingReason": "東亜建設工業の公式発表（2026/12/21付PDF）のURLを報道記事から取得できず、本文を読めていない。manual/ に公式文面を貼れば反映できる"
+  },
+  {
+   "id": "nhk-one-account-2612",
+   "co": "日本放送協会（NHK ONE アカウント管理システム）",
+   "date": "2026-12-22",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 1871,
+   "label": "1,871アカウント（パスワード不正再設定は1,937アカウント）",
+   "st": "c",
+   "items": [
+    "mail",
+    "tel",
+    "id"
+   ],
+   "itemsText": "メールアドレス、ログインID、電話番号、お気に入り登録情報、視聴した番組のURL（報道による。公式発表は未確認）",
+   "notIncl": "パスワード自体、受信料アカウントの氏名・住所（報道による）",
+   "who": [
+    "cust"
+   ],
+   "sum": "NHK ONEのアカウント管理システムへの不正アクセスで、パスワードが不正に再設定された1,937アカウントのうち1,871アカウントの個人情報が漏えいしたとNHKが12月22日に発表したと報じられている。",
+   "status": "ongoing",
+   "statusText": "12月22日発表（報道）。原因は調査中。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nhk-one-account-unauthorized-access-data-breach-1871-20261222/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "pendingReason": "NHK広報局の12月22日付報道資料（PDF）が自動取得分に含まれず、本文を読めていない。manual/ に公式文面を貼れば反映できる"
+  },
+  {
+   "id": "nippon-kayaku-kss-2610",
+   "co": "日本化薬株式会社（子会社 Kayaku Safety Systems Europe／Malaysia）",
+   "date": "2026-10-28",
+   "announced": "2026-10-28",
+   "occurred": "2026-10-26",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（個人情報・取引先情報等の漏えいの有無は調査中）",
+   "notIncl": "",
+   "sum": "10月26日にチェコの連結子会社Kayaku Safety Systems Europe a.s.のシステムの異常を検知し、一部サーバーへの第三者による不正アクセスを確認。マレーシアの連結子会社でも11月2日に不正アクセスによるシステム障害が発生した。12月22日には復旧・検証の遅れから第3四半期決算短信の開示延期を公表した。",
+   "resp": "影響システムのネットワーク切り離し、外部専門家の支援による調査・復旧。顧客ごとに対応を相談。",
+   "contact": {
+    "tels": [
+     {
+      "tel": "03-6731-5237",
+      "hours": "コーポレート・コミュニケーション部"
+     }
+    ],
+    "mails": [
+     "prir@nipponkayaku.co.jp"
+    ],
+    "src": "https://www.nipponkayaku.co.jp/news/img/pdf.php?acd=313"
+   },
+   "official": [
+    [
+     "当社子会社における不正アクセス発生に関するお知らせ（第１報）（2026/10/28）",
+     "https://www.nipponkayaku.co.jp/news/img/pdf.php?acd=313"
+    ],
+    [
+     "当社子会社における不正アクセス発生に関するお知らせ（第２報）（2026/11/4）",
+     "https://www.nipponkayaku.co.jp/news/img/pdf.php?acd=316"
+    ],
+    [
+     "2027年3月期第3四半期決算短信の開示延期に関するお知らせ（2026/12/22）",
+     "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261217598691/140120261217598691.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/nippon-kayaku-cyberattack-q3-financial-results-delay-2026/"
+    ]
+   ],
+   "ind": "製造",
+   "who": [
+    "unk"
+   ],
+   "pendingReason": "公式発表（第1報・第2報・決算延期）は不正アクセスを認めるが、個人情報・取引先情報等の漏えいの有無は調査中とのみ記載。漏えいの確認・可能性の公表があれば台帳へ"
+  },
+  {
+   "id": "petit-bateau-yotpo-2612",
+   "co": "プチバトー・ジャポン（PETIT BATEAU／委託先 Yotpo）",
+   "date": "2026-12-15",
+   "cause": "cyber",
+   "types": [
+    "委託先経由",
+    "不正アクセス"
+   ],
+   "n": 211897,
+   "label": "211,897件（報道。公式本文未確認）",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "sum": "商品レビュー等の外部サービスYotpoへの不正アクセスに伴い、12月15日付で情報漏えいのお知らせを公表したと報じられた（件数は報道による）。",
+   "src": [
+    [
+     "セキュリティ対策Lab（カシオ記事内の一覧）",
+     "https://rocket-boys.co.jp/security-measures-lab/casio-yotpo-data-breach-1350867-202612/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "official": [
+    [
+     "「Yotpo」への不正アクセスに伴う情報漏えいに関するお知らせ（2026/12/15）",
+     "https://www.petit-bateau.co.jp/pages/info20261213"
+    ]
+   ],
+   "pendingReason": "自動取得不可（thin：本文が取得できずJS描画の可能性）。manual/ に公式文面を貼れば反映できる"
+  },
+  {
+   "id": "akibaoo-harmans-2612",
+   "co": "ハーマンズ株式会社（通販サイト「インターネットあきばお～」）",
+   "date": "2026-12-21",
+   "announced": "2026-12-21",
+   "occurred": "2026-12-08",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": 494,
+   "label": "494名（領収書データ510件。報道）",
+   "st": "c",
+   "items": [
+    "name",
+    "addr",
+    "deal"
+   ],
+   "itemsText": "氏名、届け先住所、購入商品（報道）",
+   "notIncl": "メールアドレス・クレジットカード情報・ログインパスワード（報道）",
+   "sum": "通販サイトの領収書機能の脆弱性を悪用され、第三者が510件の領収書データ（顧客494名分）を取得したと12月21日に公表されたと報じられた。",
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/akibaoo-receipt-vulnerability-data-breach-494-20261221/"
+    ]
+   ],
+   "ind": "小売・EC",
+   "official": [
+    [
+     "公式お知らせ（2026/12/21）",
+     "https://www.akibaoo.co.jp/static/n/20261221/"
+    ]
+   ],
+   "pendingReason": "自動取得不可（error:SSLError）。公式本文を読めず件数・内容を照合できない。manual/ に公式文面を貼れば反映できる"
+  },
+  {
+   "id": "canet-2612",
+   "co": "株式会社キャネット（外部委託先管理システム）",
+   "date": "2026-12-21",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス",
+    "委託先経由"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "外部委託先が管理するシステムへの不正アクセスの疑いを12月21日に公表し、新規申込受付・貸付審査・融資実行・会員ページを一時停止した。報道では顧客情報の外部流出は公表時点で未確認とされる。",
+   "status": "ongoing",
+   "statusText": "2026年12月21日公表。調査中（報道による）。",
+   "resp": "対象システムをネットワークから隔離し、新規受付・審査・融資・会員ページを停止。外部専門機関と調査（報道による）。",
+   "official": [],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/canet-suspected-cyberattack-second-incident-service-suspension-20261221/"
+    ]
+   ],
+   "ind": "金融・保険",
+   "pendingReason": "公式発表（2026/12/21）を取得できず（inboxに公式本文なし、検索でも公式URL未確認）。報道では顧客情報の流出は未確認とされており、漏えいの有無が公式本文で確認できるまで保留。manual/ に公式文面を貼れば反映できる"
   }
  ]
 }
