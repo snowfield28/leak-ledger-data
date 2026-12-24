@@ -167,9 +167,399 @@
      "chars": 0
     }
    ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57171.html",
+   "title": "コラム リーク・東郷 2026.12.25 Fri 8:15 今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較 11 月に最も件数換算の被害規模が大きかったのは、アララ株式会社による「メール配信サービス「アララメッセージ」への不正アクセス、再開時期は未定」の 81,329,467 （約 8,100 万件）件であった。1949 年の日本の人口とほぼ同じという、今まで市区町村の人口を例に出して、情報漏えいの規模を語っていたことが恥ずかしくなるくらいの凄い数字だ。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/4ca881a56471.txt",
+   "official": [
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認 日本ラッド株式会社は12月16日、同社の法人向けクラウド集計サービス「アタボ―５on Azure」への不正アクセスおよびランサムウェア侵入について発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/6d2c9a7482e1.txt",
+   "official": [
+    {
+     "url": "https://www.nippon-rad.co.jp/ir/release/data/20261216.pdf",
+     "status": "ok",
+     "chars": 1780,
+     "text_file": "inbox/texts/b82d6f42f5ed.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 Web請求サービス「EGG-NAVI」に不正アクセス、NemesIISを悪用 株式会社AQライフは12月13日、12月11日に公表した同社提供のWeb請求サービス「EGG-NAVI」への不正アクセスについて、第二報を発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/11c9f7ebe4f4.txt",
+   "official": [
+    {
+     "url": "https://aqlife.co.jp/post20261213-2/",
+     "status": "ok",
+     "chars": 3274,
+     "text_file": "inbox/texts/604f414cf482.txt"
+    },
+    {
+     "url": "https://aqlife.co.jp/post20261213/",
+     "status": "ok",
+     "chars": 3235,
+     "text_file": "inbox/texts/22445c7d6410.txt"
+    },
+    {
+     "url": "https://aqlife.co.jp/post20261211/",
+     "status": "ok",
+     "chars": 2137,
+     "text_file": "inbox/texts/0d89733227ac.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 コロプラの業務用端末に不正アクセス、「ジョーシス」で窃取された認証情報が用いられる 株式会社コロプラは12月15日、一部の業務用端末への不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/51a8eecd6c70.txt",
+   "official": [
+    {
+     "url": "https://colopl.co.jp/news/other/2026121502.php",
+     "status": "ok",
+     "chars": 692,
+     "text_file": "inbox/texts/03f1944cf706.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57166.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 マイナポイント第2弾事務局に不正アクセス、個人情報漏えい 総務省は12月18日、同省が過去に実施したマイナポイント第2弾事業の事務局を担当していた一般社団法人キャッシュレス推進協議会への不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/7b963dc03831.txt",
+   "official": [
+    {
+     "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html",
+     "status": "ok",
+     "chars": 1217,
+     "text_file": "inbox/texts/84b5a8c5ad1d.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57165.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 電算システムが運用する決済ゲートウェイサーバに不正アクセス、セキュリティ設定不備 株式会社電算システムは12月15日、同社が運用する決済ゲートウェイサーバへの不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/336bdcc0b434.txt",
+   "official": [
+    {
+     "url": "https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf",
+     "status": "ok",
+     "chars": 1294,
+     "text_file": "inbox/texts/c8e4e57bd345.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 2016年当時のメディア関係者メーリングリストの情報が漏えい ～ finetrackブランドサイトに不正アクセス 株式会社finetrackは12月15日、同社ブランドサイト「finetrack.com」への不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/fbf42dea7f38.txt",
+   "official": [
+    {
+     "url": "https://www.finetrack.com/news/post-107292/",
+     "status": "ok",
+     "chars": 2202,
+     "text_file": "inbox/texts/6fc4dfdf0990.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57163.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 案内メールを模倣したフィッシングメールを多数確認 ～ ヨドバシカメラに不正アクセス 株式会社ヨドバシカメラは12月14日、同社システムへの不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/a8b074144b01.txt",
+   "official": [
+    {
+     "url": "https://global.yodobashi/announcement/2382/",
+     "status": "error:ReadTimeout",
+     "chars": 0
+    },
+    {
+     "url": "https://global.yodobashi/announcement/2387/",
+     "status": "error:ReadTimeout",
+     "chars": 0
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57162.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 印影データ漏えいの事実は確認されず ～「ハンコヤドットコム」に不正アクセス 8,220件のカード情報が漏えい 株式会社ハンコヤドットコムは12月14日、11月16日に公表した同社運営の「ハンコヤドットコム」のサービスシステムへの不正アクセスについて、第4報を発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/edb26d17bfd5.txt",
+   "official": [
+    {
+     "url": "https://www.hankoya.org/contents/press/20261214.html",
+     "status": "ok",
+     "chars": 3182,
+     "text_file": "inbox/texts/a4f8c384a75f.txt"
+    },
+    {
+     "url": "https://www.hankoya.org/contents/press/20261207.html",
+     "status": "ok",
+     "chars": 2942,
+     "text_file": "inbox/texts/565f1c77c157.txt"
+    },
+    {
+     "url": "https://www.hankoya.org/contents/press/20261119.html",
+     "status": "ok",
+     "chars": 2093,
+     "text_file": "inbox/texts/fb7dd4f2533a.txt"
+    },
+    {
+     "url": "https://www.hankoya.org/contents/press/20261116.html",
+     "status": "ok",
+     "chars": 1800,
+     "text_file": "inbox/texts/1791409a008c.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57161.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 「Just MyShop」に不正アクセス、最大148万5,216件の会員情報が閲覧可能な状態に 株式会社ジャストシステムは12月14日、同社が運営する「Just MyShop」への不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/c250ceff8979.txt",
+   "official": [
+    {
+     "url": "https://www.justmyshop.com/top/info/info_2026121401.html",
+     "status": "ok",
+     "chars": 665,
+     "text_file": "inbox/texts/c054506f044c.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57160.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 8:05 レンタルサーバサービス「WADAX byGMO」の「あんしんWPサーバー」に不正アクセス GMOグローバルサイン・ホールディングス株式会社は12月10日、同社が提供するレンタルサーバサービス「WADAX byGMO」（WADAX）の「あんしんWPサーバー」への不正アクセスについて発表した。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/bcbb6269b4c9.txt",
+   "official": [
+    {
+     "url": "https://www.gmogshd.com/news/news-17676",
+     "status": "ok",
+     "chars": 5912,
+     "text_file": "inbox/texts/2505a36340b9.txt"
+    },
+    {
+     "url": "https://www.wadax.ne.jp/news/detail.html?no=94147",
+     "status": "thin",
+     "chars": 72,
+     "text_file": "inbox/texts/967630d53e68.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4110,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://internet.watch.impress.co.jp/docs/news/2167862.html",
+   "title": "GMO、不正アクセス受けた「お名前.com デスクトップクラウド」を終了、希望者には代替サービス提供",
+   "source": "INTERNET Watch 個人情報",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/b855aeb93320.txt",
+   "official": [
+    {
+     "url": "https://group.gmo/info/alert/20261224/",
+     "status": "ok",
+     "chars": 1548,
+     "text_file": "inbox/texts/319b6408880b.txt"
+    },
+    {
+     "url": "https://www.hanken.impress.jp/",
+     "status": "thin",
+     "chars": 37,
+     "text_file": "inbox/texts/389200c66247.txt"
+    },
+    {
+     "url": "https://www.impressholdings.com/",
+     "status": "ok",
+     "chars": 920,
+     "text_file": "inbox/texts/7c29deb4a01a.txt"
+    },
+    {
+     "url": "https://dekiru.net/",
+     "status": "ok",
+     "chars": 5011,
+     "text_file": "inbox/texts/5348a3689af1.txt"
+    },
+    {
+     "url": "https://ganref.jp",
+     "status": "error:http503",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://internet.watch.impress.co.jp/docs/news/2167606.html",
+   "title": "「お名前.com レンタルサーバー」不正アクセスによりサービス一時停止。20日に復旧した直後",
+   "source": "INTERNET Watch 個人情報",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/dd39cf64385f.txt",
+   "official": [
+    {
+     "url": "https://www.onamae.com/news/article/11743",
+     "status": "ok",
+     "chars": 3468,
+     "text_file": "inbox/texts/47bb22a340ff.txt"
+    },
+    {
+     "url": "https://www.hanken.impress.jp/",
+     "status": "thin",
+     "chars": 37,
+     "text_file": "inbox/texts/389200c66247.txt"
+    },
+    {
+     "url": "https://www.impressholdings.com/",
+     "status": "ok",
+     "chars": 920,
+     "text_file": "inbox/texts/7c29deb4a01a.txt"
+    },
+    {
+     "url": "https://dekiru.net/",
+     "status": "ok",
+     "chars": 5011,
+     "text_file": "inbox/texts/5348a3689af1.txt"
+    },
+    {
+     "url": "https://ganref.jp",
+     "status": "error:http503",
+     "chars": 0
+    }
+   ]
+  },
+  {
+   "article_url": "https://internet.watch.impress.co.jp/docs/news/2167534.html",
+   "title": "サードウェーブ「ドスパラ」、不正アクセスにより約728万件の個人情報流出の可能性",
+   "source": "INTERNET Watch 個人情報",
+   "found": "2026-12-25",
+   "article_text_file": "inbox/texts/d50c1d927381.txt",
+   "official": [
+    {
+     "url": "https://www.dospara.co.jp/event/info-261223.html",
+     "status": "ok",
+     "chars": 6135,
+     "text_file": "inbox/texts/1fd875892efe.txt"
+    },
+    {
+     "url": "https://www.hanken.impress.jp/",
+     "status": "thin",
+     "chars": 37,
+     "text_file": "inbox/texts/389200c66247.txt"
+    },
+    {
+     "url": "https://www.impressholdings.com/",
+     "status": "ok",
+     "chars": 920,
+     "text_file": "inbox/texts/7c29deb4a01a.txt"
+    },
+    {
+     "url": "https://dekiru.net/",
+     "status": "ok",
+     "chars": 5011,
+     "text_file": "inbox/texts/5348a3689af1.txt"
+    },
+    {
+     "url": "https://ganref.jp",
+     "status": "error:http503",
+     "chars": 0
+    }
+   ]
   }
  ],
- "generated": "2026-12-24 08:43 JST",
+ "generated": "2026-12-25 08:26 JST",
  "last_report": {
   "sources_ok": 7,
   "sources_failed": [
