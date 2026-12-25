@@ -62,9 +62,79 @@
      "text_file": "inbox/texts/b77453ec9305.txt"
     }
    ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57173.html",
+   "title": "編集部からのおしらせ 高橋 潤哉（ Junya Takahashi ） 2026.12.25 Fri 16:00 サポートセンターからのおしらせ：有料会員なのに「記事閲覧にはサブスクリプションへの登録が必要です」と表示 今朝配信した、今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較 を読もうとしたところ有料会員なのに「記事閲覧にはサブスクリプションへの登録が必要です」と表示される現象が発生し、会員の方に丁寧なお問い合わせをいただいたことで明らかになりました。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-26",
+   "article_text_file": "inbox/texts/f4716c931f36.txt",
+   "official": [
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4356,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57172.html",
+   "title": "インシデント・情報漏えい ScanNetSecurity 2026.12.25 Fri 15:20 マイナポータル電子申請システム等へ不正アクセス 約30万人分の個人情報漏えいの可能性 総数は約30万人で、うち氏名、住所等が約30万人、マイナンバーが0.9万人、口座番号が1.1万人。口座番号は利用者本人が自治体等へ提出する申請書に記載したもので、預金額等の情報は流出していないとしている。メールアドレス、電話番号等については集計中で、数値は今後の調査により変動する可能性がある。同庁は、漏えいした可能性がある個人情報の対象者を特定した上で、順次通知を予定している。",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-26",
+   "article_text_file": "inbox/texts/96cb1790ff07.txt",
+   "official": [
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4356,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
+   "title": "マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性",
+   "source": "INTERNET Watch 個人情報",
+   "found": "2026-12-26",
+   "article_text_file": "inbox/texts/0fa933d2f5de.txt",
+   "official": [
+    {
+     "url": "https://www.digital.go.jp/press/20261225_01",
+     "status": "ok",
+     "chars": 2382,
+     "text_file": "inbox/texts/1c937257f428.txt"
+    },
+    {
+     "url": "https://www.hanken.impress.jp/",
+     "status": "thin",
+     "chars": 37,
+     "text_file": "inbox/texts/389200c66247.txt"
+    },
+    {
+     "url": "https://www.impressholdings.com/",
+     "status": "ok",
+     "chars": 924,
+     "text_file": "inbox/texts/7c29deb4a01a.txt"
+    },
+    {
+     "url": "https://dekiru.net/",
+     "status": "ok",
+     "chars": 5011,
+     "text_file": "inbox/texts/5348a3689af1.txt"
+    },
+    {
+     "url": "https://ganref.jp",
+     "status": "error:http503",
+     "chars": 0
+    }
+   ]
   }
  ],
- "generated": "2026-12-25 08:26 JST",
+ "generated": "2026-12-26 08:23 JST",
  "last_report": {
   "sources_ok": 7,
   "sources_failed": [
