@@ -94718,6 +94718,48 @@
    ],
    "ind": "公共機関",
    "verified": "2026-12-25"
+  },
+  {
+   "id": "tv-asahi-internal-2612",
+   "co": "株式会社テレビ朝日（社内業務システム）",
+   "date": "2026-12-10",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認（個人情報を含む情報の一部が漏えいした恐れ。対象者・件数は未公表）",
+   "notIncl": "",
+   "sum": "12月8日に社内業務システムへの第三者による不正アクセスを確認し、同社が保有する個人情報を含む情報の一部が漏えいした恐れがあることが判明した。放送への影響は確認されていない。",
+   "status": "ongoing",
+   "statusText": "2026年12月10日公表。原因・影響範囲を外部専門機関と調査中。",
+   "resp": "外部からの通信遮断と関係システムの停止、外部専門機関による調査、個人情報保護委員会等への報告。同社を装った不審な電話・メール・SMSへの注意喚起。判明した事項は順次公表予定。",
+   "official": [
+    [
+     "当社システムへの不正アクセスに関するお知らせ（2026/12/10）",
+     "https://company.tv-asahi.co.jp/contents/press/0127/files/YdTbwa0uey.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "セキュリティ対策Lab",
+     "https://rocket-boys.co.jp/security-measures-lab/tv-asahi-cyberattack-personal-data-breach-risk-20261210/"
+    ]
+   ],
+   "ind": "メディア・出版",
+   "announced": "2026-12-10",
+   "occurred": "2026-12-08",
+   "who": [
+    "unk"
+   ],
+   "contact": {
+    "note": "公式発表に窓口の記載なし",
+    "src": "https://company.tv-asahi.co.jp/contents/press/0127/files/YdTbwa0uey.pdf"
+   },
+   "verified": "2026-12-25"
   }
  ],
  "statusLabels": {
@@ -94750,7 +94792,7 @@
   "config": "設定ミス・不具合"
  },
  "verifyRule": "組織自身の公式発表を開き、報道・一覧の内容と一致したものだけを掲載。確認できない候補は candidates.json に保留。",
- "pendingCount": 391,
+ "pendingCount": 390,
  "whoLabels": {
   "cust": "顧客・利用者",
   "biz": "取引先・法人顧客",

@@ -8980,34 +8980,6 @@
    "pendingReason": "公式ページ（取得できた保存コピー）は漏えいを認めるが、件数と項目の記載がなく、報道の最大119,561件を照合できない。manual/ に件数・項目を含む公式文面を貼れば反映できる。公式: https://corporate.inter-edu.com/info/18481/"
   },
   {
-   "id": "tv-asahi-internal-2612",
-   "co": "株式会社テレビ朝日（社内業務システム）",
-   "date": "2026-12-10",
-   "cause": "cyber",
-   "types": [
-    "不正アクセス"
-   ],
-   "n": null,
-   "label": "調査中",
-   "st": "p",
-   "items": [],
-   "itemsText": "項目は公表資料で要確認",
-   "notIncl": "",
-   "sum": "報道によると、12月8日に社内業務システムへの不正アクセスを確認し、個人情報を含む一部の情報が漏えいした恐れがある。",
-   "status": "ongoing",
-   "statusText": "公式発表の確認待ち。",
-   "resp": "公表資料で要確認",
-   "official": [],
-   "src": [
-    [
-     "セキュリティ対策Lab",
-     "https://rocket-boys.co.jp/security-measures-lab/tv-asahi-cyberattack-personal-data-breach-risk-20261210/"
-    ]
-   ],
-   "ind": "メディア・出版",
-   "pendingReason": "12/13確認：公式発表のURLを特定できない。manual/ に公式文面を貼れば反映できる。"
-  },
-  {
    "id": "acworks-2612",
    "co": "ACワークス株式会社（写真AC・動画ACなど）",
    "date": "2026-12-10",
