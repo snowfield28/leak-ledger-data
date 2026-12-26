@@ -62,9 +62,53 @@
      "text_file": "inbox/texts/b77453ec9305.txt"
     }
    ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2023/03/17/49073.html",
+   "title": "情報漏えい「謝罪実態調査」～ 最も許せる お詫びの品が送られてくるタイミングは？",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-27",
+   "article_text_file": "inbox/texts/fd6d8bbe5131.txt",
+   "official": [
+    {
+     "url": "https://www.quocard.com/newsrelease/20230307.pdf",
+     "status": "error:PdfStreamError",
+     "chars": 0,
+     "final_url": "https://www.quocard.com/newsroom/newsrelease/"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4352,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/09/02/56104.html",
+   "title": "東京ガスネットワーク社員、飲酒して帰宅中に業務用パソコン紛失",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-27",
+   "article_text_file": "inbox/texts/618da0cf9273.txt",
+   "official": [
+    {
+     "url": "https://www.tokyo-gas.co.jp/network/news/press/20260813-01.html",
+     "status": "ok",
+     "chars": 1648,
+     "text_file": "inbox/texts/a81ada2cb9a7.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4352,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
   }
  ],
- "generated": "2026-12-26 08:23 JST",
+ "generated": "2026-12-27 07:40 JST",
  "last_report": {
   "sources_ok": 7,
   "sources_failed": [
