@@ -62,9 +62,30 @@
      "text_file": "inbox/texts/b77453ec9305.txt"
     }
    ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2020/03/25/43855.html",
+   "title": "プリンセス・クルーズのメールに不正アクセス、顧客情報流出可能性（カーニバル・ジャパン）",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-28",
+   "article_text_file": "inbox/texts/ba8fbefe6366.txt",
+   "official": [
+    {
+     "url": "https://www.princesscruises.jp/news/2020/c20200323/%E3%80%90Final%E3%80%91JAPAN_Princess%20Cruises_Statement%20on%20Cyber%20Incident_web_rv.pdf",
+     "status": "error:http404",
+     "chars": 0
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4352,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
   }
  ],
- "generated": "2026-12-27 07:40 JST",
+ "generated": "2026-12-28 07:49 JST",
  "last_report": {
   "sources_ok": 7,
   "sources_failed": [
