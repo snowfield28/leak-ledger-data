@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -9198,7 +9198,7 @@
    "who": [
     "cust"
    ],
-   "sum": "大学などに提供する証明書発行サービスが不正アクセスを受けた可能性があり、各大学が漏えいの可能性を公表している。",
+   "sum": "大学などに提供する証明書発行サービスが不正アクセスを受けた。報道によれば、第三報（12月23日）で9大学・約12万人分の証明書PDF（在学・卒業・成績証明書など）の一部が漏えいしたと発表されたが、公式本文は未確認。",
    "status": "ongoing",
    "statusText": "公式発表の本文を確認できていない。",
    "resp": "",
@@ -9212,10 +9212,19 @@
     [
      "セキュリティ対策Lab",
      "https://rocket-boys.co.jp/security-measures-lab/ntt-west-university-certificate-service-data-breach-20261211/"
+    ],
+    [
+     "ScanNetSecurity",
+     "https://scan.netsecurity.ne.jp/article/2026/12/29/57189.html"
+    ],
+    [
+     "ITmedia",
+     "https://www.itmedia.co.jp/news/article/2612/21/2000004247/"
     ]
    ],
    "ind": "通信・IT",
-   "pendingReason": "自動取得不可（WebFetch が取得を許可せず本文未確認）。manual/ に公式文面を貼れば反映できる。公式: https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf"
+   "pendingReason": "自動取得不可（WebFetch が取得を許可せず本文未確認）。manual/ に公式文面を貼れば反映できる。公式: https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf",
+   "last": "2026-12-23"
   },
   {
    "id": "kose-decorte-pbc-2612",
@@ -10623,6 +10632,50 @@
    ],
    "ind": "金融・保険",
    "pendingReason": "公式発表（2026/12/21）を取得できず（inboxに公式本文なし、検索でも公式URL未確認）。報道では顧客情報の流出は未確認とされており、漏えいの有無が公式本文で確認できるまで保留。manual/ に公式文面を貼れば反映できる"
+  },
+  {
+   "id": "ctc-stagecrew-2612",
+   "co": "伊藤忠テクノソリューションズ株式会社（クラウドサービス「StageCrew」）",
+   "date": "2026-12-16",
+   "announced": "2026-12-16",
+   "occurred": "2026-12-12",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [
+    "id"
+   ],
+   "itemsText": "サービスが保持していた認証情報の漏洩を確認。契約顧客および過去の利用・試用顧客の情報も漏洩の可能性（種類・範囲は調査中）",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "12月12日にクラウドサービス「StageCrew」への不審なIPアドレスからの不正アクセスを確認。保持していた一部の認証情報の漏洩と、顧客情報が漏洩した可能性が判明。契約顧客の別システムへの不正アクセスも確認された。",
+   "status": "ongoing",
+   "statusText": "2026年12月16日公表。サービス停止中、原因・影響範囲を調査中。",
+   "resp": "サービスを停止、不審アカウントを無効化。影響のある顧客へ個別案内し認証情報の変更等を依頼。",
+   "contact": {
+    "note": "公式発表（報道機関向けを除く）に一般向けの窓口の記載を確認できていない",
+    "src": "https://www.ctc-g.co.jp/news/release/20261216-02206.html"
+   },
+   "official": [
+    [
+     "当社クラウドサービス「StageCrew」への不正アクセスによる情報漏洩について（2026/12/16）",
+     "https://www.ctc-g.co.jp/news/release/20261216-02206.html"
+    ]
+   ],
+   "src": [
+    [
+     "ScanNetSecurity",
+     "https://scan.netsecurity.ne.jp/article/2026/12/28/57175.html"
+    ]
+   ],
+   "ind": "通信・IT",
+   "pendingReason": "公式発表は認証情報と顧客情報の漏洩（可能性）に触れるが、個人情報かどうか、対象者の区分・件数が未公表のため保留。続報待ち。"
   }
  ]
 }
