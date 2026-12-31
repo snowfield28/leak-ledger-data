@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "公式発表と照合できていない候補。毎日の更新で再確認する。",
  "cases": [
   {
@@ -10676,6 +10676,77 @@
    ],
    "ind": "通信・IT",
    "pendingReason": "公式発表は認証情報と顧客情報の漏洩（可能性）に触れるが、個人情報かどうか、対象者の区分・件数が未公表のため保留。続報待ち。"
+  },
+  {
+   "id": "nihonsakari-2026-12",
+   "co": "日本盛株式会社（2026年12月24日付「個人情報漏えいに関するお詫びとお知らせ」）",
+   "date": "2026-12-24",
+   "cause": "cyber",
+   "types": [
+    "不正アクセス"
+   ],
+   "n": null,
+   "label": "調査中",
+   "st": "p",
+   "items": [],
+   "itemsText": "項目は公表資料で要確認",
+   "notIncl": "",
+   "who": [
+    "unk"
+   ],
+   "sum": "同社公式サイトのメンテナンス告知に「2026年12月24日 個人情報漏えいに関するお詫びとお知らせ」の掲載があることを確認したが、本文を開けておらず、原因・件数・項目は不明。",
+   "status": "ongoing",
+   "statusText": "本文未確認。",
+   "resp": "",
+   "official": [
+    [
+     "日本盛 公式サイト お知らせ",
+     "https://www.nihonsakari.co.jp/news/p/341"
+    ]
+   ],
+   "src": [],
+   "ind": "製造",
+   "pendingReason": "公式サイトのお知らせ本文を自動取得できず（メンテナンス告知のみ取得）、原因・件数・項目が未確認。自動取得不可（robots/画像/JS）。manual/ に公式文面を貼れば反映できる"
+  },
+  {
+   "id": "yamagata-city-fire-docs-2003",
+   "co": "山形市（消防本部総務課・会計関係書類の持ち帰りと紛失）",
+   "date": "2020-03-27",
+   "announced": "2020-03-27",
+   "cause": "loss",
+   "types": [
+    "紛失・盗難"
+   ],
+   "n": null,
+   "label": "持ち帰り132件・所在不明10件（書類件数）",
+   "st": "c",
+   "items": [
+    "name",
+    "acct"
+   ],
+   "itemsText": "氏名・口座番号等を含む会計関係書類（伝票類・業者からの請求書）",
+   "notIncl": "",
+   "who": [
+    "biz"
+   ],
+   "sum": "消防本部総務課の職員が事務処理の遅れを隠すため、個人情報を含む会計書類を自宅に持ち帰り、一部を紛失したとして2020年3月27日付で懲戒処分。報道によると書類は持ち帰り132件、所在不明10件。個人の人数は報道から不明。",
+   "status": "closed",
+   "statusText": "2020年3月27日に懲戒処分を公表（報道による）。",
+   "resp": "職員を減給の懲戒処分、管理監督者3名を口頭厳重注意（報道による）。",
+   "official": [
+    [
+     "山形市 職員の懲戒処分等の執行について（2020/3/27）",
+     "https://www.city.yamagata-yamagata.lg.jp/kakuka/somu/shokuin/sogo/tyoukaisyobunnituite/gazoufile/tyoukai0327.pdf"
+    ]
+   ],
+   "src": [
+    [
+     "ScanNetSecurity",
+     "https://scan.netsecurity.ne.jp/article/2020/03/31/43889.html"
+    ]
+   ],
+   "ind": "公共機関",
+   "pendingReason": "公式発表PDFがerror:http404で本文を読めず、件数・内容を照合できない。自動取得不可。manual/ に公式文面を貼れば反映できる"
   }
  ]
 }
