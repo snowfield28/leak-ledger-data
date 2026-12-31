@@ -1,6 +1,67 @@
 {
- "items": [],
- "generated": "2026-12-30 09:20 JST",
+ "items": [
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2011/05/10/26691.html",
+   "title": "海外における個人情報流出事件とその対応「解雇された従業員がグッチのシステムに不正侵入」（1）売り上げで数千ドル、合計20万ドルの損害",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-31",
+   "article_text_file": "inbox/texts/dbe5fd8185b7.txt",
+   "official": [
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4272,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2020/03/31/43889.html",
+   "title": "仕事の遅れ隠蔽目的で書類持ち帰りしかも紛失、懲戒処分に（山形市）",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-31",
+   "article_text_file": "inbox/texts/69737156b991.txt",
+   "official": [
+    {
+     "url": "https://www.city.yamagata-yamagata.lg.jp/kakuka/somu/shokuin/sogo/tyoukaisyobunnituite/gazoufile/tyoukai0327.pdf",
+     "status": "error:http404",
+     "chars": 0
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4272,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2022/10/31/48408.html",
+   "title": "日本盛のサーバへの不正アクセス、SSL-VPN機器の脆弱性を悪用",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2026-12-31",
+   "article_text_file": "inbox/texts/124ce5e962c7.txt",
+   "official": [
+    {
+     "url": "https://www.nihonsakari.co.jp/news/p/341",
+     "status": "ok",
+     "chars": 324,
+     "final_url": "http://www.nihonsakari.co.jp/index.shtml",
+     "text_file": "inbox/texts/5e3b2cb6474e.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4272,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  }
+ ],
+ "generated": "2026-12-31 09:24 JST",
  "last_report": {
   "sources_ok": 7,
   "sources_failed": [
