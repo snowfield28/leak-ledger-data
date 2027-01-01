@@ -1,6 +1,66 @@
 {
- "items": [],
- "generated": "2026-12-31 09:24 JST",
+ "items": [
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2020/10/02/44632.html",
+   "title": "不正アクセス クレカ詐欺、脅迫 セクハラ 人事書類閲覧 ～ ２５歳県庁職員 懲戒免職・氏名公表（愛媛県）",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2027-01-01",
+   "article_text_file": "inbox/texts/533b973cf6ec.txt",
+   "official": [
+    {
+     "url": "https://www.pref.ehime.jp/h10700/documents/choukaishobunjisshijyoukyou200929.pdf",
+     "status": "error:http404",
+     "chars": 0
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4273,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
+   "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+   "source": "INTERNET Watch 個人情報",
+   "found": "2027-01-01",
+   "article_text_file": "inbox/texts/d9cde069a81d.txt",
+   "official": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "status": "ok",
+     "chars": 2519,
+     "text_file": "inbox/texts/4079601c7c4d.txt"
+    },
+    {
+     "url": "https://www.hanken.impress.jp/",
+     "status": "thin",
+     "chars": 37,
+     "text_file": "inbox/texts/389200c66247.txt"
+    },
+    {
+     "url": "https://www.impressholdings.com/",
+     "status": "ok",
+     "chars": 924,
+     "text_file": "inbox/texts/7c29deb4a01a.txt"
+    },
+    {
+     "url": "https://dekiru.net/",
+     "status": "ok",
+     "chars": 5011,
+     "text_file": "inbox/texts/5348a3689af1.txt"
+    },
+    {
+     "url": "https://ganref.jp",
+     "status": "error:http503",
+     "chars": 0
+    }
+   ]
+  }
+ ],
+ "generated": "2027-01-01 09:13 JST",
  "last_report": {
   "sources_ok": 7,
   "sources_failed": [
