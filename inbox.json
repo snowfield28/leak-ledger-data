@@ -1,6 +1,96 @@
 {
- "items": [],
- "generated": "2027-01-01 09:13 JST",
+ "items": [
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2026/08/27/56042.html",
+   "title": "2026年7月のフィッシング報告状況、Amazon をかたるフィッシングが急増",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2027-01-02",
+   "article_text_file": "inbox/texts/6d6ce4abeba8.txt",
+   "official": [
+    {
+     "url": "https://www.antiphishing.jp/report/monthly/202607.html",
+     "status": "ok",
+     "chars": 10274,
+     "text_file": "inbox/texts/32447618b237.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4273,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2016/01/19/37960.html",
+   "title": "堀北真希と山本耕史の個人情報を女性社員がTwitterで流出(パキラハウス、センチュリー21)",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2027-01-02",
+   "article_text_file": "inbox/texts/5ab5ecf96dc8.txt",
+   "official": [
+    {
+     "url": "http://www.century21japan.co.jp/news/pdf/2016011401.pdf",
+     "status": "error:http404",
+     "chars": 0
+    },
+    {
+     "url": "http://www.pakira.co.jp/item/owabi.pdf",
+     "status": "error:http403",
+     "chars": 0
+    },
+    {
+     "url": "https://www.rbbtoday.com/",
+     "status": "ok",
+     "chars": 5103,
+     "text_file": "inbox/texts/111cff671649.txt"
+    },
+    {
+     "url": "http://www.rbbtoday.com/article/2016/01/14/138690.html",
+     "status": "ok",
+     "chars": 5334,
+     "final_url": "https://www.rbbtoday.com/article/2016/01/14/138690.html",
+     "text_file": "inbox/texts/92cdc5fc3e2e.txt"
+    },
+    {
+     "url": "http://www.rbbtoday.com/article/2015/08/24/134556.html",
+     "status": "ok",
+     "chars": 5050,
+     "final_url": "https://www.rbbtoday.com/article/2015/08/24/134556.html",
+     "text_file": "inbox/texts/2d9da0e76b63.txt"
+    }
+   ]
+  },
+  {
+   "article_url": "https://scan.netsecurity.ne.jp/article/2023/12/27/50409.html",
+   "title": "Googleドライブの閲覧範囲の設定誤り、935,779人の個人情報が閲覧可能な状態に",
+   "source": "ScanNetSecurity 月別 1",
+   "found": "2027-01-02",
+   "article_text_file": "inbox/texts/737c50595a05.txt",
+   "official": [
+    {
+     "url": "https://www.a-tm.co.jp/news/43858/",
+     "status": "ok",
+     "chars": 1738,
+     "text_file": "inbox/texts/241a834d262f.txt"
+    },
+    {
+     "url": "https://www.a-tm.co.jp/news/44238/",
+     "status": "ok",
+     "chars": 3683,
+     "text_file": "inbox/texts/242aa9128e82.txt"
+    },
+    {
+     "url": "https://itunes.apple.com/jp/podcast/id1391532897",
+     "status": "ok",
+     "chars": 4273,
+     "final_url": "https://podcasts.apple.com/jp/podcast/scannetsecurity-%E6%9C%80%E6%96%B0%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E6%83%85%E5%A0%B1/id1391532897",
+     "text_file": "inbox/texts/b77453ec9305.txt"
+    }
+   ]
+  }
+ ],
+ "generated": "2027-01-02 09:33 JST",
  "last_report": {
   "sources_ok": 7,
   "sources_failed": [
